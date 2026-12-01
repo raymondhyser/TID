@@ -1,5 +1,5701 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 5,
+      "end_time": 15,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is Democracy, a podcast that explores the interracial, intergenerational, and intersectional unheard voices living in the world's most influential democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "0c3b71e6-6087-4608-b79d-0e59a8da588d"
+    },
+    {
+      "start_time": 18,
+      "end_time": 21,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Welcome to our new episode of This is Democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6299261a-cc79-46c9-a069-14a18a62dcf5"
+    },
+    {
+      "start_time": 21,
+      "end_time": 36,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Today's episode is going to focus on federalism and the longstanding but also recently very controversial debates in our society about the appropriate jurisdiction and authority for the federal government, state government, local governments."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9c6ec6ba-c5bf-4db5-9f2f-98a9bd043fb7"
+    },
+    {
+      "start_time": 37,
+      "end_time": 44,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "These are longstanding debates in American democracy, but they're debates that, as most listeners know, debates that have heated up in recent years."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ec178255-65d7-4863-a31b-2278381e9050"
+    },
+    {
+      "start_time": 45,
+      "end_time": 50,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We have with us, I think, one of the most interesting and recognized people writing about these issues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b56d271e-4157-467d-a4bf-bb2893b3256b"
+    },
+    {
+      "start_time": 50,
+      "end_time": 57,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's certainly my favorite author on these issues today, my colleague, Professor Stephen Vladeck from the UT Law School."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "17c22813-2219-4a3e-bd88-79d466762a86"
+    },
+    {
+      "start_time": 58,
+      "end_time": 59,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Steve, thanks for joining us today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0262056f-bf99-435c-95ee-8222e8d575df"
+    },
+    {
+      "start_time": 59,
+      "end_time": 60,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you, Jeremi."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "ad8d1aa6-22f1-4ab6-ab7b-23c19040e4bc"
+    },
+    {
+      "start_time": 60,
+      "end_time": 60,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a real treat."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "91ed116f-a878-4904-912f-a075e2f4ca72"
+    },
+    {
+      "start_time": 62,
+      "end_time": 80,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Steve is the A. Dalton Cross Professor in Law at the UT Law School, and he is, as I said, a nationally recognized expert on federal courts, constitutional law, national security law, military justice, and frequently commenting on these issues for the Washington Post, the New York Times, CNN, various other places."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c91a9f46-091b-421e-8a44-177c883d9da8"
+    },
+    {
+      "start_time": 80,
+      "end_time": 84,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It seems as if I see Steve all the time when I'm looking up these issues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b64ef90e-781f-4dab-90a3-effd388b8deb"
+    },
+    {
+      "start_time": 84,
+      "end_time": 95,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'm very jealous of Steve because he's been able to do something that I will never be able to do as a historian, and he's been able to argue multiple cases before the U.S. Supreme Court, and maybe some point in the future, we'll have Steve on to talk about that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "58f780cd-fd5a-4d73-9501-c74351133c5a"
+    },
+    {
+      "start_time": 95,
+      "end_time": 97,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That just seems like such a cool activity."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f2e218a2-10e4-4a18-b4a4-2883a102d5a9"
+    },
+    {
+      "start_time": 97,
+      "end_time": 100,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, we have the same number of victories, Jeremi, so."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "a85e240d-ce65-438f-b8ae-d717dfcf8568"
+    },
+    {
+      "start_time": 101,
+      "end_time": 104,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, I always say I'm the king of lost causes, Steve."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c5e22fd3-18a2-4b9c-a1a4-3e95cd0a2e6c"
+    },
+    {
+      "start_time": 104,
+      "end_time": 104,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There you go."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "ba5a63ce-20b7-4952-af12-98786f8708f8"
+    },
+    {
+      "start_time": 105,
+      "end_time": 105,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There you go."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "bc14f92a-3570-4932-b93d-2f2dbe47649e"
+    },
+    {
+      "start_time": 106,
+      "end_time": 111,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Steve is the cohost of another podcast, which is really well worth listening to."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0895ad2d-8534-4ef6-a7ed-26fa9fa99008"
+    },
+    {
+      "start_time": 111,
+      "end_time": 113,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I recommend it to all of our listeners."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "cf639bfd-2848-40f7-a2b6-a65ec887a179"
+    },
+    {
+      "start_time": 113,
+      "end_time": 114,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's the National Security Law Podcast."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8b835fa7-f636-455e-a9ca-7e45f21d069f"
+    },
+    {
+      "start_time": 115,
+      "end_time": 127,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He does it with another colleague and friend, Professor Bobby Chesney from the law school, and it's a great podcast because they talk about these issues and they debate them and show that it's possible to have a civil conversation about many of these issues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ce1ce036-8573-4590-a7a3-61dbc592ed73"
+    },
+    {
+      "start_time": 127,
+      "end_time": 153,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In addition to all that, as I said, Steve is an active educator of the public, an active writer about these issues in public journals, and I want to bring our listeners' attention in particular to a piece he published in the Washington Post on July 25th, which looks at the constitutional issues, which we will talk about in the second half of this podcast, surrounding the deployment of federal law enforcement in Portland and other cities."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "38dea42f-1449-4f9f-a83f-cbfa635a1e30"
+    },
+    {
+      "start_time": 153,
+      "end_time": 160,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And Steve offers, I think, the most sophisticated understanding of what's legal, what's not legal, what's constitutional, what isn't in this sense."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "bf41a34a-673a-42dd-9a0e-ccedfa2bb8ec"
+    },
+    {
+      "start_time": 160,
+      "end_time": 166,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Before we turn to our conversation with Steve, of course, we have Zachary's scene-setting poem for today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ca9a5282-982a-43d8-8048-fa50fa86a7b3"
+    },
+    {
+      "start_time": 167,
+      "end_time": 168,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What is the title of your poem, Zachary?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8a7f97a1-ba2f-446a-8a9b-867842f70daa"
+    },
+    {
+      "start_time": 169,
+      "end_time": 169,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "\"Still.\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "3aafc803-c8f8-42e9-8fc2-c911954c1563"
+    },
+    {
+      "start_time": 170,
+      "end_time": 171,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Very short title."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4529384c-c912-4729-ab8b-fe0272570c19"
+    },
+    {
+      "start_time": 171,
+      "end_time": 172,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Okay, let's hear it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b73a9bb4-e8e5-4904-ae89-7fed6b7368ee"
+    },
+    {
+      "start_time": 174,
+      "end_time": 178,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "\"Crossing into Clovis now is like crossing into the present from the past."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "88976107-87f4-4f3a-83a8-188cc7dea8d9"
+    },
+    {
+      "start_time": 179,
+      "end_time": 188,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In Texas, the Dairy Queens are open as usual, and at the gas stations, the door handles are touched and passed on to lackadaisical newcomers in the sun."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "38e355c3-510f-4392-8d42-454671e33dfd"
+    },
+    {
+      "start_time": 189,
+      "end_time": 192,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And license plates aren't the only things that change in New Mexico."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "8f43d268-6658-4856-bb04-731a69d80b2f"
+    },
+    {
+      "start_time": 192,
+      "end_time": 201,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Road signs blare warnings of contagion, shelves are stocked with sanitizer, and the masks are worn across so many mouths in the moonlit parking lots."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "4de6795f-12e3-4706-a82a-49f214ac4dc0"
+    },
+    {
+      "start_time": 201,
+      "end_time": 218,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It is a state, a couple counties, and a world away, still with the same stars glaring in your eyes as you stare at the sinking bars of the orange-red, off-white, and sky-blue sunsets, the same courthouses and instruments of democracy, still adolescent and mostly allegorical."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "82e9aad0-996e-47ba-b5c0-3b939e3c1312"
+    },
+    {
+      "start_time": 218,
+      "end_time": 231,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I thought similarly of federalism as I watched the casket of conscience cross over the Iron Bridge yesterday, over the River Alabama and the baked mud of Dallas County, the somber horses marching towards Montgomery with the mythical man."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "ea8c8f7b-a5d0-48f3-ac59-54574157b669"
+    },
+    {
+      "start_time": 232,
+      "end_time": 242,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The flag, draped over the resting body of our collective soul, rising on the same steps of the state capitol, the white marble and the black clothing, two steps from the altar of the Confederacy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "a011519b-ab12-4c3c-a2a8-17b50a31ec69"
+    },
+    {
+      "start_time": 243,
+      "end_time": 247,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And we waved goodbye to the man as he made his deserved pilgrimage to Washington."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "5fe41011-6b92-43c9-8f63-38662db60abb"
+    },
+    {
+      "start_time": 248,
+      "end_time": 252,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Set down on the floor of the fathers and the mothers, we mourned and cried still because"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "baf9000c-d871-4b51-ac94-84e72cda0ab8"
+    },
+    {
+      "start_time": 252,
+      "end_time": 257,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the body lay in a nation not yet achieved, because the legend died before the victory"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "52ed9047-ff5f-4148-8316-d9ddcc5befcf"
+    },
+    {
+      "start_time": 257,
+      "end_time": 262,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "was even in view, because the conscience was still crippled, because the same distant stars"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "20c78390-6e17-4973-90d0-601a1d218a09"
+    },
+    {
+      "start_time": 262,
+      "end_time": 268,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "were still waving in the same sirens spinning like hallucinations above Albuquerque and Austin"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "fdb83d61-7311-4d32-a05d-c41a03e12fb3"
+    },
+    {
+      "start_time": 268,
+      "end_time": 273,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and above the angelic mothers of Portland, waving, smiling despite the tear gas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "606e6e3b-d83b-49b3-b699-a1bc5bef2257"
+    },
+    {
+      "start_time": 274,
+      "end_time": 277,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We are living still despite the stillness, despite the stubbornness."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "26d07939-13a4-4715-9b09-4c0ec75c3d2f"
+    },
+    {
+      "start_time": 277,
+      "end_time": 281,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We are living still despite the forgotten words, despite the forgotten precepts."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "5a67dfac-12fb-47c7-b89c-03c4b38a9182"
+    },
+    {
+      "start_time": 281,
+      "end_time": 285,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We are living still despite the stillness, despite the stillness of our dead.\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f0b036f9-543d-4417-9250-9aff613066c0"
+    },
+    {
+      "start_time": 287,
+      "end_time": 297,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I love, Zachary, the way you bring together John Lewis's passing, crossing the border to New Mexico yourself, and obviously the recent events in our cities."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "cb5d7fd7-2915-44e7-b498-1439a1029dd9"
+    },
+    {
+      "start_time": 298,
+      "end_time": 299,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What is your poem about?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "97000d16-8af0-4b90-ad94-339a3dd0fca6"
+    },
+    {
+      "start_time": 300,
+      "end_time": 320,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My poem is really about the decentralized nature of democratic change, how the manifestations of democratic change and a new generation of Americans comes not necessarily in the halls of Washington, but all over this country in county seats, in state capitals, and in small towns and big cities alike."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "86c15034-bd8f-4474-9d13-1ef6799db9b1"
+    },
+    {
+      "start_time": 321,
+      "end_time": 326,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's great, Zachary, and a perfect space to talk to Steve about these issues now."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8d114818-a0a1-41a8-a377-c3cb9f0fdadd"
+    },
+    {
+      "start_time": 327,
+      "end_time": 327,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Perfect entry point."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "74cc83c1-f310-4e23-b177-15b0cb821085"
+    },
+    {
+      "start_time": 328,
+      "end_time": 338,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Steve, one of the things that always strikes my students about American government is echoing what Zachary said, how complex it is, how many different levels we have."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "321a3d88-c203-4c23-8e53-3ec7e3998756"
+    },
+    {
+      "start_time": 338,
+      "end_time": 340,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How do we think about federalism?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8ddc2891-8746-4382-ab89-c29d12728d33"
+    },
+    {
+      "start_time": 340,
+      "end_time": 349,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What has federalism meant as a legal framework for our society from its founding? What does it really mean? How should we think about it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "tag": "Relationship between the States and National Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "398f0836-be69-46a5-a3aa-d4ef750fe643"
+    },
+    {
+      "start_time": 350,
+      "end_time": 368,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a great question. I think federalism, when I think about it, when I teach it to first-year law students, really is a double-edged sword. It's a principle that the founders at least anticipated would increase liberty by increasing the means through which governments could be held accountable. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Relationship between the States and National Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Federalism in Action",
+          "category": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "2c35a4dd-27a2-440a-b33d-75e2b8093439"
+    },
+    {
+      "start_time": 369,
+      "end_time": 427,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Justice Kennedy has called it the unique contribution of the American founders to political science, splitting the atom of sovereignty, where power was divided between a central federal government that had some but not plenary power and the governments of the individual states, which would have residual powers on all matters of local concern. The idea was that by doing it this way, you'd maximize both the powers of government in the abstract, but also the opportunities to check abuses because the federal government would exert authority over states, states would exert authority over the federal government, and that somewhere in between there, you'd have very much the same idea vertically, Jeremi, that Madison talked about with regard to the horizontal separation of powers. That was the ideal, at least, although I think it's been a bit of an awkward go over the 233 years we've had a constitution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Relationship between the States and National Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "38d7b047-21d1-4f85-8e00-32827a65af4d"
+    },
+    {
+      "start_time": 428,
+      "end_time": 435,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think one of the real insights in what you said, Steve, is there's no formula for this, right? It's a constant balancing and rebalancing, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2daff651-3893-45c4-8fd8-3dba9709da3b"
+    },
+    {
+      "start_time": 435,
+      "end_time": 436,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "70d63f37-3558-4d01-8694-9754b12baf8b"
+    },
+    {
+      "start_time": 436,
+      "end_time": 445,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think part of that's because the powers of the federal government, which we might think of as the independent variable, are constantly evolving."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b35fd672-10a9-4a04-9732-cdadb319af1c"
+    },
+    {
+      "start_time": 445,
+      "end_time": 497,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The federal government at the time of the founding was very small, didn't do very much, didn't have very much responsibility. Federalism, certainly in the pre-Civil War era, tilted very heavily toward states, but one of the real innovations of the Civil War constitutionally is the centralization of a lot of federal power, not just with the Reconstruction amendments, even before then, where federalism tilts pretty heavily toward the federal government after the Civil War and really for the better part of a century, if not more. It's only been in the last 25, 30 years that we've seen federalism tilt ever so slightly back toward the states, largely at the machinations of a conservative majority of Supreme Court justices, for whom federalism has been one of the central projects."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Government Power and Individual Rights",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Relationship between the States and National Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "472190fe-7ce4-47b8-b0b8-ab07622cd5c7"
+    },
+    {
+      "start_time": 498,
+      "end_time": 498,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5fb2e690-3454-483a-8811-9cf1433ede86"
+    },
+    {
+      "start_time": 498,
+      "end_time": 503,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think this is often referred to as a federalism revolution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c86f3b2d-2502-4cc9-b608-71fe2ca4810e"
+    },
+    {
+      "start_time": 503,
+      "end_time": 503,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Is that correct?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "975cc601-f0d6-4a30-a86d-949566acb356"
+    },
+    {
+      "start_time": 504,
+      "end_time": 504,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "34957b66-4ecb-4bf2-bc5d-01907dfaec5c"
+    },
+    {
+      "start_time": 505,
+      "end_time": 550,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think it's probably the single best, if imperfect, theme that captures the chief justiceship of William H. Rehnquist, who obviously was the predecessor to Chief Justice John Roberts, that Rehnquist, yes, he was a conservative Republican, but he was very much a devout federalist in the sense that he thought that the federal government had been given too much power, that states had not enough power and that we should leave more and more decisions, more and more regulatory choices, more and more powers to the states. And that's reflected in a number of Supreme Court decisions handed down during his tenure that had the effect, and in some cases, the overt purpose of cabinet and at least some of Congress's regulatory powers."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "25c9af79-e429-4f05-957f-c2feabd416b5"
+    },
+    {
+      "start_time": 550,
+      "end_time": 556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And what was the seminal reasoning behind this position that Rehnquist and others took?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a3fc0b58-450f-4d71-a983-c6818eb0ee64"
+    },
+    {
+      "start_time": 556,
+      "end_time": 558,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What was their argument for this?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a88e383d-494c-4a0a-8560-bbb80d40b211"
+    },
+    {
+      "start_time": 559,
+      "end_time": 596,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think the basic argument was that the Supreme Court, for the better part of, I don't know, 60 years, starting with the New Deal, had removed meaningful checks on the federal government's regulatory powers and basically had opened the door for Congress, especially under the so-called Commerce Clause, the power to regulate commerce among the states, had sort of allowed Congress to reach into so much of the territory that at least according to the conservatives, the founders had intended to be left to states and local governments to handle."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Federalism in Action",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Constitutional Interpretations of Federalism",
+          "category": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "bc978675-9ea4-4106-8e64-8817d1236f8e"
+    },
+    {
+      "start_time": 597,
+      "end_time": 606,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so the claim was very much an originalist one, that this was restoring the original understanding of the balance of power between states and the federal government."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "05a706cb-7ae6-4beb-95db-9d42f38e089d"
+    },
+    {
+      "start_time": 606,
+      "end_time": 650,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think what I've never fully been able to accept or understand about that argument is that there was such a fundamental restructuring of constitutional relations after the Civil War, not just in the 13th, 14th, and 15th Amendments, but as we said, in the notion of what it was and wasn't appropriate for a federal government to regulate. I mean, Jeremi, it's in the middle of the Civil War, for example, that Congress creates a Department of Education. That was not a war move, right? Congress passes the Morrill Land-Grant Act, Congress charters the National Railroad. I mean, these are all not wartime measures, but it's part of a move to sort of recognize that the federal government was a much stronger, much more central institution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Government Policies During the Civil War",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Government Power and Individual Rights",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Relationship between the States and National Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "ad669dda-f8a3-4305-9f5d-6efd4195e9ee"
+    },
+    {
+      "start_time": 651,
+      "end_time": 678,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And then part and parcel with that, Jeremi, is as technology has evolved, the Constitution insofar as it gives Congress the power to regulate interstate commerce, commerce looks a lot different today than it did in 1787, 1788. I mean, I used to play this game with my students when I taught at American University in D.C., where we'd be talking about the Commerce Clause, and I'd ask them to look down at their desks and find anything on their person that didn't travel across state lines."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "802c124c-aed4-4059-9cda-ed3b06c30bcd"
+    },
+    {
+      "start_time": 680,
+      "end_time": 682,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's actually a little harder to do in Texas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "45499fae-9e1c-48d8-94a1-c2bcd9f67ac0"
+    },
+    {
+      "start_time": 683,
+      "end_time": 708,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So I think it's both a methodological position, Jeremi, that originalism is what produces this respect for federalism, but also in some respects, a very sort of static understanding of the Constitution that's grounded in the notion that in the abstract, given Congress, given the federal government too much power, is just bad."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "41962383-df5d-4f67-85b0-3de6cb4fdf91"
+    },
+    {
+      "start_time": 708,
+      "end_time": 718,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so the default proposition should be limiting that power, if not to the text of the Constitution, then to sort of clear implications from the text."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "547d4dea-32ef-482a-bc21-104102f83cfd"
+    },
+    {
+      "start_time": 719,
+      "end_time": 723,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So the obvious question that has to be asked is how much of that is really about race?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4cc9fda2-0a93-42a9-acd1-a52d2a7331e1"
+    },
+    {
+      "start_time": 724,
+      "end_time": 731,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One of the seminal moments, of course, for Rehnquist and others, right, is the Civil Rights Revolution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6d06e300-2df2-4b8b-b2e5-b22b7c1f7ad5"
+    },
+    {
+      "start_time": 731,
+      "end_time": 749,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Is this really a political response to the Civil Rights Revolution? I think it is in part. I think, you know, Jeremi, I think it's hard to generalize at that level of abstraction, but I think for some folks, race and the Civil Rights Movement was either a motivating cause or an indirect cause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Constitutional Interpretations of Federalism",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "dbc56835-71d8-4f87-9faa-a1b1883e300e"
+    },
+    {
+      "start_time": 749,
+      "end_time": 751,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I mean that in two different respects."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "f1d9b9f7-3798-4ea7-bbba-c73794901bb7"
+    },
+    {
+      "start_time": 751,
+      "end_time": 794,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So one, Congress responds to the Civil Rights Movement by passing some of the most aggressive federal legislation in American history, but grounds at least one of those statutes, the Civil Rights Act of 1964, principally in the Commerce Clause, right? And actually not in the Reconstruction power to enforce the 14th Amendment, at least in part because Congress was trying to avoid an old Supreme Court case called the Civil Rights Cases that had made it impossible to use the 14th Amendment to regulate private conduct. And so I think, you know, the real sort of full extent of the Commerce Clause had become sort of apparent and capitalized upon by Congress and the Civil Rights Movement. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Policy and the Branches of Government",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Structures, Powers, and Functions of Congress",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Constitutional Interpretations of Federalism",
+          "category": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "9f1ab4b5-c249-40a2-b733-019f2fa8bea1"
+    },
+    {
+      "start_time": 794,
+      "end_time": 817,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That was part of the pushback, the Voting Rights Act and sort of singling out states for preclearance treatment if they had a pattern of voting discrimination. Yeah, I mean, I think, you know, whether overt or not, Jeremi, I think it's impossible to disentangle the role of race and the Civil Rights Movement from, you know, the modern federalism that characterizes so many conservatives."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Policy and the Branches of Government",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Structures, Powers, and Functions of Congress",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "d4432a4c-bdc5-4e8d-9656-8c2e006cd77e"
+    },
+    {
+      "start_time": 819,
+      "end_time": 822,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Why such the emphasis, why such an emphasis on states?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "dcf58fc7-3575-41f1-9571-ba8b58ce1561"
+    },
+    {
+      "start_time": 822,
+      "end_time": 829,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, other countries that have similar federal systems have provinces and regions similar to states."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "4f19a579-8652-4bca-9d80-2b7a1749a71b"
+    },
+    {
+      "start_time": 829,
+      "end_time": 834,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But in the United States, we seem to have not only a legal emphasis on states, but also a cultural emphasis on states."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "cdda61af-a979-4712-b636-55f4440ee626"
+    },
+    {
+      "start_time": 835,
+      "end_time": 836,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, it's the right question."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "378cf30d-c100-4f22-a8a9-165c30030762"
+    },
+    {
+      "start_time": 836,
+      "end_time": 838,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I don't have a great answer."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "baedc95c-7e53-4ab9-ab63-c7e4f8ec6559"
+    },
+    {
+      "start_time": 838,
+      "end_time": 843,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, you know, the story you'll hear is, you know, that, of course, our country was founded."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "2cb3f791-ed92-46d1-ab95-dc069c899490"
+    },
+    {
+      "start_time": 845,
+      "end_time": 847,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, this is the controversial question."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "f3cbeb6d-374f-467f-8ec8-1451e838d90a"
+    },
+    {
+      "start_time": 847,
+      "end_time": 850,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Our country was founded, some folks will tell you, by states, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "7da40f83-f37c-4061-9748-8a57efd38362"
+    },
+    {
+      "start_time": 850,
+      "end_time": 854,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That is to say, 13 states got together and agreed to form a country."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "12973f65-0785-4659-a921-3b0ebda1015b"
+    },
+    {
+      "start_time": 855,
+      "end_time": 858,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, that's not the story the Supreme Court really has endorsed."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "84fb1601-3f91-48de-9e9e-3722aecdbee8"
+    },
+    {
+      "start_time": 858,
+      "end_time": 887,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, the Chief Justice John Marshall, in his seminal opinion in McCulloch versus Maryland, which really is the decision that comes as close as any to explaining how the Constitution came to be. One of the most important things he holds in McCulloch is that the Constitution was not created by the states, it was created by the people. And, you know, that, and he points, for example, to the fact that the preamble of the Constitution originally said, we, the people of, and then it listed the 13 states. - Right. - And they changed that to just we the people of the United States."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Ideals of Democracy",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Relationship between the States and National Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Constitutional Interpretations of Federalism",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "e5df9c95-520b-43d7-8f6f-45e54f42d5e8"
+    },
+    {
+      "start_time": 888,
+      "end_time": 896,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So I, you know, I think part of it is this notion that there was a surrender of sovereignty when the states entered the Union."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "f46aff68-0e51-4636-8cf7-5cc18461579e"
+    },
+    {
+      "start_time": 897,
+      "end_time": 903,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But guys, I mean, even that, even that concept, I think is factually flawed."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "68de9f08-a632-4278-b1e4-0b414f0ddd1b"
+    },
+    {
+      "start_time": 903,
+      "end_time": 911,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, if we want to talk about numbers, yes, the original 13 colonies were independent states at the time that they agreed to join the United States."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "af88179d-d3e6-4a60-bb71-34d5e47aa69a"
+    },
+    {
+      "start_time": 911,
+      "end_time": 916,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And then at the time, you know, they arguably had that sovereignty still at the time that they decided to ratify the Constitution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "9980b143-b6ef-49a1-9b86-eb72b326bce3"
+    },
+    {
+      "start_time": 916,
+      "end_time": 925,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But other than those 13 colonies slash states, you know, I think what four other states were independent countries at the time they joined the Union."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "979a3854-7445-452e-944c-a25b41e6912b"
+    },
+    {
+      "start_time": 925,
+      "end_time": 931,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So Texas, California, Hawaii, and I always, I've always forget the fourth one."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "ebb74036-0bcc-47aa-b781-184f70c010f0"
+    },
+    {
+      "start_time": 931,
+      "end_time": 932,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think Vermont."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a74aa2dd-0fa5-438d-b788-aff15668f67f"
+    },
+    {
+      "start_time": 933,
+      "end_time": 933,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Indeed."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "6dc56e04-ca73-4e25-b91b-4db0786c4085"
+    },
+    {
+      "start_time": 933,
+      "end_time": 944,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, but so that leaves well over 30, right, well over 60% of the current states as entities that had no existence before they were states, they were federal territories."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "e629e37a-3e42-4144-b8d3-a948a9325f97"
+    },
+    {
+      "start_time": 945,
+      "end_time": 950,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so if we talk about like Oklahoma, for example, Oklahoma was a federal territory."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "ba32049b-933e-49a3-978a-c27536671cd8"
+    },
+    {
+      "start_time": 950,
+      "end_time": 957,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the notion that, you know, when it became a state, it had all of this residual sovereignty that was then therefore a critical part of respecting the Constitution."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b5f8b199-5aa1-43f7-a43b-f04ff97f5f2e"
+    },
+    {
+      "start_time": 958,
+      "end_time": 967,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, I think that's, I think that's a central hook for much of this modern analysis, but also a flawed premise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "f9203fd9-e223-4792-a1e3-d8e42fc2de02"
+    },
+    {
+      "start_time": 968,
+      "end_time": 982,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The other piece of this, and I think we can't, you know, leave this out of the story is, you know, the states, the role of states and federalism, I think has become an increasingly critical hill to die on for Republicans."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "2d2a0e02-875b-4915-89f1-e54e7713aac8"
+    },
+    {
+      "start_time": 983,
+      "end_time": 1010,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I mean, Republicans, not conservatives, as the sort of demographics of the country have shifted, where, you know, protecting against inroads that would, you know, dilute the power of small states in the Senate, or expanding the House of Representatives, like preserving the relative political power, the relatively unequal political power of small, typically, you know, not always, but typically Republican states has become a really important part of this mission."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "9cad43e3-1fdf-4aa2-ba00-ae923434e182"
+    },
+    {
+      "start_time": 1010,
+      "end_time": 1014,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a big part of why there's opposition to statehood for DC and Puerto Rico, for example."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "bd068212-604a-40fe-8509-9621c00a9301"
+    },
+    {
+      "start_time": 1014,
+      "end_time": 1033,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so, you know, I think federalism is both a sort of abstract principle that's easy to get behind, and it has become a wedge to be deployed in appropriate circumstances, to preserve particular conceptions of Republican political power in our modern and current polity."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "129a8914-6021-49a4-980c-9407c30ee113"
+    },
+    {
+      "start_time": 1034,
+      "end_time": 1037,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's such a helpful answer, Stephen."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ea3003af-16ef-476f-88fc-243309442a8c"
+    },
+    {
+      "start_time": 1037,
+      "end_time": 1043,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It reminds me of many of the debates, of course, that you already referred to surrounding the Civil War."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d05efe64-f66d-4344-be63-489d8e54baab"
+    },
+    {
+      "start_time": 1043,
+      "end_time": 1052,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One of the great speeches, of course, in American history, Lincoln's Cooper Union Address, he makes precisely the point you make, which is that actually the states don't exist without the federal government."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6b1bfdf5-98c6-4a30-99a3-15d1eec0c8d9"
+    },
+    {
+      "start_time": 1053,
+      "end_time": 1053,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Exactly so."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "01534199-19e1-4a7c-bffc-3d50fad617a3"
+    },
+    {
+      "start_time": 1054,
+      "end_time": 1064,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And that the states all chose to join the union rather than, you know, go their own way, which, you know, I mean, that's especially true of the states that had some modicum of independence beforehand."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "e19725e0-8886-40ee-b834-09f0c84a21be"
+    },
+    {
+      "start_time": 1064,
+      "end_time": 1066,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Exactly, exactly."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d009d6d9-c6c6-4bf7-a07b-7f555bd9bc1a"
+    },
+    {
+      "start_time": 1066,
+      "end_time": 1095,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So the question this leads to quite naturally is if there's been this federalism revolution among, in particular, Republicans serving perhaps their principled\ninterests, but also maybe their political interests, why have we now seen, particularly\nin the last few years, but not exclusively in these last few years, what seemed to be a set\nof policy positions taken by Republican leadership in the United States that seems to run against\nexactly those principles?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "21903199-6611-49cf-8860-fe52ef02f232"
+    },
+    {
+      "start_time": 1096,
+      "end_time": 1154,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I mean, at the risk of being cynical, I mean, I think that the fealty for federalism on the part of national politicians, and this is not true just of Republicans. I think Democrats are guilty of the same phenomenon. That federalism is especially popular when someone else is in charge. And it's especially unpopular when you're in charge. And so, you know, I think we saw a heck of a lot about federalism from Republicans when, you know, President Obama was in office and when Democrats controlled one or both chambers of Congress for various points of his presidency, just as, you know, obviously now it's the Democrats, I think, who are beating the drum the loudest on federalism in the age of Trump. You know, the reality is our polity being what it is, there are always going to be a handful of states that are vehemently opposed to the current president. And I think the question is, you know, to what extent are we being consistent in our views of what federalism requires and what it doesn't?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Ideologies of Political Parties",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Changes in Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Challenges of the 21st Century",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "5d413b50-25b6-4fc9-b1e3-a1e47ab315e5"
+    },
+    {
+      "start_time": 1155,
+      "end_time": 1166,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think that makes sense, but it's just, it's so striking that if federalism means anything, and you quoted Rehnquist in your Washington Post piece, I think, on this, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b63b7e69-34c4-4c02-9cc0-26e3f9942e3e"
+    },
+    {
+      "start_time": 1166,
+      "end_time": 1173,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "\"If federalism means anything, it's that the federal government shouldn't be sending its forces in to patrol your streets.\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f466087f-8f19-4c24-9fd3-b08f2528b99c"
+    },
+    {
+      "start_time": 1174,
+      "end_time": 1178,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But yet, now the debate, as you say, seems to have flipped on this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "66442b49-82c2-46cc-aa42-e05ae0ec7802"
+    },
+    {
+      "start_time": 1178,
+      "end_time": 1180,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How should we understand that debate today?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "236f42ca-ecc3-44ef-bcb4-c8c75c4546d2"
+    },
+    {
+      "start_time": 1181,
+      "end_time": 1190,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I mean, I think the, you know, I think the debate, first of all, I think the Portland story is a lot more complicated than a lot of the headlines are making it out to be."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "94aee82b-470c-4564-ac10-dba831022bad"
+    },
+    {
+      "start_time": 1190,
+      "end_time": 1200,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because I think in Portland, we're seeing the convergence of areas of clear federal authority and areas of incredibly questionable federal authority."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "8971ae71-a4ce-4ee3-bd4c-b9e99b281056"
+    },
+    {
+      "start_time": 1201,
+      "end_time": 1212,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so, you know, depending upon your priors, you can point to one or the other and say, what's going on in Portland is perfectly legitimate, or what's going on is, you know, one step short of the brown shirts, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "c7a8d846-e871-4c90-8078-db8d1b273bac"
+    },
+    {
+      "start_time": 1212,
+      "end_time": 1213,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, it's, you know, pick your poison."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "5162ee1b-6d58-45f5-ac80-ba7257afaed7"
+    },
+    {
+      "start_time": 1215,
+      "end_time": 1219,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I, you know, Jeremi, I think there are folks who have been consistent."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "754c10d4-cdeb-46c8-88cb-b349817ad44e"
+    },
+    {
+      "start_time": 1219,
+      "end_time": 1226,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, I think so, for example, even the most progressive Democrats would never have endorsed the proposition that federalism means nothing, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "81599fd6-4d0a-4fa5-b9c8-4f96252d1e80"
+    },
+    {
+      "start_time": 1226,
+      "end_time": 1230,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Would never have thought that, like, there was no room for states and there was nothing for states to do."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "5f5afb61-a5cf-41ed-8710-f9dd23a71d1c"
+    },
+    {
+      "start_time": 1231,
+      "end_time": 1267,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think what's especially problematic to me is that, you know, there was never a point where Democrats were as methodologically committed and philosophically committed to federalism as Republicans were. And so that's why, to me, what I see as the hypocrisy of the folks who today see no problem with what the president's doing rings a little more strongly than, you know, Democrats who all of a sudden are, you know, sort of sounding the alarms about, or Democrats who are not as quick to sound the alarms about federalism when a Democrat's in charge. Like, I think, you know, one of those seems more inconsistent with core principles than the other."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Ideology and Policymaking",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Ideologies of Political Parties",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Changes in Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Challenges of the 21st Century",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "84424a85-ac0d-44e9-b9dd-761666052b7a"
+    },
+    {
+      "start_time": 1268,
+      "end_time": 1274,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Is there a federalist argument to be made for what we're seeing in Portland?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "00ac99d6-c2bf-414e-a993-15c43c54676e"
+    },
+    {
+      "start_time": 1274,
+      "end_time": 1277,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It seems as if the attorney general is trying to make that argument, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "05d21959-f653-4b3c-827a-9d7f0a7bd610"
+    },
+    {
+      "start_time": 1277,
+      "end_time": 1281,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He argues that these forces have been sent in to protect federal courthouses."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "bb839404-0b7d-4210-b875-6e0df0930fcf"
+    },
+    {
+      "start_time": 1281,
+      "end_time": 1282,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "e250168e-49a3-4e5a-b53a-a1ae9e854e03"
+    },
+    {
+      "start_time": 1282,
+      "end_time": 1285,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, and this is where I think we have to separate out, you know, the good from the bad, from the ugly."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "9f8b026d-ce7d-4b9b-91af-b830f7921a97"
+    },
+    {
+      "start_time": 1286,
+      "end_time": 1301,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, I think there's no question under any conception of federalism that the federal government has both the right and perhaps even the obligation to defend itself, to protect federal property, to protect federal officers, to investigate uniquely federal crimes, whatever those happen to be."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "6dfbb606-afe0-4d7b-a262-58a1d7114d08"
+    },
+    {
+      "start_time": 1302,
+      "end_time": 1317,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think where the real controversy starts vis-a-vis Portland is, you know, do we think it's appropriate for the federal government to be sending in such a large response force in a context in which they're doing more than that, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "709ecc36-6c74-4758-a01c-9a25dd59a97b"
+    },
+    {
+      "start_time": 1317,
+      "end_time": 1330,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So that is to say in a context in which they're not just forming a phalanx around the federal courthouse, but they're actually going out onto the streets and engaging with the protesters, you know, where they're trying to basically be effectively riot control."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "14e793e2-be8b-474c-ad6a-45d7204b93be"
+    },
+    {
+      "start_time": 1330,
+      "end_time": 1365,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so this is where I think the events of the last fortnight in Portland really illustrate the nuance of federalism, which is that, you know, one can believe perfectly reasonably that the federal government has tons of power to protect federal buildings, to enforce federal laws, to do everything that the government says it's doing in Portland, but actually that it's crossing the line repeatedly when it goes after protesters who haven't violated any federal statutes, when it, you know, shows force, you know, blocks and blocks away from any federal property, when it arrests individuals arguably without probable cause."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Ideology and Social Policy",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Challenges of the 21st Century",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "4d8614ff-e85f-4e0e-93e7-0a558759c382"
+    },
+    {
+      "start_time": 1365,
+      "end_time": 1368,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think, Jeremi, that's the tricky part is that, you"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "1c89601d-9e97-4702-842a-0e86ea4ecdf2"
+    },
+    {
+      "start_time": 1368,
+      "end_time": 1374,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "know, the concern is both legally about abusing the authorities and also optically about"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "281d4ae0-405a-4415-9bf9-fbc331a5d796"
+    },
+    {
+      "start_time": 1374,
+      "end_time": 1380,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "setting it up as sort of a, you know, federal government versus state scenario, whereas,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b1041035-9023-409d-8d51-281743bf04b2"
+    },
+    {
+      "start_time": 1380,
+      "end_time": 1385,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "you know, so much of the modern mantra has been that the federal government is, you know,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "8f255a17-dea7-457c-8d3a-b670b8142adb"
+    },
+    {
+      "start_time": 1385,
+      "end_time": 1390,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "supporting and cooperating, is backstopping on the states, not adverse to them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "8c6a7390-2696-4b97-9be6-f33848621e9a"
+    },
+    {
+      "start_time": 1390,
+      "end_time": 1390,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d0a80a9f-b35f-4920-9f60-c7bed9227a2c"
+    },
+    {
+      "start_time": 1390,
+      "end_time": 1403,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, and I will say as a historian, it is actually very rare in our history, it's not unprecedented, but it's very rare that the federal government does send force into a local community without the consent of some local leadership."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0491b0a8-facc-42a1-a80d-db2e3b97a9bb"
+    },
+    {
+      "start_time": 1403,
+      "end_time": 1426,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, and Jeremi, and the examples are with maybe a handful of exceptions, the examples of that happening are all contexts in which it was because the local community was fundamentally averse to the relevant federal statutes, right? So, you know, during the civil rights movement, I mean, Eisenhower, Johnson, sorry, Eisenhower, Kennedy, and Johnson, all send troops into different southern states to enforce desegregation orders."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Federalism in Action",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Relationship between the States and National Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Early Steps in the Civil Rights Movement (1940s and 1950s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "1ccc116e-4951-4a17-ab15-330eea505b88"
+    },
+    {
+      "start_time": 1427,
+      "end_time": 1430,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I don't see those as being of a peace with Portland, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "87f5ff3d-9698-4505-928e-fd364d2d367f"
+    },
+    {
+      "start_time": 1430,
+      "end_time": 1441,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because I don't, you know, whoever the president wants to pin the blame on for the violence in Portland, it's not the state of Oregon, and it's not the city of Portland."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "803c1ceb-45c3-4c87-a2d6-4343a19dec2d"
+    },
+    {
+      "start_time": 1441,
+      "end_time": 1454,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so, you know, the notion that those prior examples set a precedent for federal overriding of local authority, it's true to me, Jeremi, but it doesn't answer the question of whether it's appropriate here."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b7643a3f-5891-4765-8466-72d5d5d1fffe"
+    },
+    {
+      "start_time": 1455,
+      "end_time": 1455,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9a8b0502-47e1-4a29-96be-cf8d0618792d"
+    },
+    {
+      "start_time": 1455,
+      "end_time": 1466,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Now, does it matter, Steve, who the federal government sends in? In the past, it's generally been members of the military that have been sent in the examples you gave. Does it matter in this case that it's Department of Homeland Security?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "tag": "The Bureaucracy",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "51d5da46-ed3d-49ff-9140-accac09bc38d"
+    },
+    {
+      "start_time": 1466,
+      "end_time": 1494,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So I think, I don't think it matters constitutionally. I think it does matter as a matter of statute. And so to be a nerdy lawyer for a second, you know, the Congress, for better or for worse, has parceled out who has which authorities when it comes to this kind of federal response. And one of the, I guess, ironies is that Congress has actually given far more power to the military in this context than to law enforcement on the theory that the military mission is so radically different from the law enforcement mission."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Policy and the Branches of Government",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "4709d80f-52dd-4e5f-80ac-d9228f1ad646"
+    },
+    {
+      "start_time": 1494,
+      "end_time": 1556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So this would actually, Jeremi, be a different story. If President Trump had sent in, you know, the Oregon National Guard or the Army to restore order in Portland, where the relevant statutes don't sort of parse out one by one what the authorities are, where they just say, go in and clean up the mess, versus, you know, using this very specific authority given to the Department of Homeland Security after 9-11 to use any CBP or any DHS officers, including Customs and Border Protection, but only, Jeremi, for five specifically delineated functions, none of which run to riot control or shows of force or, you know, protest interdiction. And so I think it matters as a matter of sort of technical statute, which authorities the government's using. And I think it matters optically, because I think, you know, there's a reason why President Trump is using CBP, as opposed to any other federal agency. It's because, you know, he has more control. It's because he wants the visuals of, you know, CBPs like lining up like that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Expansion of Presidential Power",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Roles and Powers of the President",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Discretionary and Rulemaking Authority",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "The Bureaucracy",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "478751a6-befc-402b-ac98-60b56e05bd27"
+    },
+    {
+      "start_time": 1557,
+      "end_time": 1562,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think all that sort of, you know, it doesn't necessarily sound, Jeremi, in constitutional rules."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "9050c3cc-21b3-4fb2-bbe8-0f04935de39a"
+    },
+    {
+      "start_time": 1562,
+      "end_time": 1568,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think it does sound in constitutional norms about the appropriate division of federal and state authority."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "9ad66893-9b3b-40bd-b5d2-d1d1018ac77f"
+    },
+    {
+      "start_time": 1569,
+      "end_time": 1575,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The problem, as we've seen over and over again during this administration, is that those norms, you know, don't necessarily mean that much to the current president."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "3c2937f0-4ffa-4559-b03a-2fd2f87727f8"
+    },
+    {
+      "start_time": 1576,
+      "end_time": 1576,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "fee8047d-daf9-413f-b514-832924ad044e"
+    },
+    {
+      "start_time": 1576,
+      "end_time": 1584,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's also very likely that he's sending these forces in from Customs and Border Patrol, because he'd prefer to send the military forces in, but they won't go."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d369e77c-b192-4083-8042-f7f6d501c9b3"
+    },
+    {
+      "start_time": 1585,
+      "end_time": 1587,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, they won't go or they won't do what he wants them to do."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "1597cff1-2bd6-43cd-b0fe-6a2becd9db37"
+    },
+    {
+      "start_time": 1587,
+      "end_time": 1591,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, I think, you know, the military, I mean, the Oregon National Guard is actually trained in this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "68de9525-65f6-43c2-947c-a5f1ba6c4fe1"
+    },
+    {
+      "start_time": 1592,
+      "end_time": 1597,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The relevant divisions of the army or the relevant units and regiments from the army are trained in how to do this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "e806df82-64de-493b-b6cc-9cf3b07130d3"
+    },
+    {
+      "start_time": 1597,
+      "end_time": 1604,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so it's entirely possible that, you know, the military, I don't know if they wouldn't go, Jeremi, but I don't know that they would go and produce the visuals the president wants."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "9c03ce48-6c49-4618-9b88-a2fcdc77168d"
+    },
+    {
+      "start_time": 1605,
+      "end_time": 1606,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, he wouldn't do what he wants them to do."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "93441aee-b6b5-47b8-bce0-b2385db7a16c"
+    },
+    {
+      "start_time": 1607,
+      "end_time": 1607,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "3113700c-5148-4640-bb01-d95c07eb334d"
+    },
+    {
+      "start_time": 1607,
+      "end_time": 1611,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And, and, and, you know, that ought to be an indictment of the whole thing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "4e4fc1b7-9f53-4c52-b252-11c5ae1f549c"
+    },
+    {
+      "start_time": 1611,
+      "end_time": 1618,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But of course, you know, in the day and age we live in, of course, you know, folks, folks are looking for any justification to defend what the president's doing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "c0079930-1812-411b-9acc-76a839f5f532"
+    },
+    {
+      "start_time": 1618,
+      "end_time": 1634,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so the fact that we can point to pictures of damage to one of the courthouses, and the fact that we can point to individual episodes of violence directed toward federal officers, you know, for, for far too many people, that's enough to justify everything the federal government's doing in Portland."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "92200bb8-d84d-4c66-8c2a-f6bbde457ef8"
+    },
+    {
+      "start_time": 1635,
+      "end_time": 1641,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And, you know, that's the part that makes me nervous, because we ought to be able to say, yes, you can go this far, but no further."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b87ac3d5-700e-459c-b73f-b1757c9479ee"
+    },
+    {
+      "start_time": 1642,
+      "end_time": 1644,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Where will change come from?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "5cd2fbb9-cd99-4e49-9dd2-43b84071d4fb"
+    },
+    {
+      "start_time": 1644,
+      "end_time": 1646,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Where will we see a redefinition of federalism?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "7053a6d7-8ece-46b7-96c3-ea0c5a5c7ad1"
+    },
+    {
+      "start_time": 1646,
+      "end_time": 1655,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's hard to see it playing out at a local level in states that are now in many cases controlled by super majorities of either party."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "168aa72d-db3f-4a5f-8508-a22d04133ade"
+    },
+    {
+      "start_time": 1656,
+      "end_time": 1661,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How, how will we, how will we see a redefinition of federalism for a new generation of politicians?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "111fb889-8ef4-40ce-918b-dd4e3e034580"
+    },
+    {
+      "start_time": 1662,
+      "end_time": 1664,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I think, I think we'll see two different things."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "9c80a256-55c9-4a46-b086-e33e0c5b4d37"
+    },
+    {
+      "start_time": 1664,
+      "end_time": 1669,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, I think one, you know, a lot of the, what we think of as the sort of the rules of federalism really are statutory."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "30be538b-7bca-4cd4-ab71-17de3400127e"
+    },
+    {
+      "start_time": 1670,
+      "end_time": 1733,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, you know, the authority that the president's using to send these officers into Portland is only because Congress has given him that authority. And so it's entirely possible that one of the many lessons Congress is going to take away from, you know, not just what's happened in Portland, but also what happened in DC last month, is to be much more specific and careful in giving these kinds of powers to any president. So I think we'll see a lot of statutory reforms that may not be sort of couched in terms of federalism, but that will actually have, you know, federalism effects insofar as they limit what the federal government can do. But also, I mean, I think, you know, this is where the Supreme Court looms large. I mean, this is, you know, the one of the consequences of a solidly entrenched conservative majority on the court is, I think, very little appetite to revisit federalism or to sort of tilt the scale back toward the federal government as a constitutional matter. And, you know, that's where I think who makes the next appointment to the court, how the balance of the court shifts in the next 10, 15, 20 years is, you know, once again, going to be part of the story."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Policy and the Branches of Government",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Checks on the Presidency",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Roles and Powers of the President",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Expansion of Presidential Power",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Constitutional Interpretations of Federalism",
+          "category": "Foundations of American Democracy"
+        }
+      ],
+      "uuid": "d06b49fa-b4ab-4d53-aea2-e82f051be40e"
+    },
+    {
+      "start_time": 1733,
+      "end_time": 1741,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Are we likely, Steve, to see also a flowering of new writing by yourself and others on federalism, some new thinking about it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "57be0e44-ba55-4de2-a9e0-be6f5f7e7d8d"
+    },
+    {
+      "start_time": 1742,
+      "end_time": 1742,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Maybe."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "4365bd41-27bc-4182-97e8-80fc21555029"
+    },
+    {
+      "start_time": 1742,
+      "end_time": 1749,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, you know, at the risk of getting a lot of my colleagues into trouble, I'm not sure there's that much new to say about federalism."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "1736127e-6ec4-4c76-a716-14be925416fc"
+    },
+    {
+      "start_time": 1749,
+      "end_time": 1798,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, there is, you know,for the better part of the last 10 or 15 years, there has been this resurgence of progressive federalism scholarship led, although not only, but I think principally by Heather Gerken, who's now the dean of the Yale Law School, and Jessica Bowman Pozen at Columbia, sort of cooperative federalism and how, you know, there's actually a lot, you know, why progressives should not fear federalism, why there's a lot more for good government to come from finding ways to incentivize\nstates and local governments to actually cooperate with the federal government and vice versa. You know, I don't know that there's any great new insight to divine beyond that move, the notion that like federalism is not, federalism does not have to just be pro-conservative."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "c4a82685-e1bd-43a7-a663-373ba0436205"
+    },
+    {
+      "start_time": 1799,
+      "end_time": 1839,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But I also think, you know, the sort of, there's this metaphysical question about Trump that I think is going to infect, you know, Jeremi, at least legal scholarship, and I'm sure political science scholarship as well, which is to what extent are we all going to be looking at Trump as just this aberrational moment, and then we return to the normal things we fight over? And to what extent have we now actually so fundamentally shifted the rules of the game that prior conceptions of what the scholarly debates were, are, you know, antiquated and vestigial. And now we're fighting over much more basic ideas, not like, is there such a thing as federalism, but rather, you know, do we actually believe that anyone's going to enforce it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Ideology and Policymaking",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Challenges of the 21st Century",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "c9c848cf-dda3-4663-b5cf-268c4de92ec4"
+    },
+    {
+      "start_time": 1840,
+      "end_time": 1854,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so, you know, I actually think it's a much messier, deeper, scarier question about the extent to which any of those great classical debates are going to matter in the ivory tower or elsewhere in the, in the coming, you know, months and years."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "7dbeb5d2-d526-48bd-92d3-86def10d9ebf"
+    },
+    {
+      "start_time": 1855,
+      "end_time": 1865,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It also seems though, a little bit, a little bit hopeful, though, that we all seem to agree with, with the basic concept of federalism, that we need federalism and division of powers."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "e329d0de-c8b3-4811-9302-7eb68e453b10"
+    },
+    {
+      "start_time": 1865,
+      "end_time": 1877,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And it's more that we need to go beyond the different political title ways to understand how federalism can become something that defines our institutions beyond politics."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "486098fe-91bf-42d2-8b0a-98d078d0a59d"
+    },
+    {
+      "start_time": 1879,
+      "end_time": 1880,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I like that phrasing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "49c33064-5859-4076-8fd5-f32a9024c792"
+    },
+    {
+      "start_time": 1881,
+      "end_time": 1883,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I guess I just, I'm not sure, do we all agree?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "c1369ce0-e117-4f1c-b744-262cb2974e79"
+    },
+    {
+      "start_time": 1883,
+      "end_time": 1904,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, you know, I think, you know, if you watch Fox News, if you look at right wing social media, you know, I can't even count on one hand, the number of, of highly visible commentators who are criticizing the president for anything about Portland, and who are falling back on federalism, you know, about anything."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b0c58d3d-f424-4b14-9b4b-cd571a5a2d52"
+    },
+    {
+      "start_time": 1904,
+      "end_time": 1921,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, there's, there's this remarkable op-ed that John Yoo published the other day, John Yoo, alum of the Bush Administration Office of Legal Counsel and a law professor at Berkeley, where he was arguing against a hypothetical future national mask mandate from a President Biden."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "90488fd8-f218-45cf-913f-58a568528066"
+    },
+    {
+      "start_time": 1923,
+      "end_time": 1935,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And what I found striking about the op-ed is that there are all these paragraphs in it that were not about masks specifically, that should have been, that could have been repurposed to criticize what Trump was doing in Portland."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "c503d3d6-ce8a-4a51-857d-c57daa242639"
+    },
+    {
+      "start_time": 1935,
+      "end_time": 1937,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And there's nary a word about Portland."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "71dc0d8f-9f95-45eb-b580-2ef924b1e1ef"
+    },
+    {
+      "start_time": 1938,
+      "end_time": 1964,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so I guess, you know, my concern is that there is a tendency on the part of too many people, you know, I think on both sides, but I at least see it more on the on the on the president side, to sort of abandon all principles in the name of winning. And, and I think, you know, that that's what I say when I, when I worry about whether we're going to get back to a point where the principles actually are doing work. That's the question, that's the central question that the, you know, after Trump leaves me with."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Ideology and Policymaking",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Challenges of the 21st Century",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "fa632443-d2df-41d4-9341-a4c8268ffa83"
+    },
+    {
+      "start_time": 1965,
+      "end_time": 1968,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I guess that's the the appropriate question for us to close on Steve."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "50f8148e-47db-4e93-8c7c-eb5b39662ce2"
+    },
+    {
+      "start_time": 1969,
+      "end_time": 1974,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One of the purposes of our podcast is to use history and scholarship to better understand our world."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f74995dd-d045-4620-b68a-276eb76dc553"
+    },
+    {
+      "start_time": 1974,
+      "end_time": 1977,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You've certainly helped with that, but also to change our world."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ef848b1a-c014-4736-a16f-1a0132457e5a"
+    },
+    {
+      "start_time": 1977,
+      "end_time": 1984,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And it does seem to me that at the core of democracy is the notion that power matters, but it can't be only power."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "014e604c-c606-42ad-9fbb-349d93b99a9a"
+    },
+    {
+      "start_time": 1984,
+      "end_time": 1986,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It can't be a Hobbesian world."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3250bcd5-6aa8-4d4f-bacb-228aa6ca123e"
+    },
+    {
+      "start_time": 1987,
+      "end_time": 2001,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so what, what are your strategies for making principles matter, even if we can't agree on the principles again, getting us beyond what to me also, and I think you've implied this, often looks like a sort of after the fact, a post hoc justification."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "43f89dac-c944-4de8-993c-907427a7ae66"
+    },
+    {
+      "start_time": 2002,
+      "end_time": 2005,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, I mean, I think the first step, Jeremi is, is nuance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b2784295-f155-43b0-867d-022dd1bc9b1f"
+    },
+    {
+      "start_time": 2005,
+      "end_time": 2007,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think that's where the podcast helps."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "8d6084a1-fef4-4756-827a-cdf6b67d8fe2"
+    },
+    {
+      "start_time": 2008,
+      "end_time": 2010,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And that's, you know, certainly a lot of the work I try."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "1ab81bcf-2601-41a6-979e-fcff79286cac"
+    },
+    {
+      "start_time": 2010,
+      "end_time": 2013,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, you know, I, my, my wife mocks me all the time for how much I'm on Twitter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "cd37c404-56cf-425d-9554-97101e65d7e9"
+    },
+    {
+      "start_time": 2014,
+      "end_time": 2015,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And she's right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "a83a17d5-1330-4b30-9c99-da01911538ac"
+    },
+    {
+      "start_time": 2015,
+      "end_time": 2020,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But like, you know, I, I, my, my best defense of being on Twitter is trying to raise the level of public debate."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "7fd7762c-a109-492d-9fd1-461ee0324157"
+    },
+    {
+      "start_time": 2021,
+      "end_time": 2024,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You do that with mixed effects."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "4cf6c596-d03d-4009-a855-8f9975844e57"
+    },
+    {
+      "start_time": 2024,
+      "end_time": 2039,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think, you know, that because I think the first step toward that is, is having the ability to see nuance, having the ability to see that, like the guy, you know, the, the politician I like is doing something that could be used for things I don't like which we've all sort of forgotten how to do."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "39f19795-e67e-4f22-9ec9-e6d2258ccbca"
+    },
+    {
+      "start_time": 2040,
+      "end_time": 2048,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think the next step is getting institutions to reassert their authority at the expense of their, you know, fellow politic, partisan travelers, right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "c40422a4-52b0-43a8-b151-d368f664b5df"
+    },
+    {
+      "start_time": 2048,
+      "end_time": 2059,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, you know, get back to a place where the separation of powers matters more than the separation of parties where, you know, Democrats in Congress are actually willing to rein in a Democratic president and vice versa for Republicans."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "7ccae803-8f6e-40f9-b629-0f52e1086142"
+    },
+    {
+      "start_time": 2061,
+      "end_time": 2065,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And, you know, Jeremi I think a lot of that comes from who were elected and why we're electing them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "479895a8-705a-47b7-89ef-9dbeba69f86a"
+    },
+    {
+      "start_time": 2065,
+      "end_time": 2071,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I'm, you know, I'm the amateur here when we talk about the polarization of the American polity."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "cd868bb6-6926-4ef5-a84e-b18383df6d49"
+    },
+    {
+      "start_time": 2071,
+      "end_time": 2074,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But, you know, one of the, one of the reasons why I'm vehemently opposed"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "bd356c86-bf4e-4a2f-879f-4f35cb9263c6"
+    },
+    {
+      "start_time": 2074,
+      "end_time": 2080,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "to, to partisan gerrymandering is because I think it has the effect of removing those voices from"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "ddf626ad-29a5-4e01-a6e9-38abc901593b"
+    },
+    {
+      "start_time": 2080,
+      "end_time": 2085,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the legislature where, you know, if, if, if all that matters is whether you were in your primary,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "0e4c1c80-9ab2-4f37-8e05-878a007353bf"
+    },
+    {
+      "start_time": 2085,
+      "end_time": 2089,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "as opposed to your general, you're going to run to your party's extreme, which means you're not"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "4b50feaf-a9cd-4cc0-a8db-54fed26c25c0"
+    },
+    {
+      "start_time": 2089,
+      "end_time": 2090,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "going to be interested in compromise."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "650f6704-6665-4eb0-a121-d042dd6ae2a6"
+    },
+    {
+      "start_time": 2090,
+      "end_time": 2092,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You're not going to be interested in, you know, institutional pressures."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "b4effa21-d6f4-4732-9ba7-1b52a38cf2fd"
+    },
+    {
+      "start_time": 2093,
+      "end_time": 2098,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I just, I, we need some of that extremism, but we also need moderation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "fb5e3cf3-c9c6-498b-8313-45bd0903af10"
+    },
+    {
+      "start_time": 2098,
+      "end_time": 2103,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think the, you know, a government without moderates is a government that's going to look like this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "06abf01a-dd00-493c-8526-f258848600ab"
+    },
+    {
+      "start_time": 2104,
+      "end_time": 2116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Just, you know, maybe a Democratic form of this, like a, a Democratic run form of this as opposed to a Republican form of this, but but like this, and I think that's, to me, that's, that's the vacuum in which these principles go to die."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "648e85ad-f4dc-4fa6-9be1-95227b3cd51e"
+    },
+    {
+      "start_time": 2117,
+      "end_time": 2117,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right, right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3e22bd91-e21b-4467-b2e0-a8bef26fbb21"
+    },
+    {
+      "start_time": 2117,
+      "end_time": 2122,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Is there a role also, though, in getting people to actually see the value in living by these principles?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "32aded6a-1728-40a1-8cb9-b83d4f6eae26"
+    },
+    {
+      "start_time": 2123,
+      "end_time": 2131,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, it seems to me that's what the law enforcement question raises at some level, whether you like the people in the street or not, do you, do you believe they have the right to be there?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "87782957-cc02-4407-9b2c-17ce8a6ac455"
+    },
+    {
+      "start_time": 2131,
+      "end_time": 2135,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And will you defend their being there, even if you don't like what they're saying?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "17e0db3c-ceb8-44d6-85f0-681d925b4d41"
+    },
+    {
+      "start_time": 2135,
+      "end_time": 2137,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, I mean, I certainly agree with that, Jeremi."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "fff4817f-7626-4b31-837b-ac48690a7310"
+    },
+    {
+      "start_time": 2137,
+      "end_time": 2179,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'm just, I'm so not optimistic that that's going to be the wedge, because there's so much othering going on. I mean, the, the speed with which, you know, folks who want to support the president are willing to dismiss all of the protesters in Portland as, you know, Antifa, if they even understand what that means, despite plenty of physical video evidence to the contrary. I just, you know, I, we're at a point in American history where for better or for worse, folks are not giving each other the benefit of the doubt. And, you know, the, that's not going to be cured overnight. And so I think the only way to sort of get us back to a place where that happens is to be led there by people for whom that's a value that they care about."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        },
+        {
+          "tag": "Ideology and Social Policy",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "ad5895ae-6915-42b6-b481-cdedb8324df8"
+    },
+    {
+      "start_time": 2179,
+      "end_time": 2205,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think, you know, one of the hardest things, even if things go the right way for Democrats in November, I think one of the hardest things that Biden's going to confront as a president is simultaneously trying to appease the more radical and radicalized elements of the Democratic Party while governing on the notion that like one of the president's responsibilities is actually to govern effectively and not just to, you know, provide talking points to his supporters."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "fb224647-25df-4f30-ac41-ef195fdbefce"
+    },
+    {
+      "start_time": 2205,
+      "end_time": 2205,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "25c3587e-2c4d-4808-bec6-d481c6aed2ad"
+    },
+    {
+      "start_time": 2205,
+      "end_time": 2206,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Very well said."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c5f1380f-2544-4f7c-952f-640597aecae2"
+    },
+    {
+      "start_time": 2207,
+      "end_time": 2219,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary, as someone who follows this very closely, like many of our listeners and as a, as a rising generation, is, is this persuasive to you that, that federalism requires new attention and leaders who will pay attention to it in this way, or should it all just be power?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3bbbf2f9-0dca-4c52-ac1f-82875579ec56"
+    },
+    {
+      "start_time": 2220,
+      "end_time": 2234,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think that what we're seeing now, especially with the rise of BLM in recent weeks is a new attentiveness of young Americans towards the importance of good governance, good governance, not just governance from one party or the other."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "ee7b87f1-49f7-4474-852a-c028fd448b83"
+    },
+    {
+      "start_time": 2235,
+      "end_time": 2239,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But I also think what is really necessary is a rededication to the teaching of civics."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "18628719-ccaf-4ce3-820d-08bc9ea495c1"
+    },
+    {
+      "start_time": 2239,
+      "end_time": 2247,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think in our public schools and in schools, in, in, in non-public schools across the country, there's really a lack of good civics education."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "c5f50239-842e-4132-8db5-01753faa88c7"
+    },
+    {
+      "start_time": 2247,
+      "end_time": 2254,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think without that, our generation will struggle to, to, to see the importance of federalism and the importance of good governance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "e0b78ff5-555e-445d-972f-5ab9b6125db1"
+    },
+    {
+      "start_time": 2255,
+      "end_time": 2256,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I agree with all of that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "f79a48b8-dbe5-45aa-b56c-b42060c10c6e"
+    },
+    {
+      "start_time": 2256,
+      "end_time": 2256,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a0c42181-68ea-4d58-8749-fc573b102486"
+    },
+    {
+      "start_time": 2256,
+      "end_time": 2257,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You agree with that, Steve?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "91340cf7-7f90-4ade-90ac-53d589328205"
+    },
+    {
+      "start_time": 2257,
+      "end_time": 2258,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "18903b9a-c646-484a-b0aa-a76404064059"
+    },
+    {
+      "start_time": 2258,
+      "end_time": 2259,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, I agree with all that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "67df510b-c015-47a0-bfb9-f1137bf95596"
+    },
+    {
+      "start_time": 2259,
+      "end_time": 2262,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, even more, I mean, profoundly agree with that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "231d2199-5e19-4ad5-9757-c37a79d7133d"
+    },
+    {
+      "start_time": 2262,
+      "end_time": 2270,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, I think the decline of civics education is a problem, but also, you know, the sort of, even the polarization of what education we're doing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "749755ad-631e-4dca-a2cb-b2882df06e0e"
+    },
+    {
+      "start_time": 2270,
+      "end_time": 2275,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean, the, you know, the battle over history books here in Texas as just one of many examples."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "6dbe2215-a868-4e60-abec-0b29c22d89dc"
+    },
+    {
+      "start_time": 2275,
+      "end_time": 2281,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so, you know, it's, it's, it starts, I mean, it starts, we're, we're starting them young."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "e8dbd892-496e-4c75-a63e-d2ac19874d3a"
+    },
+    {
+      "start_time": 2281,
+      "end_time": 2288,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think one of the things we ought to really be thinking about is how to educate our children, not to have our political views, but to have our political curiosity."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "94e570e4-ace1-44cb-aefa-21ebf71a6c44"
+    },
+    {
+      "start_time": 2288,
+      "end_time": 2289,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ff89adf3-060a-4cf0-ae4d-240ef35f6646"
+    },
+    {
+      "start_time": 2289,
+      "end_time": 2301,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And to, to, you know, to not take anyone's word for it, to make up their own minds about who they, who they agree with and why, what they believe in and why, and not just because, you know, the sticker is an elephant or a donkey."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "2f60c7fb-7ef8-4319-a596-16f704816117"
+    },
+    {
+      "start_time": 2301,
+      "end_time": 2301,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "169b183f-43f3-453a-8d44-5477859c6e98"
+    },
+    {
+      "start_time": 2302,
+      "end_time": 2306,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, and I think, Steve, in your, in your scholarship and your public work, you model that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "e7a44361-deac-4ac2-a1f5-ed0192ae4ea2"
+    },
+    {
+      "start_time": 2306,
+      "end_time": 2322,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What you do so well is you take these issues that are highly politicized and you help break them down and help us to understand, as you did in your analysis of, of law enforcement issues today, the different arguments on different sides, and then you weigh them and, and give us a sense of why you see one argument is more persuasive in one moment."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "65adcf51-a8ca-4ac2-86a9-12ba1ef753d4"
+    },
+    {
+      "start_time": 2322,
+      "end_time": 2325,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a, it's a very Madisonian way of approaching these issues, I think."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "eb76679f-f26e-4bea-a32c-85b3841376f7"
+    },
+    {
+      "start_time": 2326,
+      "end_time": 2327,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, that's very kind of you."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "0bd23ff0-9151-4a81-a9cd-cb2206dc5415"
+    },
+    {
+      "start_time": 2327,
+      "end_time": 2336,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And, and, and the, the, the thing I find most horrifying is, is how often these days that leads you to be attacked for being a, a, um, what's the, for being a squishy, I think is the term."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Stephen Vladeck"
+        }
+      ],
+      "uuid": "98105dcc-613e-48e5-b63c-df1c6cbfb62b"
+    },
+    {
+      "start_time": 2337,
+      "end_time": 2337,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c41cf14b-c692-4fbd-ae40-1ca8833e1982"
+    },
+    {
+      "start_time": 2337,
+      "end_time": 2337,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f64feb08-c304-4771-be50-d861ed651845"
+    },
+    {
+      "start_time": 2337,
+      "end_time": 2342,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I, I hear that quite often, but we're, we're embracing squishiness in this podcast."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0e56297c-8f8d-4074-8c99-72ea508a8a40"
+    },
+    {
+      "start_time": 2342,
+      "end_time": 2345,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Steve, thank you so much for joining us."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5c1c3f63-9e54-44d7-bfb6-62b151375be1"
+    },
+    {
+      "start_time": 2345,
+      "end_time": 2352,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I hope our listeners will follow you on Twitter and your, your frequent work in the Washington Post, New York Times, CNN, and elsewhere."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1ce1c66a-0331-4253-8452-9c7e6d700461"
+    },
+    {
+      "start_time": 2353,
+      "end_time": 2356,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary, thank you for your poem and for your insights."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ec62e7fe-f226-4dcc-904e-b2ab296b2fae"
+    },
+    {
+      "start_time": 2356,
+      "end_time": 2358,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And most of all, thank you to our listeners."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3ac7e994-7d98-44dc-82bb-012ce38238df"
+    },
+    {
+      "start_time": 2358,
+      "end_time": 2359,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is Democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d8ede5f1-3d29-486b-b102-7a0d10b91635"
+    },
+    {
+      "start_time": 2380,
+      "end_time": 2380,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This podcast is produced by the Liberal Arts Development Studio and the College of Liberal Arts at the University of Texas at Austin.\nThe music in this episode was written and recorded by Harrison Lemke.\nAnd you can find his music at HarrisonLemke.com."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "4d0520b0-e95d-405a-8ff0-66a718584a30"
+    },
+    {
+      "start_time": 2381,
+      "end_time": 2387,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Subscribe and stay tuned for a new episode every Thursday featuring new perspectives on democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "d544e8cb-3e2c-4660-82b6-3233827ce6da"
+    }
+  ],
   "set": "Default",
   "event_id": "50d94c2a-db23-45b9-b78e-1c05cd157908",
   "source_id": "23935cf4-dc33-4f2d-b102-33d9eebb9721"
