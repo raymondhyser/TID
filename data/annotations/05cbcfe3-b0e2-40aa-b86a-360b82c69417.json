@@ -1,1 +1,4007 @@
-{"annotations":[],"set":"Default","event_id":"e01f818c-9d63-4a02-8510-2280d7f27963","source_id":"e8c85e16-6289-4f25-a8ec-e400c18920c1"}
+{
+  "annotations": [
+    {
+      "start_time": 6,
+      "end_time": 23,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is Democracy, a podcast about the people of the United States, a podcast about citizenship, about engaging with politics and the world around you, a podcast about educating yourself on today's important issues and how to have a voice in what happens next."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "de72b917-7ac2-4c19-91b8-382c98cb5647"
+    },
+    {
+      "start_time": 25,
+      "end_time": 29,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Welcome to our new episode of This is Democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8129e7ed-f04e-40fe-bce6-085324e284e4"
+    },
+    {
+      "start_time": 30,
+      "end_time": 40,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Today, we have the great opportunity to talk about one of the most important figures of the last century, Mikhail Gorbachev, who just recently passed away."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "efff512a-fcbf-4d48-be19-1f09edfa713b"
+    },
+    {
+      "start_time": 41,
+      "end_time": 49,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And we're fortunate to have as our guest today, William Taubman, who is the foremost biographer of Mikhail Gorbachev."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a1546876-c31e-41d4-9bbf-ed3b36fc739b"
+    },
+    {
+      "start_time": 49,
+      "end_time": 52,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's also the foremost biographer of Nikita Khrushchev."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c40a86ca-2695-4a39-bd59-6783cec334c8"
+    },
+    {
+      "start_time": 52,
+      "end_time": 70,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He has done more than any other historian I know to really unpack the history of Soviet leadership and the personalities at the top of the Soviet Union, who in many ways influenced all elements of world politics over the last 50 to 75 years."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3eb5d3bb-05fd-45b8-955d-d47130e675db"
+    },
+    {
+      "start_time": 71,
+      "end_time": 77,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "William Taubman is the Bertrand Snell Professor of Political Science Emeritus at Amherst College."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "40b49b4d-7ef3-4478-a4fd-84ddfc109fbb"
+    },
+    {
+      "start_time": 77,
+      "end_time": 95,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And as I said, he has written a Pulitzer Prize winning biography of Nikita Khrushchev, a fantastic biography of Mikhail Gorbachev, which was published in 2017, which I think is even better than the Khrushchev book, and written about Stalin's foreign policy and various other issues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "32892cb3-2fd7-4545-b77b-1942c2b623e3"
+    },
+    {
+      "start_time": 95,
+      "end_time": 98,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's also a good friend and it's a real pleasure to have him on."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "00109f22-6387-4cd1-975f-bb97a0de7190"
+    },
+    {
+      "start_time": 99,
+      "end_time": 100,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bill, thank you for joining us."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d9a9ff69-8418-4da9-81cf-b8cab43e3710"
+    },
+    {
+      "start_time": 101,
+      "end_time": 101,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Glad to be there."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b64d5a25-3f59-4d4e-9c83-0f74daa6922f"
+    },
+    {
+      "start_time": 102,
+      "end_time": 111,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Before we turn to our discussion with Bill Taubman, we have, of course, our poem from Mr. Zachary Suri."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c6762419-3a91-4522-8b92-3bf0b0ae54f3"
+    },
+    {
+      "start_time": 111,
+      "end_time": 114,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This week's poem was was pretty inspirational, is that right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a15e88c2-562e-455a-94fa-8e208f3958d1"
+    },
+    {
+      "start_time": 114,
+      "end_time": 115,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think so."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "9cc455a3-1b49-4dc9-bda1-57487a5e8fce"
+    },
+    {
+      "start_time": 115,
+      "end_time": 115,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "0a177379-f29c-4606-8f51-20474eb6faae"
+    },
+    {
+      "start_time": 115,
+      "end_time": 116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Let's hear it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "01f7837c-62e5-4869-8cfb-722632c273c1"
+    },
+    {
+      "start_time": 117,
+      "end_time": 118,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What Mikhail thought of."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f6e34141-e04f-4ac6-8137-ca3230d11386"
+    },
+    {
+      "start_time": 119,
+      "end_time": 134,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I wonder what Mikhail thought of when he drifted off to sleep, if there was any space for doubt or fear or questions for the deep void of infamy in his own town, they will probably spit on his bones."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "0334a329-f40a-494b-99b4-58824bb3b110"
+    },
+    {
+      "start_time": 135,
+      "end_time": 143,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And yet the ghost of his courage roams our battlefields and bomb shelters that were never supposed to be."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "dea4d876-6cb2-4cd2-8760-116e357a7b4a"
+    },
+    {
+      "start_time": 144,
+      "end_time": 148,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I wonder what Mikhail imagined would meet him on the other side."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1873ca08-11b8-4f8a-8795-08ffaba1e796"
+    },
+    {
+      "start_time": 148,
+      "end_time": 151,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Can you still believe in history when you have ended it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1e56b139-d87c-4deb-a5cb-5d832c0a9c1f"
+    },
+    {
+      "start_time": 151,
+      "end_time": 159,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Could he possibly be staring in the eyes of a cold stone-faced Lenin looming over the stucco ceilings like a scarecrow?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "9a80ba44-d088-457e-b1c2-b625ffd2c36f"
+    },
+    {
+      "start_time": 160,
+      "end_time": 168,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Or did he carry with him what his feet touched down on a floating cloud of paradise as a sort of housewarming gift?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "4560bd17-361e-4e06-8205-94319069a097"
+    },
+    {
+      "start_time": 168,
+      "end_time": 177,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My father's memory of how his motorcade looked with its dark limousines on Lexington Avenue in 1988 between the cheering crowds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "7a543fdf-00a4-476f-9344-6a118f39329c"
+    },
+    {
+      "start_time": 178,
+      "end_time": 179,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I do not know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "0dc58f34-f361-4f99-86ce-a687d0476ce0"
+    },
+    {
+      "start_time": 180,
+      "end_time": 185,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "When I was born, he was already a Pizza Hut commercial or perhaps a Cassandra."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "43ec4c8c-743b-43a2-9671-f50a3eea9f6f"
+    },
+    {
+      "start_time": 186,
+      "end_time": 193,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And we thought of him with a quaint smile as if it all were inevitable, as if the past would always stay dead."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "d9837374-93d4-48ed-9db1-ecedc7494cbb"
+    },
+    {
+      "start_time": 193,
+      "end_time": 194,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I do not know."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "e9215ad3-2785-4229-b3ca-860dc1b05abd"
+    },
+    {
+      "start_time": 195,
+      "end_time": 196,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But sleep well, Mikhail."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "c524f96f-6f4e-48f9-a769-a233d68cfe87"
+    },
+    {
+      "start_time": 197,
+      "end_time": 219,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You have earned it because you gave us freedom even when you didn't know it, because you felt the promise fever dream, perhaps, of a future where your grandchildren would never have to look the cold, scattered bodies in their bloodied faces on the icy ground, because you were brave enough to have shot yourself in the foot so we could all sleep well at night."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "2e4d4ae8-1508-4dc0-b038-e25e051663fc"
+    },
+    {
+      "start_time": 220,
+      "end_time": 222,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No bombs fell then."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "17688843-9a12-4ce3-9ce6-324d42d251fd"
+    },
+    {
+      "start_time": 223,
+      "end_time": 230,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And in our wildest dreams, we could sometimes imagine that the walls fell like dominoes in their place."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "d1a1f0ca-e117-4176-abcb-f9f6d6562928"
+    },
+    {
+      "start_time": 232,
+      "end_time": 234,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary, I'm so moved by your poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "0e5a2a7c-5b7d-4574-a5d9-17ba9a5645c0"
+    },
+    {
+      "start_time": 234,
+      "end_time": 235,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What is it about?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "c66c173b-b69e-4739-8b0e-4feeebab894d"
+    },
+    {
+      "start_time": 235,
+      "end_time": 261,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My poem is really about the hope that Mikhail Gorbachev embodied and still embodies in the minds of so many around the world, but especially here in the United States, but also the ways in which his legacy has been tarnished in recent months by the war in Ukraine and the ways in which the fight that in many ways he willingly or unwillingly begun still needs to be fought today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "00d4b43f-9de4-48cf-aea3-0f9038b8fe19"
+    },
+    {
+      "start_time": 261,
+      "end_time": 261,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a96b25dc-2ef3-480a-9533-52d093e346a9"
+    },
+    {
+      "start_time": 263,
+      "end_time": 268,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bill, what made Mikhail Gorbachev stand out from other Soviet leaders? Why do we think of him differently?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "6445459a-eff1-4702-98df-ba28ef939b0d"
+    },
+    {
+      "start_time": 271,
+      "end_time": 333,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'm tempted to say what did not make him stand out from other. I mean, everything is the answer. Almost everything. I guess the thing that was similar to other Soviet leaders was his ability to climb the greasy pole, the ladder of the Communist Party apparatus and end up as the boss, the leader of the Soviet Union. And in that process, he showed an ability to maneuver within the bureaucracy to engage in ruthless Kremlin infighting, to in the end perform the miracle of getting communist hardliners to briefly, unfortunately, vote themselves out of power and turn over power to broader masses of people who were given a right to vote freely and a genuine parliament rather than a rubber stamp Supreme Soviet. So those are some of the ways in which he was similar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": ""
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "0a9362ae-7a5c-4f12-81c2-314926c52339"
+    },
+    {
+      "start_time": 334,
+      "end_time": 390,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But if he played that old game, as we might call it, it turned out he played it in order to invent and to create and to try to implement a new game, which was a democratic Soviet Union with a parliament, with free elections, with freedom of speech. And although that was that in a way and still can inspire us and should and will, it also has to be admitted that he didn't play that new game as well as he played the old game. That is to say, the people and forces that he freed from the old totalitarian restraints ended up overwhelming him and leading him to leave office as the Soviet Union itself collapsed, which was also not something he had intended at all."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "2e98dce1-8f50-4aac-abc2-128379ccb924"
+    },
+    {
+      "start_time": 391,
+      "end_time": 401,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And Bill, why do you think he was motivated to to be a reformer? This is one of the most compelling parts of your book. What what drove him in this way?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "924fc719-3101-4e4c-a236-a8b8dc545619"
+    },
+    {
+      "start_time": 401,
+      "end_time": 419,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, that's where I think biography comes in, that is to say, the whole story of the whole life, because you can analyze his speeches to to describe his ideals and you can show him trying to implement them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "ea19ea54-3939-4137-afa9-3a018ead3005"
+    },
+    {
+      "start_time": 419,
+      "end_time": 421,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But where did this man come up with all of this?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "e646bf84-8576-4468-827f-5e783b78c7fa"
+    },
+    {
+      "start_time": 422,
+      "end_time": 432,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Born in 1931, growing up under Stalinism, graduating from Moscow University in 1955, only two years after Stalin died."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "6e6c644e-71df-4320-9fc5-6c6591e8fab0"
+    },
+    {
+      "start_time": 433,
+      "end_time": 445,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think you have to go partly to his childhood and to his parents, particularly his father, who seems to have been, by all accounts, a particularly wonderful, open minded man."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "a7c3132c-aa65-4475-87e8-bc272e6ac69f"
+    },
+    {
+      "start_time": 446,
+      "end_time": 454,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You also have to go back to, I guess, his genes in the midst of this horrible period of late Stalinism."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "56c6b68f-661a-4fc1-bb2a-62dfdbcc93e7"
+    },
+    {
+      "start_time": 454,
+      "end_time": 462,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This boy grows up to be a happy, confident, optimistic young man."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "f0a0facd-cbfe-4832-9000-62397c497ed0"
+    },
+    {
+      "start_time": 463,
+      "end_time": 474,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And that optimism looms very large later, because without that optimism, you would never undertake the gargantuan task of reforming this country."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b0952ad7-42af-43b1-a7e3-a5c7c4ed7e91"
+    },
+    {
+      "start_time": 475,
+      "end_time": 483,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Then he goes to Moscow University, which is filled with smart, many of them idealistic students like him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "a1c3d161-0433-4e30-bb60-8e6c413bc9a5"
+    },
+    {
+      "start_time": 483,
+      "end_time": 487,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And they later become some of his closest allies and supporters."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "ebda6090-0fe1-4104-9250-ae3101e9a726"
+    },
+    {
+      "start_time": 489,
+      "end_time": 496,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And he marries a woman who is somewhat even or is even more radical in some of her hopes and dreams than he is."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "c8cccdc3-fd8c-4e5d-b1c9-ebc94910050d"
+    },
+    {
+      "start_time": 496,
+      "end_time": 502,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So you put together all of these things, along with a little Jefferson that he read while he was at Moscow University."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "a403f3cd-51d7-4e87-8e09-d10c7cb0a634"
+    },
+    {
+      "start_time": 504,
+      "end_time": 506,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pardon, that's our puppy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "5b110ab1-bf45-4d51-ade0-30bfba6ba1cd"
+    },
+    {
+      "start_time": 507,
+      "end_time": 507,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's fine."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b40c9803-ef79-41a6-86fc-52eec99b5bb5"
+    },
+    {
+      "start_time": 508,
+      "end_time": 513,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Anyway, you put all of this together and you get Gorbachev."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "efc9c583-b2e2-409f-ab62-0dd7e94db22c"
+    },
+    {
+      "start_time": 514,
+      "end_time": 524,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And Bill, what was he trying to do? Because he remained to the end, right, a communist, right? What was he trying to do? What were his reforms about?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "fe61153f-f559-4101-a802-16f9f8e0c4af"
+    },
+    {
+      "start_time": 524,
+      "end_time": 544,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, you know, I think you have to admit that communism itself has an idealistic strand. I mean, to be sure, Stalin inherited the power that Lenin collected for the Bolsheviks in 1917 and afterwards and used it to commit mass murder."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "ba0820e7-19e7-429e-a8b8-aead8114406b"
+    },
+    {
+      "start_time": 544,
+      "end_time": 580,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But the idealistic strand, which was there in Marx and much less so in Lenin, but in a lot of communists I've gotten to know in the Soviet Union over the years, was this notion that they were building a better and potentially even perfect society in which people would be truly free, not only politically but economically through the production of abundance, which would mean that they would not be grubbing after their daily bread. So in that sense, he got a lot of this from communism."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "83c3a1d6-a84b-40a5-b0fa-96da04b6ba92"
+    },
+    {
+      "start_time": 580,
+      "end_time": 597,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There were others like him at various points in Soviet history, but they were either repressed or overwhelmed or ignored by the hard-headed, cold-blooded Bolsheviks like Stalin himself."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "9a64bdb8-300a-4f4c-a39e-df4aac0723a8"
+    },
+    {
+      "start_time": 599,
+      "end_time": 614,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And if Gorbachev saw these problems so acutely, how was he able to climb that greasy pole and make it to the top of a system that even if he could see its promise, he also saw as incredibly broken?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "f229eb0b-8b84-478d-91a6-a5978d61a1d1"
+    },
+    {
+      "start_time": 615,
+      "end_time": 667,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, for one thing, the leaders of that system, both at the very top and at middle levels through which he climbed toward the top, appreciated hard work. I think they even admired idealism because they knew too many people were cynical. And later, many of them, the leaders, became cynical themselves. So they appreciated his hard work and they appreciated his idealism and they thought that he would not take it to extremes. They observed his behavior and he was cautious. He kept some of his ideals to himself. He didn't â he and his wife did not welcome strangers into their household. They shared a lot of their thinking with their daughter, their only child. But they clearly taught her to keep her mouth shut when she was circulating more widely."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "c309c971-caca-4958-88db-684028c91cf5"
+    },
+    {
+      "start_time": 667,
+      "end_time": 695,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So Andropov, Yuri Andropov, the powerful secret police chief who later became briefly Brezhnev's successor before he died â before Andropov quickly died. Andropov thought â made Gorbachev into his protege. He was Gorbachev's patron. And I think he saw all of these characteristics â hard work, idealism, caution, meticulousness."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "1464333e-d4ee-40ec-bad0-1adc8911ff47"
+    },
+    {
+      "start_time": 695,
+      "end_time": 699,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Plus, Gorbachev was a canny operator."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "964068a3-9fe1-41cc-be89-fc9a4bc6b026"
+    },
+    {
+      "start_time": 699,
+      "end_time": 712,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I discovered stories, for example, how Gorbachev would report to the top things that he had supposedly accomplished in his local area, which he had not."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "e5fd79a2-e254-401f-aca1-c3e5e1d8e7e9"
+    },
+    {
+      "start_time": 714,
+      "end_time": 724,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the people around him began to see that not only was he an admirable model in many ways, but he was also a tricky manipulator."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "39aa896a-e4c8-495f-aa02-6cf4b71ae353"
+    },
+    {
+      "start_time": 724,
+      "end_time": 724,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "49a5e5b1-e6e5-4f22-8b16-9b278d3ef89f"
+    },
+    {
+      "start_time": 725,
+      "end_time": 727,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He knew how to play the game, as you would say."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5b0cac3e-7de7-4137-92fb-27fe381b6c21"
+    },
+    {
+      "start_time": 728,
+      "end_time": 732,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, Bill, you not only have written about Gorbachev."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "afe1eaa3-fcb9-4cf4-8f63-5fbed14724fc"
+    },
+    {
+      "start_time": 732,
+      "end_time": 738,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You lived through this, as did I as a high school student actually."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "54531163-cc9d-4005-bc07-8d5ad4adb864"
+    },
+    {
+      "start_time": 738,
+      "end_time": 743,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You lived through this as a scholar, as someone who was visiting the Soviet Union."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "366af14f-22d3-47bc-b677-a2ca26a8101a"
+    },
+    {
+      "start_time": 744,
+      "end_time": 746,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What was it like in the Gorbachev years?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "becadc0a-fc0f-4277-a32e-69435942869c"
+    },
+    {
+      "start_time": 747,
+      "end_time": 754,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's hard to convey, I think, to students now what a difference â how the world seemed to change so quickly with Gorbachev."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b110de92-72fd-42ba-90cb-416f37677fb5"
+    },
+    {
+      "start_time": 754,
+      "end_time": 756,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Can you convey some of that to us?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9853b488-d9d6-458e-8340-b71c3960553e"
+    },
+    {
+      "start_time": 756,
+      "end_time": 764,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I made my first visit to the Soviet Union in the summer of 1964 on a Russian language study tour."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "7ad7be44-a8a6-4370-a44b-40e8bc880962"
+    },
+    {
+      "start_time": 764,
+      "end_time": 774,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I spent a year at Moscow University in 1965-1966 in the same law school that Gorbachev had graduated from a decade before."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "f0cc1e06-ea41-47b7-92f1-a43a4d4ab957"
+    },
+    {
+      "start_time": 774,
+      "end_time": 778,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Then off and on over the years, I went back many times."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "f26ad824-f98a-4be6-9e0c-350e139bb1b7"
+    },
+    {
+      "start_time": 779,
+      "end_time": 783,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But then beginning in 1985, it began to change."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "02149c29-d7f1-43ba-af27-edb0eb403427"
+    },
+    {
+      "start_time": 783,
+      "end_time": 789,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And in 1988, my family and I spent five months in Moscow on the academic exchange."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "a0a62cb5-8b98-4656-a2c0-0e194df48698"
+    },
+    {
+      "start_time": 790,
+      "end_time": 800,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And we kept being bowled over by things that we hadn't expected to see or hear, which were happening before our eyes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "1d22a5bb-14c8-4e26-8171-fc21050185bd"
+    },
+    {
+      "start_time": 800,
+      "end_time": 815,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For example, there was a movie that came out in 1988 made by a Georgian film director whose name I have forgotten, although my wife, who was over here â who made the Georgian film?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "26260e02-92a1-452c-89dd-b3bd6b02542b"
+    },
+    {
+      "start_time": 816,
+      "end_time": 818,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We're both old enough."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b9db440e-1d3c-460c-bace-ba27cca2b779"
+    },
+    {
+      "start_time": 818,
+      "end_time": 818,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Abuladze."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "f1f2e12f-d094-4587-b438-a5a0f74add6d"
+    },
+    {
+      "start_time": 821,
+      "end_time": 821,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Abuladze."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b015cad4-0770-4f67-8a23-e35596b8a090"
+    },
+    {
+      "start_time": 821,
+      "end_time": 831,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It was a film about a kind of dictator who looked a lot like Stalin and also resembled Hitler to some extent."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "8c0edc46-593f-48a1-b7dc-5a88e101ae6c"
+    },
+    {
+      "start_time": 831,
+      "end_time": 832,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was Georgian, however."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "f82a078d-5fc7-4c2f-8a9b-d95da1afa9f9"
+    },
+    {
+      "start_time": 833,
+      "end_time": 841,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the film sort of revealed him to be what he was, that kind of a dictator."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "2911993a-615c-4039-ab3c-fd3e91d2c49c"
+    },
+    {
+      "start_time": 842,
+      "end_time": 851,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And when that film came out in 1988, I think it was, if not 87, we couldn't believe that it had been allowed to see the light of day."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "d8a30bf7-5591-48a8-8f1d-0daef3607970"
+    },
+    {
+      "start_time": 852,
+      "end_time": 855,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean it was the kind of film that never would have been released."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "a91f2d6e-528f-4069-98d5-9cf05f6fde52"
+    },
+    {
+      "start_time": 855,
+      "end_time": 860,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It would have been, to use the Soviet cliche term, shelved."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "1ac1af67-5dd7-4e70-8f33-d583b7a7ed5c"
+    },
+    {
+      "start_time": 861,
+      "end_time": 866,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "If it had been made at all, it would then be kept under guard for the rest of its life."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "53e98f64-ab6c-4283-a4d9-2fa0b168d02f"
+    },
+    {
+      "start_time": 866,
+      "end_time": 868,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And this was because it was so critical of Stalin."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "c4ec1d5a-bfd7-460c-8e47-46e1cfbc0079"
+    },
+    {
+      "start_time": 868,
+      "end_time": 869,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes, but there it was."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "8f76bb08-32ea-440c-8af6-dd8d7883452b"
+    },
+    {
+      "start_time": 870,
+      "end_time": 870,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We couldn't believe it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "f76cb64e-059e-4f1c-9984-62c6b9b52879"
+    },
+    {
+      "start_time": 870,
+      "end_time": 875,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And a lot of the Russians too, whom we were friendly with at that time, said they couldn't believe it either."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "ea7a120d-3fbb-43f4-b6d1-73f1d08c4c5d"
+    },
+    {
+      "start_time": 876,
+      "end_time": 881,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It was a kind of symbol that something very basic was changing before our eyes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "55b37998-8ff6-45c5-a448-f3947ebf3da7"
+    },
+    {
+      "start_time": 881,
+      "end_time": 886,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And there were many other examples of things that couldn't be said that were suddenly said."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "fce5793e-db41-4449-b823-b4e61fdd7f5b"
+    },
+    {
+      "start_time": 887,
+      "end_time": 889,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Solzhenitsyn's Gulag was suddenly published."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "17a485cf-dbe3-473e-8930-bd14e89a7d3d"
+    },
+    {
+      "start_time": 891,
+      "end_time": 901,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Stalin was being criticized by Gorbachev himself going far beyond what Khrushchev did in 1956 when he gave a secret speech debunking Stalin."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "692a5f9e-f6b3-4c10-a059-3f05c8a51e00"
+    },
+    {
+      "start_time": 901,
+      "end_time": 903,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean it was a new world."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "8911a9a3-bc4e-4cf4-8c58-2adb3a637d14"
+    },
+    {
+      "start_time": 904,
+      "end_time": 923,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But even then, some of our very closest friends with whom we shared these insights, when I called them on the phone, I remember one time I called somebody on the phone and he said â I asked his impression of something that â of a sort of revolutionary development like this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "c9098ab3-c7dd-4460-b43b-a7849701d530"
+    },
+    {
+      "start_time": 923,
+      "end_time": 927,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And he said in Russian, Ð­ÑÐ¾ Ð½Ðµ ÑÐµÐ»ÐµÑÐ¾Ð½Ð½ÑÐ¹ ÑÐ°Ð·Ð³Ð¾Ð²Ð¾Ñ."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "d66b016c-6278-428d-87b9-0bc25695dc45"
+    },
+    {
+      "start_time": 928,
+      "end_time": 930,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This we don't talk about on the telephone."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "0ef1b908-9dd6-4ddb-bda9-70e2e1bcc6aa"
+    },
+    {
+      "start_time": 930,
+      "end_time": 931,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right, right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b427a0c4-14fb-439f-a1e6-ee910ea764b9"
+    },
+    {
+      "start_time": 932,
+      "end_time": 960,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And why do you think, Bill, that Gorbachev was so extraordinarily well-received in the West? I remember I've been talking to people about this. I remember being in New York City when he visited in December 1988 for this extraordinary speech at the United Nations where he discussed how the Soviet Union was going to unilaterally reduce its forces in Europe. And he was treated like a rock star in New York. Why do you think that was?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Influence of Political Events on Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "3851f031-fe8b-4304-8207-13cba9207539"
+    },
+    {
+      "start_time": 960,
+      "end_time": 1008,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, first of all, the speech itself. If you go back and read that speech, not only did he say he was going to reduce forces unilaterally, but he said in almost so many words that he believed in the consent of the governed.  And that was a clear signal that East Europe was, if not immediately, then eventually going to be â well, maybe not liberated, but certainly eased up on and even released. Well, I guess what I'm saying is that the West as a whole and its political leaders reacted in a large way as I and my wife and our family reacted in Moscow in 88. Gorbachev was saying and doing things they couldn't imagine."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Influence of Political Events on Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "597e95f1-721f-418f-ae7c-1911de6e1007"
+    },
+    {
+      "start_time": 1008,
+      "end_time": 1041,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I remember reading the transcripts of the Reykjavik Summit in 86 where Gorbachev and Reagan came within an inch of agreeing to abolish nuclear weapons. And I remember coming upon things that Paul Nitze, who was the hardline negotiator that Reagan had chosen to, among others, to work with him in negotiating with Gorbachev. And Nitze said something like, \"I can't believe it. I've never heard this kind of thing from these Russians, these Soviets.\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Influence of Political Events on Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "99136610-257b-4970-84e7-117c675e62c2"
+    },
+    {
+      "start_time": 1041,
+      "end_time": 1059,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So if Gorbachev was such a hero in the West or at least such an important figure, someone viewed on with admiration, how can we explain or seek to understand how he's viewed in Russia today but also at the time in the early 90s, late 1980s?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "6b8ee394-014e-489a-acd0-2629f479dd7c"
+    },
+    {
+      "start_time": 1059,
+      "end_time": 1106,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The first thing you have to say is that until 1990, Gorbachev was viewed with great admiration and delight in the Soviet Union itself. Of course, there were people who were scared of what he was doing. There were colleagues in the Politburo who thought he was going too far. But it was only in the second half of 1990 that Gorbachev ceased to be the most popular politician in Russia and was superseded by Boris Yeltsin who eventually replaced him when the Soviet Union collapsed. So what that tells you is that a lot of Russians hoped and prayed or maybe didn't pray that Gorbachev would be successful in carrying out the reforms, which were no longer reforms."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "a5b65843-9f24-4902-801d-08f3be0bb77c"
+    },
+    {
+      "start_time": 1106,
+      "end_time": 1157,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Actually, they became radical steps by 1988 that he had begun. But also by 1989, by 1990, the economic situation had drastically worsened. People had hoped he would be able to cure that. Instead, they found themselves lining up again for food at long lines at stores. The situation even in the streets, in the sense that nationalities, non-Russians in the republics began agitating for more autonomy and then ultimately independence and sovereignty in the Baltics, in Georgia, in the Gorno-Karabakh, which is an Armenian enclave of Azerbaijan."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "ddddf695-6e9a-4dc4-8947-7d9173d7d4f7"
+    },
+    {
+      "start_time": 1157,
+      "end_time": 1220,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And people â the Russians were â and force was used in some cases. Gorbachev tried to avoid the use of force, but in some cases to repress them. People began to worry about stability, which had always meant a lot to Russians. They began to worry about disorder. Bespariadok is the Russian word. They had always valued order. And so they began turning against Gorbachev. And some of his virtues began to seem to them to be shortcomings. For example, after Brezhnev, who could barely speak, he was so old and ill. Gorbachev was a marvelously articulate and eloquent speaker. But he talked a lot. And he talked, in fact, too much. And by 1990, 1991, people began to treat him and to refer to him as a kind of â the Russian word is baltun, somebody who talks too much. So his virtues began to seem defects in the eyes of many Russians."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "36c09cd2-ec44-482b-8683-5169bdfae101"
+    },
+    {
+      "start_time": 1221,
+      "end_time": 1238,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And, Bill, did he see what came of the former Soviet Union after its collapse? Did he see that as a failure of his hopes? How did he understand the 20, 30 years he lived after his time in power?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "eded3a81-3eb6-4260-ba9c-9fd432131d22"
+    },
+    {
+      "start_time": 1238,
+      "end_time": 1269,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's a very good question, Jeremi, because I think he struggled with that question. He struggled to understand what happened. He struggled to understand his own contribution to it. Like almost any human being, he was reluctant to decide he was a failure or that he had caused the troubles that got worse, even worse, under Yeltsin. Who carried out shock â economic shock therapy which made the economy even worse off. I think he struggled with that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "99c77169-dc33-4a2a-b420-39481e14648d"
+    },
+    {
+      "start_time": 1269,
+      "end_time": 1302,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I remember talking to him about the question of whether he had moved too fast to change the Soviet Union or too slowly. And at the time, he felt he had moved too slowly. But later, in later years, he would say he had moved too fast. And he would even go so far to say that it would take decades to democratize Russia and that it might even take the whole 21st century. But, you know, it was hard for him to admit this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "334c0628-f45c-45ec-9eb9-bfe7df9d6428"
+    },
+    {
+      "start_time": 1302,
+      "end_time": 1312,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There was a wonderful documentary film made very late in his life, maybe two or three years ago, three or four years ago, by two Russians."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "ab63b953-9416-4114-aec3-e00c661c70c4"
+    },
+    {
+      "start_time": 1312,
+      "end_time": 1315,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One was a filmmaker named Vitaly Mansky."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "cecaa553-a3ce-4c79-8ae8-1a873240b36f"
+    },
+    {
+      "start_time": 1315,
+      "end_time": 1318,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The other was a playwright named Alexander Gelman."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "7725a140-6f7c-423e-ad89-2cc8e1242dc9"
+    },
+    {
+      "start_time": 1318,
+      "end_time": 1333,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the film is called in English Gorbachev.Heaven, which is a play on I guess what would be an e-address, email address or website."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "49e5b57b-b668-46f0-ae0b-9ed090e1faf1"
+    },
+    {
+      "start_time": 1333,
+      "end_time": 1341,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But it was really about â and what the film showed in long interviews, Gorbachev was already weak and frail."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "e9830f33-1c6d-42df-8fb4-15ccd9e7d222"
+    },
+    {
+      "start_time": 1342,
+      "end_time": 1343,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But his mind was clear."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "7d0e8c87-54c2-42df-a9e2-57f6b459b852"
+    },
+    {
+      "start_time": 1344,
+      "end_time": 1351,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And what he was doing was trying to come to some kind of judgment of what he had ultimately accomplished and not accomplished and why."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "78c9ab93-65ef-4aaa-a37a-4deed976d10f"
+    },
+    {
+      "start_time": 1351,
+      "end_time": 1363,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And one of the ironies in the film was that as he spoke, as he was interviewed by these two Russians, a television was playing in the background."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "20dccb20-6d09-4780-9876-ea1743aa80be"
+    },
+    {
+      "start_time": 1363,
+      "end_time": 1366,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You couldn't hear it, but it was showing the picture."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "37e11431-f18a-4794-b989-f69b5db6e9b7"
+    },
+    {
+      "start_time": 1367,
+      "end_time": 1373,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the picture was Putin addressing somebody or a parliament or something."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "81830932-c878-434b-b679-fdea86c3e7e8"
+    },
+    {
+      "start_time": 1374,
+      "end_time": 1385,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So the comment was that even as Gorbachev wrestled with what he had done and not done, the man who was on television commanding the stage was Putin."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "882d065a-d7e5-4bd4-9957-ea96ec8693fa"
+    },
+    {
+      "start_time": 1386,
+      "end_time": 1390,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, and I think that begs the natural question, Bill."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1082cf86-42bb-420e-8271-150c20408005"
+    },
+    {
+      "start_time": 1391,
+      "end_time": 1410,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What do you think Gorbachev's legacy is, especially at a moment now where we're witnessing one of the most brutal and dictatorial wars we've seen any country fight in Europe really since World War II led by Gorbachev's successor?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "4e6e0d6e-e871-4dde-9387-61d547f6f167"
+    },
+    {
+      "start_time": 1411,
+      "end_time": 1435,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, you know, even in the last 24 hours since we learned that Gorbachev had died, I've been struck by how many of the tributes are all tribute. People are â this is in the West, of course. People are, well, justly inspired by what he had tried to do and want to emphasize the positive."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "95fd1eaf-4859-4032-861b-34b01cfa7039"
+    },
+    {
+      "start_time": 1435,
+      "end_time": 1475,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "On the other hand, I have heard talking to Russians whom I greatly respect, intellectuals, professors, some of whom have fled to the West both before the Ukrainian war began and even more now. I've heard judgments which are mostly negative. And I guess my own judgment is that Gorbachev's legacy is both. The inspiration that he provides to try to create a better country and a better world and to take the chances of doing it in a big way even when there is the possibility of failure."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "c1a70545-9740-44b9-8af1-701c475fb953"
+    },
+    {
+      "start_time": 1475,
+      "end_time": 1505,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And on the other hand, the failure to succeed in everything he wanted to accomplish which underlines just how hard it is to change countries for the better and to change the world. So that is what I see as his legacy. It's a combination of the inspiration that he inspires by what he attempted and the caution that he is created by how it turned out."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "843da94b-783c-4770-b564-d9158fa32115"
+    },
+    {
+      "start_time": 1505,
+      "end_time": 1507,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That makes a lot of sense."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "14407e18-d6c1-4162-9fdd-7f15c3554c9d"
+    },
+    {
+      "start_time": 1507,
+      "end_time": 1518,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Our last question, Bill, is a question we often ask week after week with different scholars and policy experts and others on our show."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5a2e5a46-18ef-41b4-888b-fb2a4fb15796"
+    },
+    {
+      "start_time": 1518,
+      "end_time": 1531,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What from this history, what from this extensive work you've done as really the foremost scholar of Gorbachev, certainly the foremost scholar of Gorbachev in the United States, what are lessons for students today?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d1798c98-14c8-4a7f-939d-8bc2bc78238c"
+    },
+    {
+      "start_time": 1531,
+      "end_time": 1538,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Students who are interested in making the world a better place, who want to reform our society and want to reform international politics."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "18348ff5-4bf8-481b-a4e8-8f235a00958a"
+    },
+    {
+      "start_time": 1539,
+      "end_time": 1542,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What lessons would you take from your scholarship?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "64796953-5873-4307-85fc-e1531ddbc109"
+    },
+    {
+      "start_time": 1543,
+      "end_time": 1553,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I guess the first lesson is that it is worth studying a man like Gorbachev and what he tried to accomplish and where he fell short and why."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "5a0be21b-4bd2-48c9-b17c-d9ce4a706ef6"
+    },
+    {
+      "start_time": 1553,
+      "end_time": 1563,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One of the things I've learned and maybe this is my bias because I've turned in my old age into a biographer after starting life as a political scientist."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b459622a-c691-4892-9889-6880f7c94158"
+    },
+    {
+      "start_time": 1565,
+      "end_time": 1570,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One of the things I've learned is how important certain leaders can be."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "99e5d266-db69-4fff-a305-5e25cc369797"
+    },
+    {
+      "start_time": 1570,
+      "end_time": 1589,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I think it's not accidental, another Soviet phrase, that both the Soviet leaders I've written biographies of, Khrushchev and Gorbachev, were decisive and that their decisive actions reflected the fact that they were unique."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "e5136b4e-6d91-4dbd-b631-3cb91e7f59f2"
+    },
+    {
+      "start_time": 1590,
+      "end_time": 1595,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That is in the sense they did what others would not have done in their place."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "da661c50-0e76-4e34-9983-34cbca728651"
+    },
+    {
+      "start_time": 1595,
+      "end_time": 1600,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In Khrushchev's case, it was â I'll give you one good example and one awful example."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "72fd2ec9-cf24-4dbb-98e2-311618ac1e86"
+    },
+    {
+      "start_time": 1600,
+      "end_time": 1610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, a good example was denouncing Stalin, which I think nobody else would have done with the possible exception of police chief Beria, who was totally cynical."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "d711dd69-5579-450b-b080-7377fd946dbf"
+    },
+    {
+      "start_time": 1610,
+      "end_time": 1616,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And the other thing that Khrushchev did that I think none of his colleagues would have done was to send missiles to Cuba."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "82f86f6c-14cd-40e7-a7cb-f30eb1f4b063"
+    },
+    {
+      "start_time": 1617,
+      "end_time": 1620,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "None of them wanted to do that, but he didn't really ask them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "8a9f373c-744c-4385-8251-2ffdc78c8a8c"
+    },
+    {
+      "start_time": 1620,
+      "end_time": 1621,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, he was unique."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "bc9f4a9e-5781-44a8-bd8e-83d3b9dbdfc9"
+    },
+    {
+      "start_time": 1622,
+      "end_time": 1628,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And Gorbachev was unique in the sense that he went much farther than almost any of his colleagues wanted to go."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "c1fe1412-dc83-47d0-b57b-6e03bdf5ace0"
+    },
+    {
+      "start_time": 1628,
+      "end_time": 1638,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There were two or three who stayed with him to the end, but they were only in a position to do so because he either put them in power alongside him or kept them there."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "550951b3-a8c6-4f13-a1e5-f4343c5e2ab4"
+    },
+    {
+      "start_time": 1638,
+      "end_time": 1649,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, what I'm saying is leaders can be decisive and their decisive impact on events can reflect their uniqueness."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "a656f7d7-e456-4dee-8f84-e81baa615179"
+    },
+    {
+      "start_time": 1649,
+      "end_time": 1661,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Now, this doesn't mean that the rest of us should just sit on our haunches and watch what they do, especially in a democracy where we're invited to take part and certainly must do so."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "c6c0dc54-884a-4834-960f-ad28602164e2"
+    },
+    {
+      "start_time": 1661,
+      "end_time": 1679,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But I guess one thing I've learned is how important certain leaders can be for good or ill when they have the power, as Gorbachev did, to make great changes and they have the uniqueness to try to make changes that nobody else would."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "7ce4333f-7a6c-44a6-9803-6ecbe189cc3e"
+    },
+    {
+      "start_time": 1680,
+      "end_time": 1682,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's such a powerful point, Bill."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c5cf8cac-dfe9-4e28-a231-11cf01513bb1"
+    },
+    {
+      "start_time": 1682,
+      "end_time": 1691,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I hear you saying that who we choose as leaders when we're fortunate enough to live in a society where we get to have some choice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "bd3f8358-fe7f-4542-9b26-f792271401f7"
+    },
+    {
+      "start_time": 1692,
+      "end_time": 1696,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's an absolutely crucial decision and who steps forward."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2cae19c2-308a-41d2-86df-fade19a1d1ef"
+    },
+    {
+      "start_time": 1696,
+      "end_time": 1701,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I mean these issues matter enormously and perhaps we don't take them seriously enough."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "be9f5f44-ed02-4ee4-8179-906d40f9011b"
+    },
+    {
+      "start_time": 1701,
+      "end_time": 1705,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Perhaps we choose based on the wrong attributes, not on the attributes you've studied."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9c1a1c45-a047-433e-ae52-3cab17e12352"
+    },
+    {
+      "start_time": 1705,
+      "end_time": 1711,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'll give you an example without naming names, but I'll ask your listeners."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "2b9362d8-1742-440c-adc9-c33a95acdb61"
+    },
+    {
+      "start_time": 1711,
+      "end_time": 1729,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Can you think of a recent American president who has had an important impact on his society and who did things in office which few, if any, other people would have done because he had a certain kind of personality?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "a0b67266-0e9f-45ec-8d19-8440760ad87e"
+    },
+    {
+      "start_time": 1730,
+      "end_time": 1731,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hint, hint."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "36e999ea-eb18-4ac0-a205-b003013ed2b8"
+    },
+    {
+      "start_time": 1732,
+      "end_time": 1733,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right, right."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "1657cd94-fff0-459b-b7a4-3794a335b2c9"
+    },
+    {
+      "start_time": 1735,
+      "end_time": 1738,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary, before we close, I want to give you a chance."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ad4ccefa-8b9a-42ef-9363-1a320d7b77a5"
+    },
+    {
+      "start_time": 1738,
+      "end_time": 1746,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In your poem, you so eloquently have the refrain, but sleep well, Mikhail, you have earned it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a965b928-60a7-4c2d-b788-5b36a2f104a9"
+    },
+    {
+      "start_time": 1747,
+      "end_time": 1759,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What did you mean by that and connecting that to what Bill has shared with us, do you see Mikhail Gorbachev's legacy as one that's useful and inspirational for young people like yourself?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c7f77040-26d0-4a8f-bc5a-1700d39954a2"
+    },
+    {
+      "start_time": 1760,
+      "end_time": 1761,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think so."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "0ad97ca3-ef24-4041-938e-2f3bcf0ee833"
+    },
+    {
+      "start_time": 1761,
+      "end_time": 1775,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For me, what has struck me about the past few days is that it's hard for someone who was born long after the collapse of the Soviet Union to understand what the world was like before 1991."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "b7a3b54a-3dc5-4e3c-b520-c47f45fd52bc"
+    },
+    {
+      "start_time": 1776,
+      "end_time": 1783,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think what Gorbachev shows us is that the world that we live in can change very quickly."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "9d0bf49c-378e-419e-a9f7-6a89eec48ebd"
+    },
+    {
+      "start_time": 1784,
+      "end_time": 1789,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sometimes it does depend on individuals and the decisions they make."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "d8b59632-a034-4e2f-a717-cfb77c788de5"
+    },
+    {
+      "start_time": 1790,
+      "end_time": 1795,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think he also shows that you have to infiltrate the system before you can change it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "c3f0c429-28c5-4a6a-ba38-4e851dd046af"
+    },
+    {
+      "start_time": 1795,
+      "end_time": 1797,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The long march through the institutions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4e8400dd-b7a1-483f-adbd-384fe8b30f52"
+    },
+    {
+      "start_time": 1798,
+      "end_time": 1802,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bill Taubman, thank you so much for joining us today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "79fa66c2-1845-4b1b-ab3e-82c059786a8e"
+    },
+    {
+      "start_time": 1802,
+      "end_time": 1805,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Your insights have inspired and enlightened us."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "895de994-e709-44fe-9d36-6a9cb8f31e7e"
+    },
+    {
+      "start_time": 1806,
+      "end_time": 1806,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you, Bill."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b4d7daeb-d38e-4f9f-8e1b-0ae01c1d0ed7"
+    },
+    {
+      "start_time": 1807,
+      "end_time": 1813,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, Jeremy, I'd like to say that you are the kind of questioner who brings out interesting answers."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "b89c3ef1-0244-4620-8380-5a60de0ab608"
+    },
+    {
+      "start_time": 1813,
+      "end_time": 1820,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I've been interviewed in the last 24 hours, I don't know how many times, 30 or 40 times."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "eb8b2f1f-25fa-438f-8f51-a981a0d16dc8"
+    },
+    {
+      "start_time": 1821,
+      "end_time": 1831,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And this, I think, was I feel as if was the most successful because of how good you were at posing questions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "William Taubman"
+        }
+      ],
+      "uuid": "ae1fbe4b-6102-48b8-9e2a-ccd9f2fd7f3e"
+    },
+    {
+      "start_time": 1831,
+      "end_time": 1837,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, the secret, Bill, is having great guests and having a great partner in Zachary here."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "82860e4a-41fd-440a-92d2-1fe3f1f3640f"
+    },
+    {
+      "start_time": 1838,
+      "end_time": 1841,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary, thank you for your moving poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9f806da9-ab9c-4543-ba4b-c4134ddb1541"
+    },
+    {
+      "start_time": 1841,
+      "end_time": 1847,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And thank you most of all to our loyal listeners for joining us for this week of This Is Democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1d83b178-b551-428d-a5e7-34da237bd4bd"
+    },
+    {
+      "start_time": 1855,
+      "end_time": 1862,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This podcast is produced by the Liberal Arts ITS Development Studio and the College of Liberal Arts at the University of Texas at Austin."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "dd40d719-4aa3-4596-9edb-2cd9db882ced"
+    },
+    {
+      "start_time": 1863,
+      "end_time": 1866,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The music in this episode was written and recorded by Harris Houdini."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "96d1650c-f03c-43af-a26c-23e1b02d2399"
+    },
+    {
+      "start_time": 1867,
+      "end_time": 1869,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Stay tuned for a new episode every week."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "3ff31350-fe4d-47f0-906d-fda39d777632"
+    },
+    {
+      "start_time": 1870,
+      "end_time": 1874,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You can find This Is Democracy on Apple Podcasts, Spotify and Stitcher."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "9f22438f-b44e-4eaa-ad8b-e8258077c770"
+    },
+    {
+      "start_time": 1875,
+      "end_time": 1876,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "See you next time."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "00d2ed78-a15b-42b4-b479-aa52035c7837"
+    }
+  ],
+  "set": "Default",
+  "event_id": "e01f818c-9d63-4a02-8510-2280d7f27963",
+  "source_id": "e8c85e16-6289-4f25-a8ec-e400c18920c1"
+}
