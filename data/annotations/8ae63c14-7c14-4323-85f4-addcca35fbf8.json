@@ -13,7 +13,12 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
       "uuid": "3537a889-8c13-4342-85eb-ba0f2fd1685c"
     },
     {
