@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "e7f14001-10f3-49b0-8b64-b8198a0ee3c8": {
+      "label": "Episode 73: Congress and War Powers",
+      "is_offline": false,
+      "file_type": "Audio",
+      "file_url": "https://podcasts.la.utexas.edu/this-is-democracy/wp-content/uploads/sites/17/2020/01/This-is-Democracy-Episode-73.mp3",
+      "duration": 2260,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "Episode 73: Congress and War Powers",
+  "av_file_order": [
+    "e7f14001-10f3-49b0-8b64-b8198a0ee3c8"
+  ],
+  "created_at": "2026-12-01T19:19:28.889Z",
+  "created_by": "raymondhyser",
+  "updated_at": "2026-12-01T19:19:28.889Z",
+  "updated_by": "raymondhyser"
+}
