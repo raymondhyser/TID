@@ -1095,10 +1095,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Civil RightsThe Cold War and Civil Rights (1945-1980)"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Civil Liberties and Civil Rights"
         },
         {
@@ -1124,6 +1120,10 @@
         {
           "tag": "Groups Influencing Policy Outcomes",
           "category": "Political Participation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
         }
       ],
       "uuid": "4aa8b39b-5611-49a4-8111-68e060ee5ddc"
