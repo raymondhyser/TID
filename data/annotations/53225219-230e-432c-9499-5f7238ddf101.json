@@ -1,1 +1,6195 @@
-{"annotations":[],"set":"Default","event_id":"47a5baac-4e2d-4528-adf7-24b29999a499","source_id":"b579f261-6060-44e2-b65d-ecada0b36d12"}
+{
+  "annotations": [
+    {
+      "start_time": 6,
+      "end_time": 10,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is democracy. A podcast about the people of the United States"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "3909f3ef-72fc-4bcc-a22e-12172409863a"
+    },
+    {
+      "start_time": 11,
+      "end_time": 17,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A podcast about citizenship about engaging with politics and the world around you"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "c5c9bf63-57e9-470d-8568-b0a6ac6ee8c4"
+    },
+    {
+      "start_time": 17,
+      "end_time": 23,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A podcast about educating yourself on today's important issues and how to have a voice in what happens next"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "112e6b16-9200-4798-873e-e2998758bbb9"
+    },
+    {
+      "start_time": 26,
+      "end_time": 30,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Welcome to our new episode of this is democracy"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "721ae0f6-c12f-495d-ba0a-85ce76f8e6e2"
+    },
+    {
+      "start_time": 31,
+      "end_time": 37,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Today we are doing part two of our discussion of civil war by other means"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2b88f44d-49e7-43fe-8e96-8ee7af8bbcde"
+    },
+    {
+      "start_time": 37,
+      "end_time": 44,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My recent book on the legacies of the Civil War for our politics and society today and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b8f83c4a-0861-4360-8e52-8a21a41721f5"
+    },
+    {
+      "start_time": 45,
+      "end_time": 49,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I am very fortunate that my partner here."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "fd4e3ebf-3691-488e-bd90-c82b9b97e73d"
+    },
+    {
+      "start_time": 49,
+      "end_time": 54,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mr. Zachary Suri is going to interview me yet again on the book"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "18ad1685-9179-41db-9944-20ee425f5761"
+    },
+    {
+      "start_time": 54,
+      "end_time": 58,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We covered the first half of the book or so in our last discussion"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "275b9a0a-f9bc-4511-9119-571eaa67b887"
+    },
+    {
+      "start_time": 58,
+      "end_time": 65,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "moving through the assassination of Abraham Lincoln and the challenges of bringing the Civil War battles to an end"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ddf8705c-fb93-4b62-8a1a-28738a6ddc58"
+    },
+    {
+      "start_time": 65,
+      "end_time": 72,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "With continued conflict and resistance far from the battlefields within American society"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c8909204-ec88-4f27-9776-a5dfb58643a6"
+    },
+    {
+      "start_time": 72,
+      "end_time": 78,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Within the remaking of American society after the war we're going to continue that conversation today"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d51b78ca-1b26-4c1d-8af0-e77e7d331412"
+    },
+    {
+      "start_time": 79,
+      "end_time": 81,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary are you excited for our conversation?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "33831ff0-124a-4cb5-9b8c-8a8026f15df9"
+    },
+    {
+      "start_time": 81,
+      "end_time": 84,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes Even more important that you're excited for your birthday today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ba8e326d-7b56-4bc9-b23a-e41ea1b2cb26"
+    },
+    {
+      "start_time": 84,
+      "end_time": 85,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes, very much."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "b53388a6-850a-428e-a9ea-f4e68a5858c1"
+    },
+    {
+      "start_time": 85,
+      "end_time": 90,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So Zachary turns 18 today It's wonderful."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5ce34bfa-e744-4791-b0f7-5ddc24a61201"
+    },
+    {
+      "start_time": 90,
+      "end_time": 104,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Happy birthday to you Okay so As always we will start with the birthday boys poem What is the title of your poem today exactly?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "966299fd-7d5e-4baa-a047-9e5ac56dd15d"
+    },
+    {
+      "start_time": 104,
+      "end_time": 107,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The people interrogate the spirit of democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f2f286d2-bff5-4e9d-899a-bb6d7563fb17"
+    },
+    {
+      "start_time": 108,
+      "end_time": 109,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I Like that title."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0d4af545-843f-4c8f-bb26-2bcd9913d361"
+    },
+    {
+      "start_time": 110,
+      "end_time": 111,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Let's hear it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "7b21dac7-2ea1-4de8-87e4-8d3ed48284d9"
+    },
+    {
+      "start_time": 112,
+      "end_time": 121,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh That the coaches halted in the lane to look us in the crying eyes of drain Instead they run and gallop past they kiss the dog."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "81002416-0048-4ec7-9c4d-2e5079df1ad3"
+    },
+    {
+      "start_time": 121,
+      "end_time": 145,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They pay us last Oh that at dusk we saw the ancient stars and heard the loon which calls us from afar The smokestack in its bellows holds no haunting songs But empathy holds we fill the holes with thoughts of love with glimpsings of a better way With achings and a doodled dove will find them all once more some blessed day."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "c71b7c18-53fa-452e-b263-86f5538bc3df"
+    },
+    {
+      "start_time": 146,
+      "end_time": 146,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Oh"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "6c6e9471-93c9-4f6d-8fb6-60878a86d960"
+    },
+    {
+      "start_time": 146,
+      "end_time": 151,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That indecent wounds would stay unhealed but welts would fold and disappear"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "2c99a8ba-bf6e-4e1b-9fd5-1051bacfa9ef"
+    },
+    {
+      "start_time": 151,
+      "end_time": 159,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do tell of all you've heard and said then loose me for I must to bed and the spirit said in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "af9f1c61-3882-4795-89f8-8b5d36255402"
+    },
+    {
+      "start_time": 160,
+      "end_time": 164,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ages when the darkness swells and silt leaves salt in all our wells"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "ab25bfb9-f8dc-4fb7-9164-2a6f0bb31f6e"
+    },
+    {
+      "start_time": 164,
+      "end_time": 169,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I've left a crust of bread for you in the cold and snowing hours"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "eaa54998-dce6-4eff-9b72-23a4542b81fa"
+    },
+    {
+      "start_time": 169,
+      "end_time": 175,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "do not fear to reach for it and with your fingers take a bit and eat among the flowered in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1534c4e3-3550-4936-8507-890fd89af899"
+    },
+    {
+      "start_time": 176,
+      "end_time": 180,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ages when the ether heaves and you can hear it in the eaves."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "87e3e5a5-c5e0-413f-8d7e-79ea9f866bb1"
+    },
+    {
+      "start_time": 180,
+      "end_time": 200,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I've left for you a song When times held us for far too long in the depths of ancient ruins Sing it like the woodland loons to the ghosts the spectral throngs But while I'm here take heart and hope and do not perish like the pious Pope with all too few Too little wrongs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "cf947a2c-9e33-401c-9df0-852764f9b011"
+    },
+    {
+      "start_time": 200,
+      "end_time": 204,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So this poem Zachary is almost in the Shakespearean meter, isn't it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9d064a2f-ef16-4e55-8b94-9b29da7b543c"
+    },
+    {
+      "start_time": 204,
+      "end_time": 206,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes, that's great What is your poem about?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3e9cb232-cfdc-43ca-9e55-9901dae1423a"
+    },
+    {
+      "start_time": 206,
+      "end_time": 207,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, my poem is really about"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1b561440-b5b2-4e15-9028-fa55d9197e18"
+    },
+    {
+      "start_time": 207,
+      "end_time": 212,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How impatient we can become maybe waiting for a democracy to renew itself"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1eaa400c-e5e7-471c-ab72-e3b47c30d407"
+    },
+    {
+      "start_time": 212,
+      "end_time": 219,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But also how difficult it is to confront our history when there seems to be so many more immediate"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "7e55ed9f-a1b2-40df-88f9-1660d7901b8b"
+    },
+    {
+      "start_time": 220,
+      "end_time": 226,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Problems so with more immediate suffering around us and yet how important it remains to keep experimenting"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "131b6e65-36b6-4a8d-843c-f1b6580e520a"
+    },
+    {
+      "start_time": 226,
+      "end_time": 226,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6e5507e8-1510-4004-ad62-794135d4d0e9"
+    },
+    {
+      "start_time": 226,
+      "end_time": 233,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and remain committed to this experiment in the mind"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "fd27a8a1-d7b5-4ff1-8602-b19d83a60496"
+    },
+    {
+      "start_time": 233,
+      "end_time": 237,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Despite the distractions and the delusions and all of the things that push us away from what really is the most important issue."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8a1bebe4-cbc7-4138-aa2b-9be4d1016b23"
+    },
+    {
+      "start_time": 237,
+      "end_time": 247,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, for sure great well, the floor is yours to put me back in the hot seat and Walk us through a civil war by other means Zachary."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "454cc157-9a2a-45ac-bfbc-8bedc12c2712"
+    },
+    {
+      "start_time": 247,
+      "end_time": 272,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, let's jump right in where we left off I guess so in your fifth chapter of civil war by other means which everyone should buy you discussed the ways in which congressional Republicans Attempted to reassert a much more radical Reconstruction through the United States Army and through the first major civil rights legislation in what way then did the political fight to shape Reconstruction and change America's democratic institutions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Social Movements and Equal Protection",
+          "category": "Civil Liberties and Civil Rights"
+        }
+      ],
+      "uuid": "b9bdadc5-b6d4-4f54-af06-b761bc40260c"
+    },
+    {
+      "start_time": 273,
+      "end_time": 275,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So it's a great question Zachary because"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Social Movements and Equal Protection",
+          "category": "Civil Liberties and Civil Rights"
+        }
+      ],
+      "uuid": "2b7c50ba-bbae-4b52-a0af-e72b24295905"
+    },
+    {
+      "start_time": 275,
+      "end_time": 347,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There was indeed a fight over what reconstruction would mean.  One of the important points of the book is that when wars end the questions the dilemmas only grow. \"Wars don't resolve many things wars actually move us to a different point in the debate And so it was clear that Northern Republicans had control of the now reunified and reunifying government\nBut there were still a lot of questions over what that would look like\nWhat role would former slaves play in American society?\nWhat role of former slave masters play and the debates among Republicans really turned not just on inclusion in the South\nBut also inclusion in the north where there were large free Pre-civil war and now post-civil war communities of former slaves immigrants and others the Civil Rights Act of 1866, Which Andrew Johnson is president vetoed and then his veto was overturned by Congress created a basis for natural born citizenship and a basis for basic protection under the laws for all citizens That became the foundation for the 14th amendment, which of course is one of our most important amendments\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Social Movements and Equal Protection",
+          "category": "Civil Liberties and Civil Rights"
+        }
+      ],
+      "uuid": "9a9fb885-e584-4b3f-896a-2dcad92ec6e9"
+    },
+    {
+      "start_time": 348,
+      "end_time": 367,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "These laws and others like that created a basis for more equal citizenship the problem then became that of enforcement and Congress still relied primarily on the president to enforce the law and you had with President Andrew Johnson a president who was dead-set on not enforcing the law."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Social Movements and Equal Protection",
+          "category": "Civil Liberties and Civil Rights"
+        }
+      ],
+      "uuid": "21c1eb0a-2d77-47f7-b8e0-4793707245f5"
+    },
+    {
+      "start_time": 367,
+      "end_time": 384,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You also had members of Congress even within the Republican Party Who does not want to go too far in the enforcement of these laws?\nso much of the debate after the Civil War in those early years was a debate about how far to go in inclusion and What role the federal government should play in the enforcement of those laws?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Social Movements and Equal Protection",
+          "category": "Civil Liberties and Civil Rights"
+        }
+      ],
+      "uuid": "757810b8-b8a4-491d-97d7-d48a98229e8e"
+    },
+    {
+      "start_time": 385,
+      "end_time": 403,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "right and and Congress took increasing authority over the United States military as Andrew Johnson sought to stymie many of their efforts and you write in the book that quote the military gave African Americans a chance and ensuring limited political and economic freedom for former slaves"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "7c59e4c5-22ba-44f2-a23f-25d42e360d43"
+    },
+    {
+      "start_time": 403,
+      "end_time": 411,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "To what extent then did the nation-building mission of the US Army as outlined by Congress in the Reconstruction Act of 1867 succeed?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Government Policies During the Civil War",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "7ee72e9d-3a68-4b61-a773-8c43cb5ac7f5"
+    },
+    {
+      "start_time": 412,
+      "end_time": 413,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a great question."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Government Policies During the Civil War",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "407a83a9-5371-4bf3-a69e-f2bf9efacea6"
+    },
+    {
+      "start_time": 414,
+      "end_time": 484,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So what happened after the Civil War was the president of the United States stood in the way of enforcement \"That's exactly the opposite of what the Constitution presumes\nThe Constitution presumes the president will enforce the laws as a consequence\nCongress had to find a way to enforce its laws by getting around the president and what Congress did was\nconstitutionally questionable\nWhich was to try to take away the president's commander-in-chief powers really and work directly with the US military\nSpecifically a Ulysses Grant who was the commander of American forces the chief general of American Union forces\nCongress created five military districts\nunder grants authority with different generals like Sheridan and Sherman serving as\nThe heads of those districts the districts created military tribunals\nin many cases these districts not only tried in the military tribunals\nViolent racist actors who were not tried in local courts.\nThey removed elected officials They enforced voting laws.\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Government Policies During the Civil War",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "f4106555-b125-4be0-bc57-274ed634f9bd"
+    },
+    {
+      "start_time": 484,
+      "end_time": 521,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They accompanied and protected African Americans and others who were voting and they were doing this in response to congressional orders Congress worked through the Secretary of War Edwin Stanton who then passed on instructions to Ulysses Grant during this entire process president Andrew Johnson was trying to countermand those orders and even tried to fire Many of grants generals he wanted to fire Sherman and Sheridan and others and he also tried to fire eventually Secretary of War Edward Stanton which triggered the impeachment of the president"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Government Policies During the Civil War",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "8e262eda-4bbb-4688-8f03-c692f98c9a9e"
+    },
+    {
+      "start_time": 521,
+      "end_time": 527,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What's the key point here is that Congress for a number of years from 1866 through 1868 or so?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "056b1179-cb0c-4d46-854b-5e0ff2a0da6a"
+    },
+    {
+      "start_time": 528,
+      "end_time": 544,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "moved to enforce the laws itself through the Military the military played a crucial role and African Americans former slaves were central to that There were more than a hundred thousand who are in the Union Army."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "df6f4be8-974f-4adf-8a2c-25cf1a189e4b"
+    },
+    {
+      "start_time": 544,
+      "end_time": 545,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It had mixed results"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2b02605b-6c24-44b6-8270-85204952b8a6"
+    },
+    {
+      "start_time": 545,
+      "end_time": 554,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the army had the capability to do this and protected the election of many African American officials and the participation of African Americans in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9d420687-8e42-4934-944e-aede3b97e183"
+    },
+    {
+      "start_time": 554,
+      "end_time": 556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "rewriting state constitutions"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "fa34082e-c1fb-4633-b040-d68c61f23afb"
+    },
+    {
+      "start_time": 557,
+      "end_time": 563,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But the areas where the army was not present were areas where it was very difficult to enforce"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "55dcfa58-4275-4029-9c74-f44c4b073fab"
+    },
+    {
+      "start_time": 563,
+      "end_time": 570,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Congressional law and as the size of the army reduced as Congress at the same time reduced funding for the military"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c3a9e388-cb13-4b45-8fee-1bc6519c37b2"
+    },
+    {
+      "start_time": 570,
+      "end_time": 572,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It was harder and harder to enforce these laws"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9ae12128-9c94-4a33-9357-fb5afc593af1"
+    },
+    {
+      "start_time": 573,
+      "end_time": 576,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You mentioned the impeachment of Andrew Johnson in your book"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "660bc7d3-48da-4cf4-8c68-32f3fe049d1e"
+    },
+    {
+      "start_time": 576,
+      "end_time": 580,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You devote a whole chapter to this very unique political mullet"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "efe2664a-82c9-4868-b3b7-4d3fc4ab4eda"
+    },
+    {
+      "start_time": 580,
+      "end_time": 586,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Which is often overlooked or at least in past decades was overlooked by historians as a sort of political anomaly"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "cf1fbb81-aede-4312-aacc-1be201ee56a8"
+    },
+    {
+      "start_time": 587,
+      "end_time": 592,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Why do you see this moment as so important in understanding this period after the Civil War?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "62f7029a-01de-442c-831e-2a3e22f93b68"
+    },
+    {
+      "start_time": 592,
+      "end_time": 599,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and do you maybe see the politics of 1868 as parallel to our own in some way a sort of example of"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "65e69459-d781-4bba-9e36-7757d96902d3"
+    },
+    {
+      "start_time": 599,
+      "end_time": 604,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The kind of politics that arises when we have two distinct visions of democratic participation"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "4fa303c2-f291-4d56-abe3-41a913674426"
+    },
+    {
+      "start_time": 604,
+      "end_time": 680,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The impeachment of Andrew Johnson is fascinating and not simply because it does resonate particularly with the first impeachment of Donald Trump\nBut because it's another moment in this period after Appomattox\nWhere Americans especially American legislators are reinventing what democracy means there had never been an impeachment of a president before Andrew Johnson is impeached in 1868 Because he has repeatedly undermined the law as Instituted by Congress. He has repeatedly done that and the triggering factor as I mentioned before Was his effort to fire Edwin Stanton who is the Secretary of War who had worked with Congress to try to enforce the Congressional Acts of 1867 and others?\nAndrew Johnson claims appropriately that as president he has the right to nominate members of his cabinet and to remove them as he wishes Secretary of War Stanton had been inherited from Lincoln and so he is claiming that he has the right to remove him\nCongress does not want him to remove Stanton because Congress wants to use Stanton to continue to enforce the laws of 1866 and 67 the Civil Rights Act the constitutional amendments, etc"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "425be602-4572-46aa-8965-d4a6d6caa49b"
+    },
+    {
+      "start_time": 680,
+      "end_time": 686,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so we have this conflict over who has authority over the enforcement of the law"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ab2ea7b6-286c-4a52-ba68-65d4c49cd81e"
+    },
+    {
+      "start_time": 686,
+      "end_time": 691,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "when Johnson removes Stanton Stanton initially refuses to leave"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ec8249f7-f4bb-4d73-9ad9-a10798dd6c03"
+    },
+    {
+      "start_time": 691,
+      "end_time": 697,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Claiming Johnson's removal of him is illegal and Charles Sumner and other"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "be3f50e2-5c7c-409f-89bc-963cb2168efd"
+    },
+    {
+      "start_time": 697,
+      "end_time": 700,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Members of the Senate in the house push for impeachment."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "7b35fa53-8a8e-4c04-a812-cd240c3146bb"
+    },
+    {
+      "start_time": 700,
+      "end_time": 703,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The house does indeed impeach Andrew Johnson overwhelmingly"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c2e94bee-4194-4f58-98c6-7a8627b5eeed"
+    },
+    {
+      "start_time": 704,
+      "end_time": 707,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "which is to say they vote to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1a73bbeb-c02b-410e-856e-cf021ec431b4"
+    },
+    {
+      "start_time": 707,
+      "end_time": 713,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Create a trial for him in the Senate, which had never occurred before I have a drawing of this in the book"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "86dbb74c-1f96-4541-8e8c-ab05f9a7d9c5"
+    },
+    {
+      "start_time": 713,
+      "end_time": 713,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's fascinating"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "efa893ba-b20a-4b67-a6be-9e925eb0c1b3"
+    },
+    {
+      "start_time": 713,
+      "end_time": 719,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "it is the first time that members of the house as the managers of the"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0cdf3497-d50c-4342-b2d7-ad92ef12f196"
+    },
+    {
+      "start_time": 719,
+      "end_time": 724,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Impeachment as the prosecutors in essence are in the Senate making their case"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f1e151ab-ab15-45b9-8d30-fa79f549bdaa"
+    },
+    {
+      "start_time": 724,
+      "end_time": 775,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The Senate votes by one vote short of two-thirds to convict Andrew Johnson It is a fascinating debate\nMany senators want to remove Johnson\n\"But many senators at the same time don't want the president pro tempore of the Senate Benjamin Wade\nwho's a radical Republican to become president because he's more radical than many of the other Republicans and\nSenators even very stalwart\nRepublicans are concerned about removing a president and\nviolating what they believe is the will of the people who elected the Lincoln Johnson ticket in 1864 and\nSo there are counterpressures against the conviction of the president.\"\nIn the end Johnson is not convicted because at the last minute he is able to bribe"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Checks on the Presidency",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "47effffb-d482-483a-b14a-6ccd4243bac8"
+    },
+    {
+      "start_time": 775,
+      "end_time": 780,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It is a bribe that saves his presidency bribe senator Edmund Ross"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Checks on the Presidency",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "e3eed666-ddae-4ea4-8177-8424e1ada1e3"
+    },
+    {
+      "start_time": 780,
+      "end_time": 783,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Who is from Kansas who would have been the deciding vote?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Checks on the Presidency",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "662537b8-0501-4030-ac82-16a48dc511a7"
+    },
+    {
+      "start_time": 784,
+      "end_time": 788,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He would have taken the numbers above to two-thirds for the conviction of the president"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Checks on the Presidency",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "7b591ead-be7f-4bca-bded-f3e9ec3d6727"
+    },
+    {
+      "start_time": 789,
+      "end_time": 792,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But he's bribed when the president offers him"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "7995d526-4d7c-483c-a07f-866f21f8c20c"
+    },
+    {
+      "start_time": 792,
+      "end_time": 800,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the custom seat in New Orleans for one of his closest supporters and funders the custom seat in New Orleans at the custom seat in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1a805c89-0d63-44f8-9dce-4967d97d330b"
+    },
+    {
+      "start_time": 800,
+      "end_time": 806,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "New York that Chester Arthur holds is a source of great graft and corruption as you can take bribes for"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "82df9394-a445-4d0b-bc28-e7ff58bc6657"
+    },
+    {
+      "start_time": 806,
+      "end_time": 809,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Traders and others coming through New Orleans."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2397dc82-9b9d-4ce6-a29f-df6359ad3d86"
+    },
+    {
+      "start_time": 809,
+      "end_time": 811,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is all documented in my book"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b95cdbc2-4f42-47be-b5ca-8afeff6b280a"
+    },
+    {
+      "start_time": 811,
+      "end_time": 828,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Johnson's presidency therefore is saved and he remains president through the end of 1868 the beginning of 1869 Because there is one vote short of the two-thirds necessary to convict him quick point on this\nI think this is evidence that our impeachment and conviction system does not work"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Checks on the Presidency",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "18d55b68-52d4-4c5f-be04-5410b9cd2b65"
+    },
+    {
+      "start_time": 828,
+      "end_time": 834,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No one I think would want presidents being removed willy-nilly by Congress, but in the case of Andrew Johnson"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a6d4319c-390f-4cb3-81b4-c9f91b74f683"
+    },
+    {
+      "start_time": 834,
+      "end_time": 838,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We have a president who has clearly violated his congressional duty to enforce."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "54428d8d-e9d2-41dd-9605-0e24b62e5338"
+    },
+    {
+      "start_time": 838,
+      "end_time": 855,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The law is actually hindering the law as passed by Congress and committing various other crimes It seems to me there should be a method for removal and the conviction An impeachment method clearly doesn't work."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "7c6a62d0-de42-4445-8589-9d984747625a"
+    },
+    {
+      "start_time": 855,
+      "end_time": 864,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We've had now in our country Five impeachments and none of them have really even come close to removing the president"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Checks on the Presidency",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "8c1c5d64-e5ed-4d60-bea2-29c593ae373f"
+    },
+    {
+      "start_time": 864,
+      "end_time": 867,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "you talk in your book about the many ways that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1b2e3b72-9b08-43b9-9c93-fc27e9f6eabf"
+    },
+    {
+      "start_time": 867,
+      "end_time": 873,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Johnson used to the increased executive authority that Lincoln asserted during the war the sort of war powers"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "212c4adf-4724-4ff3-923f-23c79e5cd8b2"
+    },
+    {
+      "start_time": 873,
+      "end_time": 876,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that Lincoln took on often without"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "edae8c66-5636-4321-9a99-a9127553268c"
+    },
+    {
+      "start_time": 876,
+      "end_time": 882,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Congressional or constitutional backing you describe how Johnson used those same powers to stymie"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "96cb86ec-d8da-4277-af08-537a2b9e1380"
+    },
+    {
+      "start_time": 882,
+      "end_time": 886,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Reconstruction and Lincoln's vision of how this would go"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f5c20738-0635-4305-a1ad-69f909bed5d3"
+    },
+    {
+      "start_time": 886,
+      "end_time": 894,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Does the fact that our political institutions and the presidency chief among them serve as both protectors of and hindrances to democracy?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "ce0b2eed-d7d1-4794-bf8c-bdcd3af273e9"
+    },
+    {
+      "start_time": 895,
+      "end_time": 898,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Maybe speak to something fundamentally broken in our institutions"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "a36ea823-59a3-4043-8e56-ff5f9a14b83c"
+    },
+    {
+      "start_time": 898,
+      "end_time": 905,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Perhaps the inability to maintain political stability and guarantee the democratic rights of all citizens at the same time"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "66ad4a87-069e-4741-bb81-033cbca70859"
+    },
+    {
+      "start_time": 905,
+      "end_time": 907,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think it's a fundamental question"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9c9de257-7650-486c-a7cb-d33a1f0217ca"
+    },
+    {
+      "start_time": 907,
+      "end_time": 910,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's one I also asked in my prior book the impossible presidency"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2bc9f107-9eaf-46d4-b28a-b21b59698172"
+    },
+    {
+      "start_time": 910,
+      "end_time": 951,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The founders presumed that the president would be a unifying figure. They presumed the president would enforce the law that the president would see that as his duty And the founders assumed that the president's powers would be pretty minimal actually that a lot of the enforcement would happen at the state level. \"And so that's an argument for a weaker presidency as the presidency has grown stronger through the Civil War in particular which creates this\nMonumentally strong president that Lincoln is is operating as in Johnson inherits as you said so well in your questions Zachary.\"\nBut thereafter as the presidency grows in many other ways as the executive branch grows and isn't as an administrative Agency or a set of administrative agencies."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Principles of American Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Influence of Political Events on Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "ea916c3c-9de4-4943-82ed-08905ee8b41c"
+    },
+    {
+      "start_time": 952,
+      "end_time": 981,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Presidents are in a position not really just to enforce the law. They're now in a position to reshape the law and they're in a position to distort it and in some cases to stymie the the law and there were of course controversies between Andrew Jackson and Congress in the 1830s\nBut Jackson was pretty much standing in the way of Congress passing things.\nHe was using his veto pen and using his influence in Congress for those reasons in general."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Principles of American Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Influence of Political Events on Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "f892ee25-1138-47a6-a0a6-5f7b87ab62c9"
+    },
+    {
+      "start_time": 981,
+      "end_time": 1005,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The laws were enforced What the Johnson presidency shows is that there is a very anti-democratic Element of presidential power and that anti-democratic element can destabilize our democracy It certainly did during Andrew Johnson's presidency"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Principles of American Government",
+          "category": "Foundations of American Democracy"
+        },
+        {
+          "tag": "Influence of Political Events on Ideology",
+          "category": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "01e46ed9-ab76-4d78-9e3e-0f21124a5a62"
+    },
+    {
+      "start_time": 1006,
+      "end_time": 1026,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What about President Grant who was elected in 1868 and became president in 1869 as Johnson? Never elected president left the office and you read in your book that quote Although the Republican Party won the military battles of the Civil War the fight over the meaning of America continued How did President Grant who we often see as a sort of naive political outsider and then certainly as one who presided over a very Infamously corrupt administration."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "8db6ac46-54ea-4de3-855d-653a68553720"
+    },
+    {
+      "start_time": 1026,
+      "end_time": 1036,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How did he seek to combat this white supremacism in the South and also Should we understand his efforts as a sort of counter to the Confederate narrative?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "be5159fa-a7eb-458c-955f-35ec99adb8e2"
+    },
+    {
+      "start_time": 1036,
+      "end_time": 1040,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Which eventually arguably won quote the fight over the meaning of America?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "d4d428da-b044-44fe-b1f9-2ada0500ae13"
+    },
+    {
+      "start_time": 1041,
+      "end_time": 1044,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, let me start where your excellent question ended Zachary"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6ec8182c-682f-4414-a1d0-11283db4a7aa"
+    },
+    {
+      "start_time": 1044,
+      "end_time": 1091,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The narrative of grant that I learned when I was in high school and that many learned until about ten years ago Was that he was bumbling corrupt\nIncompetent and drunk and that was a narrative written by Southerners\nNortherners it played to certain also northern prejudices about this man\nBut the truth is and I show this in the book in great detail and it's a really a new\nInterpretation that various historians have been working on and not just me for the last decade or more\nGrant actually does a lot of things right after the Civil War\nFirst of all, he has a change in perspective\nIt's very rare that you find someone who's deep within his career in some ways near the end of his career who has a fundamental change of views."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Military Conflict in the Civil War",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "c3dcf50c-a014-4808-91fa-8730d1aa81c9"
+    },
+    {
+      "start_time": 1091,
+      "end_time": 1093,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Most people don't change their mind that way."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3195a806-9330-44b4-b424-db4d15b16a8e"
+    },
+    {
+      "start_time": 1093,
+      "end_time": 1134,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We see this in his papers grant went into the Civil War believing a lot of the racist rhetoric about We see this in his papers grant went into the Civil War believing a lot of the racist rhetoric about\nAfrican-americans and about immigrants and others he comes out of the war\nTransformed in his view of African Americans because he has seen their valiant courageous service during the war again more than a hundred thousand\nFormer slaves and other African Americans serving in the Union Army and serving with great courage\nThrough the war and and thereafter and grant when he becomes president\nHe is elected in\nprobably one of the fairest and\nmost widely participatory elections in American history for another\nHalf century at least the election of 1868."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2aeeb3dd-c0ea-41ea-90df-e46fd87f5115"
+    },
+    {
+      "start_time": 1134,
+      "end_time": 1143,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So he has a large african-american So he has a large african-american\nconstituency\nAfrican-americans who can and do vote in the south they vote overwhelmingly for the Republican Party and for Ulysses grant"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3d04e33a-c92c-42c7-9abe-71efd070567f"
+    },
+    {
+      "start_time": 1143,
+      "end_time": 1149,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's one of their their heroes grant tries to use his presidency to enforce the laws"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5b6c8ef4-2ca1-487f-bde4-38250c034e94"
+    },
+    {
+      "start_time": 1149,
+      "end_time": 1211,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He does a number of things that have enduring consequence he creates the Justice Department There was no Justice Department before grants presidency.\nWe had an attorney general, but no Justice Department\nHe creates the Justice Department to enforce the law in the south\nHe doesn't have an FBI yet\nThere's no federal police as such but he tries to use the military in the Justice Department for that purpose\nhe encourages Congress to pass acts that are directed at the prosecution and Prevention of violence against african-americans and others in the south This is the 1871 Ku Klux Klan Act, which has legislation that's still in the books today to undermine and in some ways break the back of these various paramilitary Militias in the south that are attacking african-americans and others grant also tries to create funding Mechanisms for the creation of safe prosperous african-american communities and others throughout the country"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Social Movements and Equal Protection",
+          "category": "Civil Liberties and Civil Rights"
+        }
+      ],
+      "uuid": "66ebaaff-931e-434d-90a6-dcd242a3da95"
+    },
+    {
+      "start_time": 1211,
+      "end_time": 1217,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He fails in many of the things he tries he succeeds certainly in creating a Justice Department."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9ea90b12-9fac-4df9-be13-34aa38c2739c"
+    },
+    {
+      "start_time": 1217,
+      "end_time": 1218,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He succeeds in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f733abab-3fdd-419f-bfad-62ea46dfc9d4"
+    },
+    {
+      "start_time": 1219,
+      "end_time": 1223,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "breaking the back of the Ku Klux Klan initially, but he doesn't"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "344920ba-f54e-4f49-aea8-84929bf5deec"
+    },
+    {
+      "start_time": 1224,
+      "end_time": 1226,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "convince his own party of"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d0c34057-1a63-40ed-ae3d-41b7587f64d0"
+    },
+    {
+      "start_time": 1226,
+      "end_time": 1231,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The long-term commitment that is needed in the south to enforce the law and to build institutions"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a0d26a6c-982f-4192-9e23-e2efc27290b4"
+    },
+    {
+      "start_time": 1232,
+      "end_time": 1234,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For all citizens in the south"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "cee98881-89f2-417d-af31-9b0982291f9f"
+    },
+    {
+      "start_time": 1234,
+      "end_time": 1240,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He doesn't convince them in part because many northern Republicans want to invest their money in resources in the west where there's more money to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "af5dcee5-d810-443b-9dec-d4254eba69b3"
+    },
+    {
+      "start_time": 1240,
+      "end_time": 1241,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Be made they're fed up with the south."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c7ff08d5-5bb5-4721-b20f-fab033d90bc4"
+    },
+    {
+      "start_time": 1241,
+      "end_time": 1242,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They want to move on."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "980bf641-1f8b-493d-b046-cfbb799e4bed"
+    },
+    {
+      "start_time": 1242,
+      "end_time": 1244,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a common phenomenon in American history"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "96fa462a-02b9-470d-8e22-7905de0bf069"
+    },
+    {
+      "start_time": 1244,
+      "end_time": 1250,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We win a war and we want to just move on and not deal with all the work that's required at the end of the war"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "45c16cac-f438-4a93-8074-25c201aefa31"
+    },
+    {
+      "start_time": 1251,
+      "end_time": 1252,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But also it should be said"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "cbcd7572-3e84-4dec-9a4e-eae6dd3bf2a1"
+    },
+    {
+      "start_time": 1253,
+      "end_time": 1269,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Grant is not a great politician Grant is not someone like a Lyndon Johnson who's good at manipulating\nEncouraging persuading and coercing people within his own party\nSo even though he has full control of Congress in many ways, he's fighting against his own party throughout most of his presidency"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "bda1142c-fde1-4c3b-bb45-9ee76e1a50c6"
+    },
+    {
+      "start_time": 1270,
+      "end_time": 1271,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's not a moral failing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d6d4ac3a-c8d0-47a7-a03c-85d842e5d3a2"
+    },
+    {
+      "start_time": 1272,
+      "end_time": 1273,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's often a failure of judgment."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f83e2fa6-7dca-4dc7-a6af-44d1817c7200"
+    },
+    {
+      "start_time": 1273,
+      "end_time": 1278,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But really what it is is fundamentally the recognition He himself comes to that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "fef0758d-548a-459e-856a-42dd76d81b3c"
+    },
+    {
+      "start_time": 1278,
+      "end_time": 1282,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's just not a politician Even though he still wants to remain president."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "22e4b726-55e2-4bf5-a332-afcc7193eb14"
+    },
+    {
+      "start_time": 1282,
+      "end_time": 1293,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He actually wanted to run a third time His skills are not Political persuasion and as a president even with your own party in power, you need to be able to persuade people "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a1b100d1-f706-4067-b950-87505049d5ea"
+    },
+    {
+      "start_time": 1293,
+      "end_time": 1326,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, let's talk about the politicians though, because you have a very interesting narrative of the election of 1876 the infamously contested election Which results eventually in the military? withdrawing from the south prematurely And in you discuss how this election led to a conciliatory politics in 1877 with the eventual accession of President Rutherford B Hayes Is this as you call it caretaker politics to blame for the failure of reconstruction?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f4b2e84f-e78f-4594-96cc-feb2c513fd5f"
+    },
+    {
+      "start_time": 1326,
+      "end_time": 1329,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Is this sort of the point of no return where it all goes south?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "653c3102-379c-472c-8bf8-efed944bc7d1"
+    },
+    {
+      "start_time": 1330,
+      "end_time": 1338,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think Zachary in some ways our election system is to blame for the failure of reconstruction not entirely but in part"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d5cc981f-8259-48eb-a9ba-3e772d6e57da"
+    },
+    {
+      "start_time": 1338,
+      "end_time": 1358,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "to this day we don't know who won the 1876 election We never will because our election system through the Electoral College is so messed up and it's so evident in 1876\nSamuel Tilden the governor of New York who's a Democrat running for president against Rutherford B\nHayes very highly regarded beloved governor of Ohio"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "555841ef-d757-4c94-a6a5-84fdfcd40b60"
+    },
+    {
+      "start_time": 1358,
+      "end_time": 1363,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So if the governor of Ohio is a Republican governor of New York Democrat running against one another"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "2957ac0e-328b-434c-b9b8-b201326f1b88"
+    },
+    {
+      "start_time": 1364,
+      "end_time": 1367,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tilden the governor of New York wins more votes total"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "23d08926-ff5e-4493-8a99-073d37ca5247"
+    },
+    {
+      "start_time": 1368,
+      "end_time": 1368,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "but"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "03266170-0c6c-4f63-b356-31948068a92b"
+    },
+    {
+      "start_time": 1369,
+      "end_time": 1370,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Through the Electoral College"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "a8485827-60aa-483e-96bb-a76505b70c42"
+    },
+    {
+      "start_time": 1370,
+      "end_time": 1374,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It looks like Hayes might be close enough to have one more"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "86451d4d-ccc4-42a1-8779-304d010a53d8"
+    },
+    {
+      "start_time": 1374,
+      "end_time": 1378,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Electoral vote as everyone knows the Electoral College is a winner-take-all system"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "abff636d-ac29-45b5-a15f-bac2626a584d"
+    },
+    {
+      "start_time": 1378,
+      "end_time": 1380,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So you can be close in a lot of states"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "f15e03a7-b6c1-4ce2-8ce8-6edb1877dec9"
+    },
+    {
+      "start_time": 1380,
+      "end_time": 1385,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Have a lot of votes and get zero electoral votes and you can win a lot of states by small margins and get all those"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "1d253a9b-e3de-418d-8cc7-1bec8f24b6db"
+    },
+    {
+      "start_time": 1385,
+      "end_time": 1388,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Electoral votes the three states that are disputed"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "43738579-52d6-4ead-933a-3a04c5181dc6"
+    },
+    {
+      "start_time": 1389,
+      "end_time": 1390,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Where it is so close"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "da64bb89-0907-47a7-a6a0-0bb32eefc934"
+    },
+    {
+      "start_time": 1390,
+      "end_time": 1393,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's very hard to know who actually had more votes are"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "e69cf834-988e-409b-ba57-07727fb51b3d"
+    },
+    {
+      "start_time": 1393,
+      "end_time": 1399,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "South Carolina, Louisiana, and of course the state that is always at the center of our electoral controversy Zachary"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "504c5fcd-d6cd-43b3-a566-b2522a7d177e"
+    },
+    {
+      "start_time": 1400,
+      "end_time": 1405,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Florida right so in those three states, South Carolina, Louisiana and Florida."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "2698d261-6755-4c53-a355-d0092070e29b"
+    },
+    {
+      "start_time": 1405,
+      "end_time": 1411,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It is very very close The Republican and Democratic votes and there are legitimately disputed votes."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "4ec69864-bcf0-4344-8335-3ecee8154d16"
+    },
+    {
+      "start_time": 1412,
+      "end_time": 1418,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There are cases where it appears someone voted two three times There are cases where the ballot can't be read."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "6687eb1a-8e72-4684-8304-7fa7dcea4796"
+    },
+    {
+      "start_time": 1418,
+      "end_time": 1423,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There are cases where a ballot seems to be Fakes there all kinds of things."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "eb883ed6-fbbb-49bb-aa64-20cb9bd20858"
+    },
+    {
+      "start_time": 1423,
+      "end_time": 1424,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So let's be clear."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "68182f23-acb9-403f-aace-dcfad2271a5a"
+    },
+    {
+      "start_time": 1425,
+      "end_time": 1427,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There is no fraud in our elections today"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "ca5ec272-95a7-458a-84c0-0a58265b6a9a"
+    },
+    {
+      "start_time": 1427,
+      "end_time": 1432,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There was a lot of fraud in elections in 1876 or suppression and voter suppression, of course"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "35ff0dbc-a0a1-4ec6-85f4-f8d454126621"
+    },
+    {
+      "start_time": 1432,
+      "end_time": 1436,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So in those three states, it's hard to know depending how you count the ballots"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "8e2d3b70-26a3-483e-903a-66e822b2ca03"
+    },
+    {
+      "start_time": 1436,
+      "end_time": 1443,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Which you include whether Hayes or Tilden one each of those three states had a Republican governor at the time of the election"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "c63121bf-afd4-4173-b1c1-bfe1f1178660"
+    },
+    {
+      "start_time": 1444,
+      "end_time": 1449,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Republican governors in each of those three states certified the electoral votes for Rutherford be Hayes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "e0f3bb0c-9ec2-46ac-b943-a3340b66b1e9"
+    },
+    {
+      "start_time": 1449,
+      "end_time": 1453,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So Hayes had one more electoral vote and it looked like he would become president"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "80e9b47c-415b-4607-9faa-0261c1045692"
+    },
+    {
+      "start_time": 1453,
+      "end_time": 1459,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the Democrats refused to accept that and that actually leads to the creation of the Electoral Count Act by the way of"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "c056ed38-6412-4a67-a06a-9a737d746e5c"
+    },
+    {
+      "start_time": 1459,
+      "end_time": 1465,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "1887 which was to try to institutionalize certification of elections and work for about a century or so"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "3027e2be-fd52-4974-a902-73ca895dd27c"
+    },
+    {
+      "start_time": 1466,
+      "end_time": 1537,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But here's the thing the Democrats refused to accept Presidency of Rutherford be Hayes. They refused to certify it in the Senate and So this goes to a Really period of dispute and uncertainty Presidents supposed to be inaugurated in March we get to January February We still don't have a president from November to January February an Electoral Commission is created of 15 individuals including five Supreme Court justices Eight Republicans seven Democrats on the Commission the eight Republicans say Hayes won the seven Democrats say Tilden won. You see partisanship is nothing new Zachary.\nSo what happens then negotiations behind the scenes including John Sherman William Tecumseh Sherman's brother who's a senator from Republican senator from Ohio and close friend of Rutherford be Hayes these negotiations produce an agreement\nWherein the Democrats will accept Hayes as president in return\nFor Hayes's commitment to stop the enforcement of many of the Reconstruction Acts and in particular To remove the last Union forces the last army forces from occupation in the south people also forget"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "tag": "Failure of Reconstruction",
+          "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        }
+      ],
+      "uuid": "106346d2-9bd2-4349-b371-b4a565c16bf3"
+    },
+    {
+      "start_time": 1530,
+      "end_time": 1537,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "To remove the last Union forces the last army forces from occupation in the south people also forget"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "fcf2033d-1ded-4928-b4af-3d5a9b1cb678"
+    },
+    {
+      "start_time": 1537,
+      "end_time": 1543,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hayes provides promises of money to the south for infrastructure these states rights"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b184c26f-bc21-4100-92be-9508b1696970"
+    },
+    {
+      "start_time": 1543,
+      "end_time": 1546,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "White citizens who want the government out."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "aa6b2fcb-61c2-44e4-8d74-d2949501c65d"
+    },
+    {
+      "start_time": 1546,
+      "end_time": 1553,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They actually still want government money So everyone wants government money is just a question of who's the money for is it for the former slaves or is it for the?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "909b1f8a-753d-48ad-8c09-ed250631c264"
+    },
+    {
+      "start_time": 1553,
+      "end_time": 1571,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "white elites in the south This process of getting a president selected Basically empower Southerners to hold the country hostage and it debilitates Hayes from actually doing the work He wanted to do as president, which was to enforce the Reconstruction Acts."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a0ad0b02-e26e-42bb-97b9-35fe30bb2771"
+    },
+    {
+      "start_time": 1571,
+      "end_time": 1580,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He can't do that And he can't do that because he had to make these agreements in order to get into the office And so as president Hayes is a very good man."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "50b81577-06bd-4d03-84c4-0b57455e15fd"
+    },
+    {
+      "start_time": 1580,
+      "end_time": 1581,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I talked about it in the book"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "e33a35f8-1649-47da-8b6b-c2091754cd12"
+    },
+    {
+      "start_time": 1581,
+      "end_time": 1584,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No one remembers much about Rutherford be Hayes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6e464ebd-2e5c-4ca5-8141-0d1602a97a35"
+    },
+    {
+      "start_time": 1584,
+      "end_time": 1587,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He tries to move on"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "274836f9-b608-4d34-a894-ad0212133b83"
+    },
+    {
+      "start_time": 1587,
+      "end_time": 1589,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He tries to bring the country together"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d815650b-8e0b-4f52-9b46-071ebf3f5dd9"
+    },
+    {
+      "start_time": 1589,
+      "end_time": 1595,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But he can't address the core issues because the core issues of resistance to enforcement of the law in the south are issues that he's promised"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "e59bf3b9-a2fe-4594-a01a-47f4af801a0e"
+    },
+    {
+      "start_time": 1595,
+      "end_time": 1598,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Not to address and his presidency hinges upon"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "42b1956b-2d4f-42b2-b067-07fd45922d62"
+    },
+    {
+      "start_time": 1599,
+      "end_time": 1602,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Basically accepting law-breaking in the south"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "10c083f9-1e6b-474a-8113-86695cf2e6e7"
+    },
+    {
+      "start_time": 1602,
+      "end_time": 1607,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So our election system actually undermined the very role the president should have played at that moment"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d7214999-68ae-4b4a-9a60-1cb57d157752"
+    },
+    {
+      "start_time": 1607,
+      "end_time": 1612,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So do you think then that maybe the answer for our politics today?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "01b6f1c8-2b36-47bc-98a6-70c5a5062e27"
+    },
+    {
+      "start_time": 1612,
+      "end_time": 1624,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Which I think many people rightly or wrongly would see as parallel to this politics in some way shape or form Do you think it requires maybe a more serious political reform something that goes beyond simply an election?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "d0aed3cc-7cea-4723-b6ed-8a036b5c15c4"
+    },
+    {
+      "start_time": 1626,
+      "end_time": 1638,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and maybe the expansion of the Supreme Court the Shift in the way that we conduct elections or possibly new constitutional amendments along the lines of the 13 14 and 15 Is that how we renew our institutions maybe?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "9c7ebe22-3d3b-40d1-bf4c-b2bebc492ab7"
+    },
+    {
+      "start_time": 1639,
+      "end_time": 1639,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hell, yes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "cb7e81bf-4b1a-48b5-b753-80de92fdce44"
+    },
+    {
+      "start_time": 1640,
+      "end_time": 1649,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Absolutely, my my point in my book my fundamental point is that our institutions develop in the years after"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a7ba217c-5c32-4e79-a893-a9a86c7f5d01"
+    },
+    {
+      "start_time": 1649,
+      "end_time": 1657,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Appomattox in the years and decades after Appomattox in ways that sometimes embrace democracy embrace the end of slavery"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2548ff6e-4769-4a51-a36c-d57384e8a1aa"
+    },
+    {
+      "start_time": 1657,
+      "end_time": 1658,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "but quite often"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "902dd5f1-3bb1-4724-bfe8-5c6934ff72f6"
+    },
+    {
+      "start_time": 1659,
+      "end_time": 1660,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "push against"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "de22ae0c-26b3-490a-8499-be26beae2c97"
+    },
+    {
+      "start_time": 1661,
+      "end_time": 1664,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "basic democratic practices and empower"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "47f52f86-2d96-4aea-98b5-712009e4a36a"
+    },
+    {
+      "start_time": 1664,
+      "end_time": 1669,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "forms of behavior including paramilitary violence and resistance to the law"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8c61e581-4a7b-4c0e-83d9-f04c9421cde7"
+    },
+    {
+      "start_time": 1669,
+      "end_time": 1670,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3003202b-9260-45c1-b225-357753d7120b"
+    },
+    {
+      "start_time": 1670,
+      "end_time": 1673,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Undermine democracy in all periods."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5f59c4f5-a0de-4e0d-a918-8f8551704f22"
+    },
+    {
+      "start_time": 1673,
+      "end_time": 1693,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We don't see those cancers those Distortions at work because we often have leaders who don't weaponize them who don't use them But when they're there sitting in our institutions and when the circumstances create controversy these distortions and cancers Placed in our institutions after Appomattox."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f95212d6-d35d-40f5-bcc6-e8ccb6ce53c7"
+    },
+    {
+      "start_time": 1693,
+      "end_time": 1716,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They actually undermine the functioning of our democracy They leave us weakened they leave us far more divided than we have to be and That's what we see with the process of our elections since then That's what we see with gerrymandering, that's what we see with inadequate enforcement of Anti-violence and anti-extremism in our society."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "456532d8-c94f-4adb-8656-a23c9581cfbd"
+    },
+    {
+      "start_time": 1716,
+      "end_time": 1740,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's what we see with all kinds of encouragement for continued racism continued Non-inclusion within our society in many ways and most Fundamentally, it's what we see with a system that elects and creates Representation that doesn't actually represent all people."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d97590a1-aaf2-4874-b0bc-f8181e5b0145"
+    },
+    {
+      "start_time": 1740,
+      "end_time": 1743,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So I'm a believer that our institutions have many good things"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d1405b02-fe3e-44be-bac4-6060d969af95"
+    },
+    {
+      "start_time": 1743,
+      "end_time": 1748,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They do protections for free speech that make it possible for at least for us to have these conversations"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "00f3c394-96a1-49e6-8391-a5ae7cece14e"
+    },
+    {
+      "start_time": 1748,
+      "end_time": 1754,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But our institutions since 1865 have also embedded very anti-democratic"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4c794a38-97f1-4b3f-a2fc-df672b3e61a7"
+    },
+    {
+      "start_time": 1754,
+      "end_time": 1757,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Dangerous practices we need to reform those institutions"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "e1d343f0-4862-49ac-a081-4f536a97a6cc"
+    },
+    {
+      "start_time": 1757,
+      "end_time": 1764,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We need new constitutional amendments and we need fundamental institutional reform and I believe that a younger generation"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "40630cbe-6bf9-4ea3-8f7e-5366f9255651"
+    },
+    {
+      "start_time": 1764,
+      "end_time": 1771,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Can make that happen we can start by creating a an amendment to protect everyone's right to vote"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2f60de8a-70db-4867-b848-c3039660d18e"
+    },
+    {
+      "start_time": 1771,
+      "end_time": 1776,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "To make it harder for states and other communities to repress the vote as they do repeatedly"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5ae79db4-b9df-4437-8dde-8586bf55b486"
+    },
+    {
+      "start_time": 1776,
+      "end_time": 1780,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We can do this by creating laws that limit gerrymandering"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a8fcf006-d3d6-49f0-8ce5-4e99a04bdc6e"
+    },
+    {
+      "start_time": 1780,
+      "end_time": 1784,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "All of these are steps we can take that are fundamental"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6296a5ed-ad10-4cd0-b4f4-e32cd8f72ed2"
+    },
+    {
+      "start_time": 1784,
+      "end_time": 1791,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They're realistic and they're essential for what I would say would be truly post Civil War politics"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "049a8969-ecdb-4ca4-a647-1e14ad3d3778"
+    },
+    {
+      "start_time": 1791,
+      "end_time": 1795,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Otherwise, we're stuck in put in Civil War institutions in Civil War politics"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "59b43fec-7018-424f-8096-12d1ceb9c1a8"
+    },
+    {
+      "start_time": 1795,
+      "end_time": 1802,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I I know that one of the biggest influences for you with writing this book was actually a conversation we had with Susan Neiman"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "3b299bf8-40ba-41f2-85d6-aa99d84dd52f"
+    },
+    {
+      "start_time": 1802,
+      "end_time": 1808,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Many I think years ago at this point and her book of course and her book learning from the Germans"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "68a5f0fe-5191-43ac-9ce5-fbd7b1dd38ad"
+    },
+    {
+      "start_time": 1808,
+      "end_time": 1813,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And you write in your concluding chapter that quote learning history is really about hearts and minds"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "9885b9c4-3a9a-4bd2-80e0-a1855a68282d"
+    },
+    {
+      "start_time": 1813,
+      "end_time": 1819,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Teaching ourselves to look beyond appearances and probe deeply into who we are as a society and you conclude"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "eb5b5879-170f-4553-b463-12bb861a5b07"
+    },
+    {
+      "start_time": 1819,
+      "end_time": 1822,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We have lots of good work to do"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "41693a04-a3f4-46ca-a6e6-444bca09dfdd"
+    },
+    {
+      "start_time": 1822,
+      "end_time": 1829,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Is this then the Vergangenheitsaufarbeitung or working off of the past that the Germans have embraced?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "b423ea01-ac5e-4782-98c0-480f1691ee57"
+    },
+    {
+      "start_time": 1829,
+      "end_time": 1833,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What role should should history play then in this transformation?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "d3a04c8e-8790-449e-bb06-817bd61c24ca"
+    },
+    {
+      "start_time": 1833,
+      "end_time": 1841,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, of all great questions Zachary and and notice how I brought together Susan Neiman and John Lewis with the good work and good trouble"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "db6a68f2-9d79-4a8d-ae90-8a6b1102a7bc"
+    },
+    {
+      "start_time": 1841,
+      "end_time": 1844,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We have to make two people who both of us revere, of course"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6891d596-9f6d-4a91-8159-296fe113a83c"
+    },
+    {
+      "start_time": 1845,
+      "end_time": 1852,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "German society since World War two and particularly since the 1960s has struggled to deal with the legacy of the Holocaust and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1dabb4b9-3f51-44b8-b0d8-3192043f900d"
+    },
+    {
+      "start_time": 1852,
+      "end_time": 1857,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They've done it imperfectly, but they have made a concerted effort since the 1960s"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a6a786d9-1ddd-4a21-aa8b-036867372d38"
+    },
+    {
+      "start_time": 1857,
+      "end_time": 1862,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "To educate themselves to understand not not necessarily to condemn themselves"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "814a05bb-f139-4b7c-8582-773822f1498c"
+    },
+    {
+      "start_time": 1862,
+      "end_time": 1870,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Certainly not but to build a thriving prosperous strong democracy that recognizes and has"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "7c064063-9e72-477a-8b57-8be4f7f74adb"
+    },
+    {
+      "start_time": 1870,
+      "end_time": 1873,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Self-consciously learned from its shortcomings."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3f52d829-d47d-4a8e-9974-bd44996183c5"
+    },
+    {
+      "start_time": 1873,
+      "end_time": 1875,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's very grave shortcomings."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b89905d6-9503-46cb-93ac-9f3093a5f375"
+    },
+    {
+      "start_time": 1875,
+      "end_time": 1897,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's genocidal shortcomings The United States is in of course a different situation and our history is different But we do have a deep history not just of slavery but of anti-democratic violent white supremacist behavior in our past and It is still in our institutions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "edf33131-c090-45e2-86c5-55a3c6bc3f11"
+    },
+    {
+      "start_time": 1897,
+      "end_time": 1912,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It is still Residing in many elements of our society that past even though most people don't Consciously embrace it that past is there because our institutions were built The whole point of my book by people who embrace those ideas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "eefa1f25-ddcb-44f6-a22c-9a05d6d7192a"
+    },
+    {
+      "start_time": 1912,
+      "end_time": 1923,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So the institutions still reflect them It's sort of like in your family You might have family practices that were started by your grandparents and your grandparents aren't around but those family practices Reflect some of their attitudes and that might be good or bad."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3a50b23f-0f93-4ea3-8ed5-64f7ecd06e85"
+    },
+    {
+      "start_time": 1923,
+      "end_time": 1930,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You have to revisit that you have to revisit that We no longer at least in our reform synagogues seat women and men separately."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1824f128-1a42-4fd9-87e5-706546d70aa0"
+    },
+    {
+      "start_time": 1930,
+      "end_time": 1932,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That was a tradition we used to have"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9e5b7607-032c-4be8-a76f-91c73e18d48f"
+    },
+    {
+      "start_time": 1933,
+      "end_time": 1939,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Inherited from the past we change that not because we were disrespectful of the past but because we had worked through that history"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "266c63ae-e294-4c4e-a7cf-5ea0bff6bb39"
+    },
+    {
+      "start_time": 1939,
+      "end_time": 1943,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We understood what it meant and what it did and we wanted to make appropriate change"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "42fa112a-08a5-4ad6-be0b-074efe59f508"
+    },
+    {
+      "start_time": 1943,
+      "end_time": 1949,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It is crucial for a society to examine itself examine where it has come from even the uncomfortable"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8cf8cd4c-6506-4505-aa47-2b1935329698"
+    },
+    {
+      "start_time": 1949,
+      "end_time": 1954,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "experiences because those help us to understand what we're doing today and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "40e08d3b-eff4-46de-9efb-2d3ad07ccaa5"
+    },
+    {
+      "start_time": 1955,
+      "end_time": 1962,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "To then adjust what we're doing today to be better in line with our own values when you don't teach"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "452a7f4a-219a-402c-99ce-b4728f28c12b"
+    },
+    {
+      "start_time": 1962,
+      "end_time": 1966,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the uncomfortable past you prevent yourself from"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5ab2bb42-74cd-458b-a0c6-7eef250e4dd3"
+    },
+    {
+      "start_time": 1967,
+      "end_time": 1973,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Understanding how it influences you today and you prevent yourself from changing it ignorance of the past"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "51b217d4-599c-495f-82aa-53edb715c671"
+    },
+    {
+      "start_time": 1974,
+      "end_time": 1976,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Reinforces the injustices of the past."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "e034dca7-e460-4d95-8b85-875b84eac7c8"
+    },
+    {
+      "start_time": 1976,
+      "end_time": 1977,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I love our country."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9af20018-1bc2-42f9-acc8-50bd2c86aa5d"
+    },
+    {
+      "start_time": 1977,
+      "end_time": 1998,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I know you do too Zachary I believe our country it has been an important and great democracy in the world and it can only remain so it can only be better if we examine both our accomplishments and our shortcomings and we self-consciously try to take that knowledge into the Adjustment and reform of our institutions today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "aed80739-c1ca-4039-907f-2ed2525c5b18"
+    },
+    {
+      "start_time": 1998,
+      "end_time": 2000,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's what Susan Nyman is talking about."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f9f94f6a-1635-4322-92f2-b2d7375fb4d9"
+    },
+    {
+      "start_time": 2000,
+      "end_time": 2012,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The Germans have done to some extent There's such a different society from what they were even in the late 1940s and 1950s We have to do some of that work today That's really what my book calls for and I know Zachary."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "50a4fbcd-2af2-4efd-ac76-e348bfa52267"
+    },
+    {
+      "start_time": 2012,
+      "end_time": 2022,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is something you've thought a lot about So in our clothes, I want to turn it back to you How do you think about for Gahan Heights alpha byton working through history in our country today?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5d3d88cc-f3f0-46d8-be4e-3e67407d3018"
+    },
+    {
+      "start_time": 2022,
+      "end_time": 2025,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "How do you think of this particularly as now an 18 year old?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "fdd59fca-afbd-4297-9418-f336ae52c988"
+    },
+    {
+      "start_time": 2026,
+      "end_time": 2029,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Trying to chart a future for yourself and for our country"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3eadee3c-b4b6-4959-aa0d-ccbe9ea0ad04"
+    },
+    {
+      "start_time": 2029,
+      "end_time": 2036,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I think it offers a model because it's not a sort of for garden Heights alpha byton is not it's not a story of"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "6c0fabf2-5e06-4d5d-9ed9-f70e03e81615"
+    },
+    {
+      "start_time": 2036,
+      "end_time": 2040,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sort of self-loathing or or I'm a sort of like collective guilt"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "a0b6c634-acb7-4094-898c-3bb828026d29"
+    },
+    {
+      "start_time": 2040,
+      "end_time": 2043,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Even if that it should be morally maybe that is"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "a60f1ca4-368d-464d-909e-182b50443911"
+    },
+    {
+      "start_time": 2044,
+      "end_time": 2045,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "required"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "21c321a1-9b5c-4eb4-b088-6ea16180415d"
+    },
+    {
+      "start_time": 2045,
+      "end_time": 2051,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For to renew political institutions one must not learn to hate those institutions"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f1577672-2876-4a23-90d9-9e73e1e872ab"
+    },
+    {
+      "start_time": 2051,
+      "end_time": 2058,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One need one need recognize solely the ways in which history shapes those institutions and work consciously to undo that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "49b3b7e2-ba17-44eb-8988-1b47fbdd0109"
+    },
+    {
+      "start_time": 2059,
+      "end_time": 2062,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "in the places where it holds them back and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "9e49cf28-a0e5-43ff-a41f-3c0e933a63f0"
+    },
+    {
+      "start_time": 2063,
+      "end_time": 2065,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This renewal doesn't have to be"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f763b1da-5414-4f9a-b0da-23e93059e51f"
+    },
+    {
+      "start_time": 2066,
+      "end_time": 2066,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "something"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1d39c49b-b390-4040-bbd0-7fa18c632ebc"
+    },
+    {
+      "start_time": 2068,
+      "end_time": 2076,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Scary, and I think that a sort of collective recognition of our own history can in some ways be unifying in the long run"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "da0f4577-e4f5-46c9-bb27-b9110156a885"
+    },
+    {
+      "start_time": 2076,
+      "end_time": 2080,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And can you just give us a quick example of that of how you think about that happening in our society today?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0b1c3d9f-ae13-4a31-9899-b961b0d3ccdd"
+    },
+    {
+      "start_time": 2081,
+      "end_time": 2081,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "well"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "b21739cd-fbda-433e-a5fd-e9a3af5d2985"
+    },
+    {
+      "start_time": 2081,
+      "end_time": 2082,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1b64110b-f856-4e29-9947-f89aa24442f8"
+    },
+    {
+      "start_time": 2082,
+      "end_time": 2085,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For me at least I think that the way in which we teach history now"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "29849eb4-a8ef-49d5-8bf2-cb648dff3521"
+    },
+    {
+      "start_time": 2085,
+      "end_time": 2088,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Or at least the ways in which we're beginning to teach history to young people as I qould say a sort of shift in perspective when it comes to the teaching of history has begun slowly across the country or at least in certain pockets I think that offers a way forward because if we if we have a society that understands history from many different perspectives"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "2256ce61-d1b3-4a67-a151-311f7f3bed39"
+    },
+    {
+      "start_time": 2108,
+      "end_time": 2114,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Then we have a society that's able to look at its institutions critically and favorably at the same"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "62aaa036-dcaf-4d22-9aa0-1ff6a3d363d2"
+    },
+    {
+      "start_time": 2114,
+      "end_time": 2120,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I like that and I and I hope my book civil war by other means is a little part of that story that it contributes in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b885da6b-e671-4806-9c7c-16e1fb3857a4"
+    },
+    {
+      "start_time": 2120,
+      "end_time": 2121,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "some ways"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d8d4cf90-750c-4cbc-8ffe-ab6549a215cb"
+    },
+    {
+      "start_time": 2121,
+      "end_time": 2127,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I hope all of our listeners will have a chance to read my book as well as to hear you Zachary as Austin youth poet I know you have a number of events coming up and I hope people will look on the website for Austin youth poet and find your event so they can hear you not only on the podcast but hear you in person as well"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "30cc336a-2f0d-4e68-a870-ddc279be65e1"
+    },
+    {
+      "start_time": 2141,
+      "end_time": 2145,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Congratulations on your 18th birthday, thank you and great questions today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "28c28b14-5452-4558-8a8d-1baadc942654"
+    },
+    {
+      "start_time": 2145,
+      "end_time": 2146,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you Zachary."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "58cde6ea-4f45-4ccd-a846-ebd75ffe3868"
+    },
+    {
+      "start_time": 2147,
+      "end_time": 2148,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you to my publisher"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "781438b4-7df4-4997-a2d7-f11f05255b12"
+    },
+    {
+      "start_time": 2149,
+      "end_time": 2151,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and most of all"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ae8d61f5-58a0-4a6c-8734-659617156726"
+    },
+    {
+      "start_time": 2151,
+      "end_time": 2158,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you to our loyal listeners for joining us for this episode of this is democracy"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c1d59cee-6d74-4df1-93bb-1cbb8bfae82d"
+    },
+    {
+      "start_time": 2164,
+      "end_time": 2172,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This podcast is produced by the liberal arts ITS development studio and the College of Liberal Arts at the University of Texas at Austin"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "5cebfab6-6463-4930-bb91-c44542d9460f"
+    },
+    {
+      "start_time": 2172,
+      "end_time": 2176,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The music in this episode was written and recorded by Harris Houdini"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "c90314f0-6f63-43d4-a634-43a5fb51f920"
+    },
+    {
+      "start_time": 2176,
+      "end_time": 2179,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Stay tuned for a new episode every week"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "bd773606-5de0-480b-85d6-b27ed4083f76"
+    },
+    {
+      "start_time": 2179,
+      "end_time": 2184,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You can find this is democracy on Apple podcasts Spotify and stitcher"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "017690c8-0bbf-4002-8b8b-f6a6bcc821c9"
+    },
+    {
+      "start_time": 2184,
+      "end_time": 2186,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "See you next time"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "63f2e46f-ba02-419e-8bd6-da62a9c9676e"
+    }
+  ],
+  "set": "Default",
+  "event_id": "47a5baac-4e2d-4528-adf7-24b29999a499",
+  "source_id": "b579f261-6060-44e2-b65d-ecada0b36d12"
+}
