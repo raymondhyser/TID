@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "ed02bc36-5332-44a1-9655-dc2f38630eed": {
+      "label": "Episode 115: Young JFK: Lessons for Democracy Today",
+      "is_offline": false,
+      "file_type": "Audio",
+      "file_url": "https://podcasts.la.utexas.edu/this-is-democracy/wp-content/uploads/sites/17/2020/09/2020-09-15_This-is-Democracy-Ep-115-Fredrik-Logeval.mp3",
+      "duration": 2040,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "Episode 115: Young JFK: Lessons for Democracy Today",
+  "av_file_order": [
+    "ed02bc36-5332-44a1-9655-dc2f38630eed"
+  ],
+  "created_at": "2026-12-08T16:54:47.819Z",
+  "created_by": "raymondhyser",
+  "updated_at": "2026-12-08T16:54:47.819Z",
+  "updated_by": "raymondhyser"
+}
