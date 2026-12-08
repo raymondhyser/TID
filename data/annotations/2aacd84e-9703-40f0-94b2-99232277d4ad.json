@@ -700,10 +700,6 @@
       "tags": [
         {
           "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "The Gilded Age and Industrialization (1865-1898)"
         },
         {
@@ -723,16 +719,8 @@
           "category": "Political Participation"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
           "tag": "Groups Influencing Policy Outcomes",
           "category": "Political Participation"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The New South"
         },
         {
           "tag": "Labor in the Gilded Age",
@@ -741,6 +729,14 @@
         {
           "tag": "Politics in the Gilded Age",
           "category": "The Gilded Age and Industrialization (1865-1898)"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Political Participation"
         }
       ],
       "uuid": "6686c1c2-4dd7-48ce-8d5a-5bfc7bb878a9"
