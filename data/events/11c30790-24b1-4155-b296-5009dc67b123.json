@@ -9,9 +9,12 @@
     }
   },
   "auto_generate_web_page": true,
-  "label": "Episode 111: 19th Amendment and Womenâs Rights: 100th Anniversary",
+  "label": "Episode 111: 19th Amendment and Women's Rights: 100th Anniversary",
   "created_at": "2026-10-26T20:15:52.294Z",
   "created_by": "raymondhyser",
-  "updated_at": "2026-10-26T20:15:52.294Z",
-  "updated_by": "raymondhyser"
+  "updated_at": "2026-12-08T16:56:32.090Z",
+  "updated_by": "raymondhyser",
+  "av_file_order": [
+    "ed2827af-ba7d-4cd0-8192-0239dde00459"
+  ]
 }
