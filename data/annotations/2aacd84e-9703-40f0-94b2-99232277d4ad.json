@@ -1105,10 +1105,6 @@
           "tag": "American Political Ideologies and Beliefs"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The New South"
-        },
-        {
           "tag": "Groups Influencing Policy Outcomes",
           "category": "Political Participation"
         },
@@ -1123,6 +1119,10 @@
         {
           "tag": "The Second Great Awakening",
           "category": "Expansion, Reform and the Market Revolution (1800-1848)"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
         }
       ],
       "uuid": "2ab3cd0c-c1bf-449a-8232-5bad15a6e177"
