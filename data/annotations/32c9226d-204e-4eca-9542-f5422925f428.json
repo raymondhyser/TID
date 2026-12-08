@@ -1,1 +1,7610 @@
-{"annotations":[],"set":"Default","event_id":"0e6a9caa-cfa2-4d67-982c-1c8fe4bed10c","source_id":"c34a1f59-3018-47ec-9de9-ae211f476f61"}
+{
+  "annotations": [
+    {
+      "start_time": 6,
+      "end_time": 10,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is democracy a podcast about the people of the United States a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "e6fb5052-5258-4495-8dfe-9066b822a5c8"
+    },
+    {
+      "start_time": 11,
+      "end_time": 17,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "podcast about citizenship about engaging with politics and the world around you a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "fbeaad1d-7733-4e47-8ac4-ad469704faf2"
+    },
+    {
+      "start_time": 17,
+      "end_time": 23,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Podcast about educating yourself on today's important issues and how to have a voice and what happens next"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "36fdff48-b221-4090-ae16-29fc60db8772"
+    },
+    {
+      "start_time": 26,
+      "end_time": 29,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Welcome to our new episode of this is democracy"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2dfc0902-3568-4d9d-9ab2-8346b357c430"
+    },
+    {
+      "start_time": 30,
+      "end_time": 32,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This week's episode is on"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "570a6712-2783-4513-af05-bf7ce4215886"
+    },
+    {
+      "start_time": 32,
+      "end_time": 41,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "President Jimmy Carter who was one of the defining presidents of the most recent era of American history the late 20th century"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "7e16289a-3c54-4e4a-ba67-8eb54ee5b2a5"
+    },
+    {
+      "start_time": 41,
+      "end_time": 44,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And a defining post president as well"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "21b8b72b-9b89-45d1-8d72-85a050b5420e"
+    },
+    {
+      "start_time": 44,
+      "end_time": 47,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "involved in all kinds of peace activities"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f0010842-e5ba-4331-b976-c0551a0809e5"
+    },
+    {
+      "start_time": 47,
+      "end_time": 51,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "anti-poverty activities home building activities around the world"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "281d2770-3209-4e0b-a8a1-9c44a4010bed"
+    },
+    {
+      "start_time": 51,
+      "end_time": 56,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "probably one of the most recognized American figures on many parts of the planet and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "46f304a6-6ff9-405f-9090-410ce5dc6c3e"
+    },
+    {
+      "start_time": 57,
+      "end_time": 64,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "President Carter is reaching the end of his life and we are fortunate today to be joined by his biographer"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6a40b1b2-cf56-41e2-8f30-8304d5604a88"
+    },
+    {
+      "start_time": 64,
+      "end_time": 72,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Many people have written about Jimmy Carter, but my favorite biographer of Jimmy Carter is our guest today Jonathan Alter"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "474a8d70-d440-456c-971b-7a6e4502087f"
+    },
+    {
+      "start_time": 72,
+      "end_time": 74,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'm sure many of you have heard of him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4f662ab3-48aa-4df6-b79d-474db0a57585"
+    },
+    {
+      "start_time": 74,
+      "end_time": 78,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's an award-winning journalist author political analyst television commentator"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "867d22c7-d246-45c5-bb25-534e2ec354f3"
+    },
+    {
+      "start_time": 78,
+      "end_time": 83,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Often on MSNBC and many other network programs"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1ea892e7-2da6-48fd-a4c8-003a2b88fffa"
+    },
+    {
+      "start_time": 83,
+      "end_time": 88,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's the author of his very best Jimmy Carter a life published in 2020"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "79c41132-1dfe-4bf7-9926-710d2f56282b"
+    },
+    {
+      "start_time": 88,
+      "end_time": 91,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I hope all of our listeners will go out and buy that book and read it"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "78170a4a-0093-492a-8264-8fecca1fa584"
+    },
+    {
+      "start_time": 91,
+      "end_time": 93,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "at this important moment"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "733329bc-e538-424e-9194-e8d04eca2c19"
+    },
+    {
+      "start_time": 93,
+      "end_time": 96,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Jonathan has also written the center holds Obama and his enemies"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b10adc1a-eb05-4709-86ea-f4eaa656cbfd"
+    },
+    {
+      "start_time": 96,
+      "end_time": 103,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The promise President Obama year one and a wonderful book Jonathan wrote many years ago on Franklin Roosevelt a book"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6f925ab7-3a0d-40af-932b-fa1af9bd5bec"
+    },
+    {
+      "start_time": 103,
+      "end_time": 110,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I've used actually with students on many occasions the defining moment FDR's hundred days and the triumph of hope"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "17b506ec-3647-4180-ae19-e8576f610adc"
+    },
+    {
+      "start_time": 110,
+      "end_time": 112,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Jonathan thanks for joining us today"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "e9c873bd-c2bd-4ee9-9ba0-e008413521e3"
+    },
+    {
+      "start_time": 112,
+      "end_time": 115,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My pleasure and thanks for the plug Jeremy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ee0fad5a-4e79-40e5-8fd9-da73b2abbe16"
+    },
+    {
+      "start_time": 115,
+      "end_time": 116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I appreciate it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "59ec03f3-4c9b-47c2-abc2-ae6bce9283b4"
+    },
+    {
+      "start_time": 116,
+      "end_time": 126,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, those of us who write books We always need to have them plugged right Jonathan? Before we turn to our discussion with Jonathan alter of Jimmy Carter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d559626d-b52f-44e5-b48b-5e814b185188"
+    },
+    {
+      "start_time": 126,
+      "end_time": 128,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We have of course as always."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3f657c0f-a44b-4efa-93b9-10ce6c124676"
+    },
+    {
+      "start_time": 129,
+      "end_time": 130,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mr Zachary scene-setting poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "dbc71c38-31b7-46c6-8b2b-b8a31998f0ea"
+    },
+    {
+      "start_time": 130,
+      "end_time": 132,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What's the title of your poem Zachary?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1e862122-76c8-400d-aef3-2b4c849fa1e6"
+    },
+    {
+      "start_time": 133,
+      "end_time": 134,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For Mr. Carter of Plains"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "556118cd-cab8-4e17-92cd-b5b3c2a75cf7"
+    },
+    {
+      "start_time": 134,
+      "end_time": 156,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Alas like all great prophets you lacked that for which you might have been forgiven if We could have like you seen the blackened cat who pointed out to us the looming cliff Cassandra you spotted the drop so soon, but for your want of timing We'd have heard the horn you blew your whistle like the loon on lakes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "2acadd6f-7462-4ef0-aa8b-f28f8beebefb"
+    },
+    {
+      "start_time": 157,
+      "end_time": 167,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "you tried to save, majestic bird. I'd like to think I would have noticed this had I then been around to hear your song But truth is stinging like a poet's kiss."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "969da9ad-2701-44c0-ad60-5d786ea4e2d3"
+    },
+    {
+      "start_time": 168,
+      "end_time": 178,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It hurts so much because it is so strong So take your rest and set aside the world and know in death that now your times unfurled "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f70d517b-c5cc-444e-9f3a-0261649a47ac"
+    },
+    {
+      "start_time": 178,
+      "end_time": 180,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What's your poem about Zachary?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "849e2148-8b65-49fb-9099-e2b3d8ddbd07"
+    },
+    {
+      "start_time": 180,
+      "end_time": 200,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My poem is about the the the one of the central tragedies I think about Jimmy Carter's presidency, which is that so many of the speeches and policy proposals that defined his presidency Were ridiculed in his day, but seems so prescient today, for example his efforts to protect the environment, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "c6da0753-0312-4e20-8a69-3554e630c99f"
+    },
+    {
+      "start_time": 201,
+      "end_time": 201,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right, Jonathan."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "58c7e6a7-998f-4c34-ae79-e07ebc584075"
+    },
+    {
+      "start_time": 202,
+      "end_time": 202,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do you agree?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "950a4080-016a-4c82-88e3-67cc07d0f79f"
+    },
+    {
+      "start_time": 203,
+      "end_time": 204,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I Totally agree."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a52f0bd2-13e6-497b-b21a-5f13050d8a80"
+    },
+    {
+      "start_time": 204,
+      "end_time": 208,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I thought that was a very good poem and also very fitting because"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2a8b6732-eb8f-4546-ac81-d33b1e770ccf"
+    },
+    {
+      "start_time": 208,
+      "end_time": 209,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "after Jimmy Carter"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f9ed4a40-9dc6-4758-86d4-eff37c947473"
+    },
+    {
+      "start_time": 210,
+      "end_time": 214,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "left the presidency among the skills that he"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "325d2488-a4db-40ff-8d4d-6ca3d28a69f9"
+    },
+    {
+      "start_time": 214,
+      "end_time": 215,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "developed"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "644623ad-6c9d-4520-a935-46b1c0c2db40"
+    },
+    {
+      "start_time": 216,
+      "end_time": 218,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "was that of a poet and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1ed79913-1cdf-4465-b59f-5eef3c9c1ad3"
+    },
+    {
+      "start_time": 219,
+      "end_time": 222,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He wanted to write poetry his whole life"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "b580f4c7-c47c-4bcf-958d-208b6f188882"
+    },
+    {
+      "start_time": 222,
+      "end_time": 227,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "but hadn't had the time and I think of him as a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7e564278-4313-468e-984f-b1362c2a84d1"
+    },
+    {
+      "start_time": 228,
+      "end_time": 231,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Driven engineer with a humanist struggling to get out"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "79aeef22-4e0c-4a28-b92f-181943406ad8"
+    },
+    {
+      "start_time": 232,
+      "end_time": 235,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "so he consulted with two"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7f54ef48-db00-4f4d-afd3-97e456c818be"
+    },
+    {
+      "start_time": 235,
+      "end_time": 238,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "well-known poets from Arkansas and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6bad3f40-d51a-4bb1-a248-a3b677b98f9f"
+    },
+    {
+      "start_time": 239,
+      "end_time": 243,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "he set to work writing poetry and eventually"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "af0eebfe-0334-4535-93b9-a6b3f79c253b"
+    },
+    {
+      "start_time": 244,
+      "end_time": 247,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "published a book of his poems and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a51d3587-a435-4f37-af37-78c05c986fb1"
+    },
+    {
+      "start_time": 248,
+      "end_time": 250,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "at least some of them are not bad."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "fa6cb034-73bc-4f33-9ae8-0a7be07fa616"
+    },
+    {
+      "start_time": 250,
+      "end_time": 258,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I used a few of his poems in my book, especially his poems about his father and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c5050ec1-172f-43b4-b7b0-8749cdbf6c49"
+    },
+    {
+      "start_time": 258,
+      "end_time": 261,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "at one point in our interviews, he told me that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3a0046e9-e565-4dbd-8a30-b5ded1f000f1"
+    },
+    {
+      "start_time": 262,
+      "end_time": 264,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "he could only express his"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "0d203372-4964-4ee7-b594-aa6a9fd394c1"
+    },
+    {
+      "start_time": 265,
+      "end_time": 267,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "real feelings in poetry"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1cf82036-1836-4de8-a082-2d49dec7d798"
+    },
+    {
+      "start_time": 268,
+      "end_time": 275,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and I think there was a lot of truth to that but I think that your poem was very apt and it's focused on"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "331cd929-eb71-43b7-a027-a303934d21b9"
+    },
+    {
+      "start_time": 275,
+      "end_time": 276,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the environment because that's one of his"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a54a1924-210a-4db5-a41e-9febd3eb3481"
+    },
+    {
+      "start_time": 277,
+      "end_time": 280,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "greatest legacies and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "21873046-e064-4a29-ba8a-880f65937778"
+    },
+    {
+      "start_time": 280,
+      "end_time": 286,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and I think you I think if he was in a place a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "07954b48-7603-4bac-9174-06aa6ab6a617"
+    },
+    {
+      "start_time": 287,
+      "end_time": 289,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "couple of years ago where he could appreciate it,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2447df33-5e3b-410e-9ffd-21a9c17d289d"
+    },
+    {
+      "start_time": 290,
+      "end_time": 293,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I would have encouraged you to send that poem to him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d2337363-f399-4018-b4a2-8906df0692cb"
+    },
+    {
+      "start_time": 293,
+      "end_time": 298,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think you probably wouldn't have would have gotten a nice letter back, but I'm afraid it's too late for that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2fc1c67d-d4d4-4d18-9185-5fcb5fbc55ff"
+    },
+    {
+      "start_time": 299,
+      "end_time": 299,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5f108468-77c7-4343-b506-e15d1db3373b"
+    },
+    {
+      "start_time": 299,
+      "end_time": 302,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What was it like Jonathan getting to know Jimmy Carter?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "e67f5f44-5e47-4f50-b340-a83ea6399354"
+    },
+    {
+      "start_time": 305,
+      "end_time": 308,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, you know I was I was always"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "513f1b16-3f45-413f-87e0-4192ba21211c"
+    },
+    {
+      "start_time": 309,
+      "end_time": 311,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "surprised by his"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "4c39c864-0dfc-45aa-af61-078c839fd212"
+    },
+    {
+      "start_time": 314,
+      "end_time": 318,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "accessibility I guess to me I think he decided early on"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6f7999c4-8e13-420a-bd11-7c6397e02bc0"
+    },
+    {
+      "start_time": 318,
+      "end_time": 321,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that he trusted me and and so"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c4b4c2cf-c4ca-4be5-831e-7de72bac5dd3"
+    },
+    {
+      "start_time": 322,
+      "end_time": 326,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "allowed me to spend time with him, but I guess my"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a69a2fa2-a3c7-422f-b132-9e85308fbeb4"
+    },
+    {
+      "start_time": 328,
+      "end_time": 329,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "my first"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ff6495f9-3e68-4e52-af9a-4f2714647e37"
+    },
+    {
+      "start_time": 330,
+      "end_time": 332,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "biggest memory is from"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "837d4b89-bd17-4448-96a7-2c0e308e2e32"
+    },
+    {
+      "start_time": 332,
+      "end_time": 334,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the first day"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "be5b84e3-a274-4281-b3ca-99c0605836ac"
+    },
+    {
+      "start_time": 335,
+      "end_time": 339,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that when I arrived in Atlanta where the Carter Center is located"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "cc147009-e5ec-4cec-9797-1462e5c8782c"
+    },
+    {
+      "start_time": 339,
+      "end_time": 345,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and I also spent a lot of time at his home in Plains where he is now, but this was in Atlanta and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "fb982d4a-6a28-408d-99a5-940121bcb368"
+    },
+    {
+      "start_time": 346,
+      "end_time": 350,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I was starting my research and I was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "9358d5fe-413e-4d22-9e3b-4355aacba043"
+    },
+    {
+      "start_time": 350,
+      "end_time": 356,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "getting ready to interview him a couple of days later in Plains and he had a family dinner"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2051b0e2-5d05-4a63-8768-343e155a8564"
+    },
+    {
+      "start_time": 356,
+      "end_time": 359,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that he held every month in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a5f8b571-bd9b-4b8e-8a41-a27b08d3ca73"
+    },
+    {
+      "start_time": 360,
+      "end_time": 363,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Atlanta in in the Carter Center"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c004a3d8-7e42-4520-b541-38216a89e088"
+    },
+    {
+      "start_time": 363,
+      "end_time": 366,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and he would have family and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d54b49fc-55de-44c5-b96e-a47fd19d0a52"
+    },
+    {
+      "start_time": 366,
+      "end_time": 372,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know two or three friends to this dinner and I got a call from his son"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "e6bf2cc7-6542-460e-aadd-229d18bf64c5"
+    },
+    {
+      "start_time": 373,
+      "end_time": 376,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Saying, you know, you're invited to this family dinner"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2609be67-a999-42d4-8e65-87a04726b7cd"
+    },
+    {
+      "start_time": 377,
+      "end_time": 378,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d5100b86-8634-49bc-a8ca-4e82c6e88af1"
+    },
+    {
+      "start_time": 378,
+      "end_time": 380,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "so I showed up and I was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c43d52ae-9227-4228-a8b9-17a9e4580b5a"
+    },
+    {
+      "start_time": 381,
+      "end_time": 385,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "one of only two people not in the extended Carter family who were at this"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ce1c911a-b4be-4a92-960b-ee61dfabfce2"
+    },
+    {
+      "start_time": 386,
+      "end_time": 387,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "dinner and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d7d78f87-9b5f-4f9c-a604-1cb7f9a6b1ff"
+    },
+    {
+      "start_time": 387,
+      "end_time": 388,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "after we had"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ed1b1061-5c0b-4672-ad34-d36bbbb970ed"
+    },
+    {
+      "start_time": 389,
+      "end_time": 390,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "some"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "665b4fad-c54b-4e8b-b644-9da782317a37"
+    },
+    {
+      "start_time": 391,
+      "end_time": 392,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "wine before dinner"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a0b33745-813e-4a42-91a7-0886cf795c1b"
+    },
+    {
+      "start_time": 394,
+      "end_time": 396,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Carter said to me"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3bb3de0a-2640-4846-b878-a310341a0485"
+    },
+    {
+      "start_time": 396,
+      "end_time": 398,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "\"Jonathan say a blessing\""
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7dcb3596-4ed0-4758-91d7-ea17ed094787"
+    },
+    {
+      "start_time": 400,
+      "end_time": 401,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so I'm like"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c37471b4-995d-4ece-855a-098fd72248f4"
+    },
+    {
+      "start_time": 402,
+      "end_time": 406,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'm you know, I have this kind of moment of panic where I'm going"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "adf033c8-408e-46ea-b6ca-3a6523bb9453"
+    },
+    {
+      "start_time": 408,
+      "end_time": 410,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, what do I say?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "cc969dc0-d6d6-4852-820a-2bf34aed3c6c"
+    },
+    {
+      "start_time": 410,
+      "end_time": 412,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do I say Shema Yisrael?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "9e6fd147-9003-4b5a-9040-70dae3139133"
+    },
+    {
+      "start_time": 413,
+      "end_time": 421,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Like, you know blessing over the wine a Hebrew prayer like I know he's you know ecumenical like and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "71611a0a-2d87-4a7d-915e-30daf2a508e2"
+    },
+    {
+      "start_time": 421,
+      "end_time": 425,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So finally, I just I just said"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "30a031f5-d0d8-42a2-96c2-335a3ef5b27c"
+    },
+    {
+      "start_time": 425,
+      "end_time": 426,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ea9d1f7c-9c19-40c7-a512-68f42d051333"
+    },
+    {
+      "start_time": 426,
+      "end_time": 434,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you Lord for presenting us with this bountiful meal and for including me tonight"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "5e2fc032-4dde-47b3-ac31-b783736b3b9c"
+    },
+    {
+      "start_time": 434,
+      "end_time": 435,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c1f41700-c9af-4c91-9664-62e5e3dc597c"
+    },
+    {
+      "start_time": 435,
+      "end_time": 439,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Carter laughed and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "fa9b51ec-8a35-46bc-841d-8f7bf51eae88"
+    },
+    {
+      "start_time": 440,
+      "end_time": 443,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's normally kind of famously or infamously"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "927c7acd-8420-4625-a900-4821b04b5784"
+    },
+    {
+      "start_time": 444,
+      "end_time": 446,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "known among staff for not"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ede4f477-bf9e-495d-a10e-378d89073f80"
+    },
+    {
+      "start_time": 447,
+      "end_time": 449,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "praising people or saying"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "555d7cc9-1b9b-43d9-a4c7-6b7af77cd1e4"
+    },
+    {
+      "start_time": 450,
+      "end_time": 456,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "thanking people enough it's it's a shortcoming that he knows he has in this case."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a316a83f-6a6d-4ace-ab59-9b77b4624575"
+    },
+    {
+      "start_time": 456,
+      "end_time": 456,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ae5c5e85-c871-4e1c-ad15-00d3fedbc140"
+    },
+    {
+      "start_time": 457,
+      "end_time": 459,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "indicated his approval and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "61043ac4-333d-40b2-90cc-632fa3f2a8ba"
+    },
+    {
+      "start_time": 459,
+      "end_time": 460,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "after that it was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3e3d969d-10a4-4c8e-ba3d-346b0225f1e9"
+    },
+    {
+      "start_time": 462,
+      "end_time": 466,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know pretty clear sailing for me I'd say for the rest of the"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a390f9ba-61a5-4b7f-a8ca-a3294c9da089"
+    },
+    {
+      "start_time": 468,
+      "end_time": 475,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "time that I spent time with him, but it would be an exaggeration to say that we became friends because"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "92b602fa-e02f-489a-b0c3-3ecec7753605"
+    },
+    {
+      "start_time": 477,
+      "end_time": 477,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "While"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "be17273d-9870-48aa-8d66-40ff5cd4a5d8"
+    },
+    {
+      "start_time": 477,
+      "end_time": 483,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I did join them in building a house in Memphis for Habitat for Humanity"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a39446ee-8c16-47d1-8cff-2d4859556e0f"
+    },
+    {
+      "start_time": 484,
+      "end_time": 487,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "for a day on a work site and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "034f58d9-5a6a-4508-a49b-74dbdf7acee9"
+    },
+    {
+      "start_time": 489,
+      "end_time": 492,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I went back to the Naval Academy, which he had attended for his"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "85c848cd-c0b2-48cb-8325-c0e7f26e7f5d"
+    },
+    {
+      "start_time": 493,
+      "end_time": 497,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The 75th anniversary of his graduation from the Naval Academy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "86f20d45-7ad0-4c80-a8b7-bf151e1daf8f"
+    },
+    {
+      "start_time": 498,
+      "end_time": 519,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, that was her 70th actually You know while I spent time with him outside of the office Except when I was interviewing him at home when I had a couple of very lengthy interviews with him When I interviewed him at his office in Atlanta at the end of one hour His secretary would come in and the interview was over."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "65c2873e-5359-4585-a45b-6b1c1afbcae0"
+    },
+    {
+      "start_time": 519,
+      "end_time": 521,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, it was like there was no"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "8f0c4ef3-bf78-49b0-b3e1-7efbf077ce83"
+    },
+    {
+      "start_time": 523,
+      "end_time": 528,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Wasted time in his mind, you know, it was he was there for a purpose to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "5c0fa6d2-84b0-469f-af89-a621509a9bd8"
+    },
+    {
+      "start_time": 530,
+      "end_time": 531,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Give me"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "de779876-9ac9-4299-bce2-c90be6a80466"
+    },
+    {
+      "start_time": 532,
+      "end_time": 535,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What he thought I needed to write a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d62a5d5b-70ba-49dc-8a96-4a61c04f1caf"
+    },
+    {
+      "start_time": 536,
+      "end_time": 541,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Good biography even though he knew he wouldn't like everything in it"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3c5aa7c4-38af-452e-a366-6c46eaaae905"
+    },
+    {
+      "start_time": 542,
+      "end_time": 545,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And he you know, he didn't feel that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "53d6b4e4-02ef-4ed7-bc83-40e03d588147"
+    },
+    {
+      "start_time": 547,
+      "end_time": 551,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He had to make me part of the family so just to you know by contrast"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "835d66ab-af83-42a5-a246-67e20f4d8856"
+    },
+    {
+      "start_time": 551,
+      "end_time": 556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My friend and longtime Newsweek colleague John Meacham"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "07e90ad1-7310-4dfa-8c6d-b1337e8b4ee0"
+    },
+    {
+      "start_time": 557,
+      "end_time": 559,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Who wrote a biography of George HW Bush,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6d84b059-5c26-4ba1-bbb3-c6ee83bf7f4f"
+    },
+    {
+      "start_time": 560,
+      "end_time": 568,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He delivered the eulogy at both Bush and his wife Barbara's funerals, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "adf3b8f4-3b16-4421-ae41-6f7a7dcbd416"
+    },
+    {
+      "start_time": 568,
+      "end_time": 577,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right and needless to say I'm not sitting by the phone waiting for the call I'm gonna be asked to do that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "939631aa-1606-48e5-986c-23840402ef28"
+    },
+    {
+      "start_time": 577,
+      "end_time": 579,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, how do you how do you think?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "e6ece887-5746-4670-91e0-17a1642aa7db"
+    },
+    {
+      "start_time": 579,
+      "end_time": 581,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the American public"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "b86c96db-9bd9-4bd3-8b53-c3f426e3a894"
+    },
+    {
+      "start_time": 581,
+      "end_time": 587,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And in particular those who lived through his presidency will remember the man and the President?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "9545e7e1-a8aa-4443-85bd-ee20f402c21c"
+    },
+    {
+      "start_time": 588,
+      "end_time": 590,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I think you have to distinguish between"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6aa6019b-c9c2-42dc-aa18-6200f03b1beb"
+    },
+    {
+      "start_time": 591,
+      "end_time": 594,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Today's American public and those people who are"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ba066bb8-29a5-47e3-a3a9-cdc735f4d7f4"
+    },
+    {
+      "start_time": 596,
+      "end_time": 603,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Over the age of about 55 who are the only ones who really remember his presidency"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "8f2ba430-08ed-4679-b3f7-a4a47c96998d"
+    },
+    {
+      "start_time": 604,
+      "end_time": 607,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So I'm 65 and I was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2a0c2c50-4649-48db-a36d-2389e6454015"
+    },
+    {
+      "start_time": 608,
+      "end_time": 613,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "in in college during most of his presidency was actually an intern a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "9faaed3d-a484-4b14-a572-089b0581accf"
+    },
+    {
+      "start_time": 613,
+      "end_time": 619,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "College intern in his speech writing office when but you know"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "45bc8de8-2e9d-4c68-a5b4-12e7be93bee6"
+    },
+    {
+      "start_time": 621,
+      "end_time": 621,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Anybody"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "757af0f8-2b41-4767-9bf8-d71e62912784"
+    },
+    {
+      "start_time": 622,
+      "end_time": 623,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "15 years younger"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "fbe10003-ca47-4f96-bbc8-8c451dc89411"
+    },
+    {
+      "start_time": 624,
+      "end_time": 626,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They don't really remember him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "70c95a3f-edf8-44d9-8ec3-5f3902bd1ec5"
+    },
+    {
+      "start_time": 626,
+      "end_time": 631,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So younger people interestingly have a Because they don't remember his presidency."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ee6a8c22-e556-49f6-a9a0-dcffff3c78d5"
+    },
+    {
+      "start_time": 631,
+      "end_time": 657,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They have a quite favorable impression of him and his you know His moral rectitude his involvement in all the cutting-edge Issues of our time from global health to democracy promotion conflict resolution the environment so, you know, he is extremely well regarded by them and I think More broadly even people who are older."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a7b67221-e928-4f3b-a61d-d2acb151a3da"
+    },
+    {
+      "start_time": 658,
+      "end_time": 661,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They tend to use this easy shorthand, you know"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3ea16387-1ea5-4f3d-a26b-17a25de881db"
+    },
+    {
+      "start_time": 662,
+      "end_time": 669,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "mediocre president great former president and I kind of reject that as as"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d53b726d-d5f9-4149-b271-8d71f270284f"
+    },
+    {
+      "start_time": 670,
+      "end_time": 672,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "too simplistic, I think he was a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "778cbd62-d868-4348-a53f-089640aebec7"
+    },
+    {
+      "start_time": 674,
+      "end_time": 679,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Much better president than people remember he what he doesn't belong in Mount Rushmore and he made a number of mistakes"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1f4ec39b-0cf7-4b5d-8403-e47eb08c2456"
+    },
+    {
+      "start_time": 679,
+      "end_time": 687,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But much much better than people recognize and that as a former president while he's accomplished a lot in those areas I discussed"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "66dd7f42-add3-4e36-bd91-315ccf3b9ece"
+    },
+    {
+      "start_time": 688,
+      "end_time": 691,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He doesn't have the power that he had"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "059b1150-99f6-48a5-aced-0ac82e86ae86"
+    },
+    {
+      "start_time": 692,
+      "end_time": 694,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "when he was president so to say that he"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ab9f8ce0-5de7-46dd-aaaa-044241bbff81"
+    },
+    {
+      "start_time": 695,
+      "end_time": 698,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know was a better former president than president."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "139e08f2-b02e-4ba5-b78f-9c4fede22a94"
+    },
+    {
+      "start_time": 698,
+      "end_time": 716,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He actually touched and changed many more lives when he was President and as a former president, he sometimes got in the way of his successors in ways that were Understandably irritating to them and sort of freelance to have a chapter called freelance Secretary of State, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "b8cff7a9-a5ea-4c07-a257-526f5e1f90a8"
+    },
+    {
+      "start_time": 716,
+      "end_time": 721,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "so I think that his presidency is underrated his Post-presidency is overrated."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "aa281811-5b30-4709-a3b9-73fe1f50040c"
+    },
+    {
+      "start_time": 722,
+      "end_time": 724,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think in to answer your question."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3914d847-809d-4aa2-babf-17139a015de4"
+    },
+    {
+      "start_time": 724,
+      "end_time": 756,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'm sorry to be long-winded, you know, my view of the way he should be viewed is as a political and stylistic failure But a substantive and often farsighted Success and that journalists are trained to judge Presidents by how they do politically and if you're not reelected if you're crushed by Ronald Reagan, you know The winners write the history, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f63cd64e-f351-4ccb-85ca-8a690eee61e9"
+    },
+    {
+      "start_time": 756,
+      "end_time": 757,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "12b4df57-3323-4843-9fc7-bb11e61437a9"
+    },
+    {
+      "start_time": 758,
+      "end_time": 761,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "historians are supposed to look at the actual record and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "8ae86a46-be72-4135-9379-9a238f027ca5"
+    },
+    {
+      "start_time": 762,
+      "end_time": 767,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, which I'm prepared to do with you as a fellow historian and when you do that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "aca7d80f-b0b8-4ab3-a98b-2bffd2cb8b03"
+    },
+    {
+      "start_time": 767,
+      "end_time": 769,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Carter comes across"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6945e791-6835-4e39-8cc5-b256343c4225"
+    },
+    {
+      "start_time": 769,
+      "end_time": 770,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "much better than"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c3f0478c-8287-4ca1-afcb-692f949a460a"
+    },
+    {
+      "start_time": 770,
+      "end_time": 773,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "most people now who"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d6eb3458-a701-4813-9b30-2431e1f09828"
+    },
+    {
+      "start_time": 773,
+      "end_time": 775,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Remember his presidency would assume"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f429064a-20da-4da6-93e0-535c94819e3e"
+    },
+    {
+      "start_time": 776,
+      "end_time": 778,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Absolutely, Jonathan and that's exactly you know"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b043ebcf-bc1d-4658-84fc-7bff174ac7cf"
+    },
+    {
+      "start_time": 778,
+      "end_time": 785,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "what we seek to do on this show each week is really to understand the historical legacies and the"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8cc29f7b-b465-42a7-b572-dd53e84618e4"
+    },
+    {
+      "start_time": 785,
+      "end_time": 803,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Policy effects of decisions that are made by figures like Jimmy Carter in our history and what we can learn for our democracy today so what would be the two or three things that you would single out as successes and legacies of Carter's presidency that matter for our democracy today?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "992536ed-8900-4c7d-b61c-4b215ae0fc9a"
+    },
+    {
+      "start_time": 803,
+      "end_time": 846,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know if you qualify it that way it's a little different than thinking about his his biggest successes because I don't think the Camp David Accords have huge implications for our our democracy. Even though they're extraordinarily important, I don't think that The Panama Canal treaties have huge implications for our democracy, but they help contribute to the spread of democratic societies across Latin America for Reasons that relate to his human rights policy, which is what I would put number one."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "4afc2e51-a28d-48ce-b6b3-53fe8b8b10c7"
+    },
+    {
+      "start_time": 846,
+      "end_time": 898,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yes in answer to your question. So it wasn't just that Carter, you know created an assistant secretary of state for human rights and began issuing reports on Countries and their human rights records, which are a very important tool now for human rights activists around the world, it's that he set a new global standard for how governments are supposed to treat their own people and that is the essence of democracy is a government that doesn't repress its people and so even though his human rights policy was hypocritical in certain respects because it it took place amid the Cold War, so it was very inconsistent In its application."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "e02346ed-68f0-4f60-9cab-690c1c4c17e3"
+    },
+    {
+      "start_time": 898,
+      "end_time": 903,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And you know, he praised the Shah of Iran early on in his presidency"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d6224910-933d-48c6-bd52-81fdc80f34f3"
+    },
+    {
+      "start_time": 903,
+      "end_time": 905,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Look the other way"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "feacb796-1e19-4f17-8728-fe9d890799c3"
+    },
+    {
+      "start_time": 905,
+      "end_time": 909,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "you know about Marcos's abuses there there are plenty of of"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d8e8a080-fea4-426c-9536-d5b32984c6de"
+    },
+    {
+      "start_time": 911,
+      "end_time": 913,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Places you could say well, he's a hypocrite on that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7162c622-462a-4c85-af3c-614dfdc4a84c"
+    },
+    {
+      "start_time": 913,
+      "end_time": 982,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But the fact that he raised the standard in the first place was extraordinarily important and if you look at all of the Nations in particularly in Latin America, but also in Asia that moved from Authoritarianism to democracy in the ten years after Carter was president and then you talk to the human rights activists in those countries as I did many of whom were in prison when Carter Was president and at least three of whom became presidents of their countries like Vasco Pavel and Kim Dae-jung in in South Korea they will tell you how important that human rights policy was and conservative Republican scholars of the Cold War will tell you how important the soft power of Carter's human rights policy Was to ending or hastening the end of the Cold War."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "ea66334c-6d64-4ea8-b697-e7ba14b2c25c"
+    },
+    {
+      "start_time": 982,
+      "end_time": 994,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, you know, this is a big thing in the world and I think that when democracy is strengthened abroad It's strengthened at home as well"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "5676ebdd-504d-43d0-a98e-e88d6395bea7"
+    },
+    {
+      "start_time": 994,
+      "end_time": 996,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do you think that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "467380b8-bdd1-49e8-aa7b-a6dedfe082be"
+    },
+    {
+      "start_time": 996,
+      "end_time": 1000,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Carter's policies with regard to the US economy"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d9c7b954-90e4-4b35-8557-7549736780b1"
+    },
+    {
+      "start_time": 1001,
+      "end_time": 1002,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Strengthened our democracy in certain ways"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "702c0312-4ac6-4bbd-a57d-c3c8a752bb5c"
+    },
+    {
+      "start_time": 1002,
+      "end_time": 1008,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's usually labeled as the the man who was had the misfortune of being president during a period of stagflation"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1e46d478-93cf-4377-b15d-3ecf7a34ea9a"
+    },
+    {
+      "start_time": 1009,
+      "end_time": 1013,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Continued oil crisis, but on the other hand as I think Zachary referred to in his"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "bd4b27c5-5305-4738-8d43-bbbb78440fbb"
+    },
+    {
+      "start_time": 1014,
+      "end_time": 1016,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "poem Carter was someone who"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a58c9e6d-a6d6-479a-8c8a-316cd3a7c63b"
+    },
+    {
+      "start_time": 1016,
+      "end_time": 1020,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "did speak forthrightly about the importance of economic fairness and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "948f1635-876c-4f00-8878-ad67fffaeaf5"
+    },
+    {
+      "start_time": 1021,
+      "end_time": 1022,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Dealing with problems of inequality."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c23248a3-8af6-43e7-aefa-f2cef497776c"
+    },
+    {
+      "start_time": 1022,
+      "end_time": 1024,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do you see a legacy there Jonathan?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4d273bcc-a1fa-422d-affd-7a22ab46761b"
+    },
+    {
+      "start_time": 1025,
+      "end_time": 1052,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Actually, I don't. I don't think that he was much of a crusader for economic justice when he was president and it's not just because you know, he didn't believe in the Humphrey Hawkins full employment bill, which you know was a big thing at the time and he he was not a New deal liberal."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "ffbb88e2-543b-4bf2-83ed-031018d79f43"
+    },
+    {
+      "start_time": 1053,
+      "end_time": 1091,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was more of a Teddy Roosevelt progressive and he so and he was not particularly you know redistributionist in terms of his economic policy now he did think that the tax code was horribly unfair and that fat cats as he called them, you know shouldn't be allowed to have three martini lunches and write about write him off and he wanted to make it fair to ordinary working people. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "c3b77758-b80f-4f52-a9e9-d2ccf498983f"
+    },
+    {
+      "start_time": 1091,
+      "end_time": 1139,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But that was one of his failures because this actually is says something about the less appealing parts of Carter so instead of Calling Russell long who was chairman of the Senate Finance Committee and A guy named Al Allman who was the chairman of the house ways and means committee both democrats Calling them to the white house and saying well like what can we work on For a more fair tax code as I promised during the campaign he stayed up all night studying all the details of the tax code and then he just by the way his attention to detail was much maligned and unfairly maligned."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "a5ffed5f-dde0-4e96-b1bb-8074f2c2f7c0"
+    },
+    {
+      "start_time": 1139,
+      "end_time": 1180,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It was hugely important in the Camp David Accords in the Alaska Lands bill which doubled the size of the national park service and and in Panama canal treaties normalization with china that obsession with details that he was so criticized for Was extremely helpful, but in this case on taxes He studied the tax code and he delivered an elaborate proposal and you know Long and Allman were offended that they weren't brought in At the beginning of the process they gutted his bill And what do we get? A cut in the capital gains rate in 1978."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "a1d60740-602d-4a7d-9a23-ede432cec382"
+    },
+    {
+      "start_time": 1180,
+      "end_time": 1213,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Now you can say well that cut in the capital gains rate depending on how one views, you know the growth of the american economy that did stimulate some significant economic growth in the 1980s that Reagan got credit for um, but uh but it also was you know, not particularly fair since working people don't you know, they don't itemize so they don't they don't have capital gains."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "023b5de3-b472-4e9e-837b-d60057fad63c"
+    },
+    {
+      "start_time": 1213,
+      "end_time": 1265,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And he also he um he was a fiscal hawk and you know was always trying to balance the budget and believed erroneously that deficit reduction would help reduce inflation when they really don't have anything to do with each other. We've learned through hard experience um so, um I I don't think his economic policy was not only you know, did he have bad luck, that to have double digit interest rates and inflation which would cause for things beyond his control, but also his remedies weren't so great unless you believe as I do that at a certain point you do have to raise interest rates to end inflation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "69f36a6c-d167-4b4c-a813-0c0e04a16bf1"
+    },
+    {
+      "start_time": 1265,
+      "end_time": 1290,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We're we're seeing some of that right now, right? So he appointed Paul Volcker And it was volker who ended inflation.  It was unfortunately for Carter. It was reagan who benefited from that So reagan I asked volker when I interviewed him. I said, you know, some people say you elected and reelected Ronald Reagan and he said \"i've heard that\" you know because he jacked up interest rates to 19 15 percent a month before the election before the 1980 election."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "8e7f4f12-7654-4d80-a642-e96ee8827f5d"
+    },
+    {
+      "start_time": 1290,
+      "end_time": 1338,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I said, you know, some people say you elected and reelected Ronald Reagan and he said \"i've heard that\" you know because he jacked up interest rates to 19 15 percent a month before the election before the 1980 election. How do you win an election when interest rates are 15? And then and then his harsh medicine worked And they got low inflation and economic growth and reagan was resoundingly reelected in 1984 so I guess I put that on the positive side of his economic Legacy, but unless you consider like lower airfares on certain routes to be helpful for uh economic justice and I guess I guess you could and that came out of Carter's airline deregulation So there because of Jimmy Carter there are a lot more people who Can visit relatives than could before Carter because they can afford to fly."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        }
+      ],
+      "uuid": "30ff8597-c24e-4b03-be73-f18f50c21d3c"
+    },
+    {
+      "start_time": 1338,
+      "end_time": 1354,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um at the time, uh, um He was before airline deregulation the cheapest ticket between New York and LA was in today's dollars, I think 13 or 14 hundred dollars."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "454435d5-c07a-420d-9e07-b1cc21e7aef6"
+    },
+    {
+      "start_time": 1355,
+      "end_time": 1360,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Wow So just a lot harder to yeah travel some of the shorter routes got more More expensive."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "bc61683b-115e-4ef4-aa40-9c58a0c2abd6"
+    },
+    {
+      "start_time": 1360,
+      "end_time": 1364,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He also they they uh They allowed for craft breweries."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c034396d-65c4-4799-bf7d-33b381a0420e"
+    },
+    {
+      "start_time": 1364,
+      "end_time": 1377,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The breweries were operating under New Deal legislation that um, basically prevented craft breweries and so, uh, um, he certainly did that for uh, anybody who likes likes their beer. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1b36f903-78e6-4f4e-a14f-28bc6160875b"
+    },
+    {
+      "start_time": 1377,
+      "end_time": 1390,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And Jonathan, I wanted to to also get into one other continuity I really like how you you pointed out how many of the policies he pursued in the economic sphere as often happens, right?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f0efe6f9-5649-4e27-b91d-ee89a99a1c50"
+    },
+    {
+      "start_time": 1390,
+      "end_time": 1393,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There's a policy lag and we don't see the effects until years after"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ea71b300-5ca0-42a1-b7ec-6ad59e92aa69"
+    },
+    {
+      "start_time": 1394,
+      "end_time": 1398,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Another place one could point to that would we would be with regard to the Soviet Union"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5a123adc-25aa-4db2-96f6-ac4d07c3bbda"
+    },
+    {
+      "start_time": 1398,
+      "end_time": 1402,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh, and this is relevant also for our conflict with Russia and Ukraine today"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "89102a94-4a77-43f1-821f-5094136c41c2"
+    },
+    {
+      "start_time": 1402,
+      "end_time": 1421,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It was during Carter's presidency that the Soviet Union placed intermediate range missiles in Europe And it was Carter who began the process Uh of responding to that and it was also Carter who responded initially forcefully to the Soviet invasion of Afghanistan Most infamously pulling the United States out of the 1980 olympics."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6ba5d2ab-ca5c-4d82-84cb-634dfa7a4409"
+    },
+    {
+      "start_time": 1422,
+      "end_time": 1423,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Do you see a legacy there?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "abaec6ff-3c8a-4ff4-b64a-56f82e47629b"
+    },
+    {
+      "start_time": 1423,
+      "end_time": 1427,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Especially in a world today where we seem to be moving Toward more conflict with Russia yet again? "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ef386716-ab36-49e4-929a-8f7147a1153e"
+    },
+    {
+      "start_time": 1427,
+      "end_time": 1495,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, very very definitely so it and it applies in several different ways so you know, I don't believe Reagan won the cold war but to the extent that we intimidated um The Soviet Union with our weaponry. It was weaponry that was developed in the Carter administration. Most particularly the B2 stealth bomber which um was something they couldn't match. Um If you go back earlier If you really want to look at continuity Jimmy Carter was in the nuclear navy. He was a protege of Hyman Rickover and If you ask Colin Powell, how do we win the cold war? His answer was two words nuclear submarines Because when we developed nuclear submarines and Carter worked on the prototype um, you know, we could stay under the water and totally changed the strategic balance And the Russians tried to match us and they they failed in part because Rickover was such a fiend for Safety that we didn't have accidents and the Russians did."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "214a3ef6-9cf9-4560-a90b-c14bcaf883cf"
+    },
+    {
+      "start_time": 1495,
+      "end_time": 1510,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So that was a very important factor in in eventually ending the cold war um, the salt 2 treaty that Carter negotiated wasn't ratified but um Both sides abided by its terms."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "79319e51-d8cf-4028-a3e1-19c71c834130"
+    },
+    {
+      "start_time": 1510,
+      "end_time": 1512,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, and that became the"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "0673395f-272e-44a4-a6ef-993c839a1044"
+    },
+    {
+      "start_time": 1512,
+      "end_time": 1514,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "predicate for the start"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "42f566f3-0b0b-4a98-9f12-ca9cb6db44a2"
+    },
+    {
+      "start_time": 1514,
+      "end_time": 1519,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "treaties that um Reagan got signed and then you know all the arms control that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "4d939f56-c9ec-4728-9ddc-0bde2dad62f6"
+    },
+    {
+      "start_time": 1520,
+      "end_time": 1522,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That followed from from salt 2."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d676969d-1eac-4d7d-9861-fdd61a218b2a"
+    },
+    {
+      "start_time": 1522,
+      "end_time": 1523,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "4eb20329-be38-47c0-9450-43b3182baf72"
+    },
+    {
+      "start_time": 1523,
+      "end_time": 1526,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So there was a continuum there, um, you know that that started"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "439761ba-a941-4bbb-9354-7f5af7ee7392"
+    },
+    {
+      "start_time": 1527,
+      "end_time": 1599,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "At the dawn of the cold war, you know every post-war president played his part and I think Carter's part in ending the cold war and confronting The Soviet Union was was partly through human rights and and somebody like Larry Eagleberger was ambassador to Yugoslavia, you know really disliked Carter um, but you know later when he was Republican secretary of state he and many others acknowledged how important um human rights was to hollowing out Soviet Union and then, you know, they did the first aid to uh covert aid to the Mujahideen in Afghanistan uh, and that um, you know before uh, the russian invasion of Afghanistan starting in 1979 and um, you know that eventually contributed not just to Afghanistan becoming the Soviet Vietnam and the collapse of the Soviet empire But to 9/11 because you know Osama bin laden was part of the mujahideen."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "America as a World Power",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "564377e8-a969-4b83-a759-3526e9f6f926"
+    },
+    {
+      "start_time": 1599,
+      "end_time": 1603,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So there's there are these connections between these things as far as the invasion went"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6b3ee46b-784e-4791-b44f-0e832afb3e15"
+    },
+    {
+      "start_time": 1604,
+      "end_time": 1610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that I would give Carter lower marks on when it came to the invasion of"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1d3c6f7a-7400-4f1f-8af1-e07902af672b"
+    },
+    {
+      "start_time": 1611,
+      "end_time": 1613,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Afghanistan because um"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "106d592e-3099-4bcc-a0c1-36813aba7db4"
+    },
+    {
+      "start_time": 1613,
+      "end_time": 1618,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, I think in retrospect they the Russians were not really"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "cd162a2c-0f96-42cf-851f-ea904e186377"
+    },
+    {
+      "start_time": 1619,
+      "end_time": 1621,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "trying to um"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "982b1840-5998-4bb0-8277-669d521d2cbb"
+    },
+    {
+      "start_time": 1622,
+      "end_time": 1627,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh interrupt oil supplies, um Afghanistan's landlocked"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d9240e65-aead-4b68-a31f-5696ed04b4e3"
+    },
+    {
+      "start_time": 1627,
+      "end_time": 1632,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The Carter doctrine that was all about threat to persian gulf oil supplies"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "e534b905-301f-4d2d-b058-a1f856950755"
+    },
+    {
+      "start_time": 1632,
+      "end_time": 1635,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Was a lit a little bit concocted"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "abe8d9f0-4a84-45a3-b718-ec408eadfd3d"
+    },
+    {
+      "start_time": 1635,
+      "end_time": 1638,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Carter had to respond because it was an election year"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "adbd8e73-edd3-4c1d-90aa-b3f239af210e"
+    },
+    {
+      "start_time": 1639,
+      "end_time": 1642,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I actually think Ted Kennedy got the better of that argument"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "5d16ea37-b3ad-470a-927a-4971ae50848f"
+    },
+    {
+      "start_time": 1642,
+      "end_time": 1646,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That it was very different than them invading Ukraine"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "4a795ca4-cc5f-4917-8eba-0d3554b2be4e"
+    },
+    {
+      "start_time": 1647,
+      "end_time": 1648,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, this was they went"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "63287785-b52d-4090-a721-fb00231a0442"
+    },
+    {
+      "start_time": 1649,
+      "end_time": 1649,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "84651613-8a12-42ea-87a9-dea968757133"
+    },
+    {
+      "start_time": 1649,
+      "end_time": 1651,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "um prop up"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "34409eab-1fd5-4794-a31a-9bd2b6576923"
+    },
+    {
+      "start_time": 1652,
+      "end_time": 1655,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Their puppet government in kabul"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c1676bd1-7f04-4434-84e6-bd88cd10794e"
+    },
+    {
+      "start_time": 1656,
+      "end_time": 1659,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The way we intervened in Vietnam to prop up"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "846042c3-7450-49ad-b57d-4d4b4ac8c06a"
+    },
+    {
+      "start_time": 1660,
+      "end_time": 1663,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "you know our puppet government in Saigon and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "26af85b9-834e-43af-a79f-99136c89d168"
+    },
+    {
+      "start_time": 1664,
+      "end_time": 1666,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "so, um, you know was a little"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "44186fab-9620-4ceb-9bbf-0a9a170e7d87"
+    },
+    {
+      "start_time": 1667,
+      "end_time": 1669,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "more comparable to vietnam and that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a390ba3e-c616-4283-9789-57e48da79ec0"
+    },
+    {
+      "start_time": 1669,
+      "end_time": 1673,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "in the same way that you know, the Soviet Union shouldn't have"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3d1d04e7-93a3-470e-9094-5cb9ebf00e2b"
+    },
+    {
+      "start_time": 1674,
+      "end_time": 1676,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "responded, uh vigorously to our"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f25b4d51-ee85-4239-bd42-cebd05bcdca1"
+    },
+    {
+      "start_time": 1677,
+      "end_time": 1678,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Intervention in vietnam"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ef98ba3d-ee23-4094-be62-4015a5ca9789"
+    },
+    {
+      "start_time": 1678,
+      "end_time": 1681,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "we probably shouldn't have responded as"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "aa9b53f7-81df-4b46-aa90-9ddd8bd3b436"
+    },
+    {
+      "start_time": 1681,
+      "end_time": 1686,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Strongly to the soviet invasion of Afghanistan and the two ways we did respond were both"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1c7f1d77-8d11-415e-950c-50e867bd308d"
+    },
+    {
+      "start_time": 1686,
+      "end_time": 1688,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "very ineffective"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "0a04d5bc-0637-4129-ab68-c16ce686179f"
+    },
+    {
+      "start_time": 1688,
+      "end_time": 1691,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "so the grain bargo, which"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c17ec5c2-c71b-4ee2-9340-8bd4caffd13e"
+    },
+    {
+      "start_time": 1691,
+      "end_time": 1694,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Walter Mondale pleaded with Carter not to do"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "36fe39b7-d24f-4659-bdab-9e82caa4849c"
+    },
+    {
+      "start_time": 1695,
+      "end_time": 1697,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Was really useless"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f8d3ec41-7abd-419d-9cff-12fb4c6e3719"
+    },
+    {
+      "start_time": 1697,
+      "end_time": 1702,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It it it the the Soviets just bought from other countries that bought grain from other countries"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7f134065-d80a-45f5-bba4-6509e445eea7"
+    },
+    {
+      "start_time": 1703,
+      "end_time": 1705,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It pissed off the farmers"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "24eea624-aada-4c6d-b60f-386cbfd1b2f7"
+    },
+    {
+      "start_time": 1705,
+      "end_time": 1710,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Not just then but for all the years since you can still find farmers"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "00a23f2f-f621-4e58-bbfa-9a8d011e3d08"
+    },
+    {
+      "start_time": 1711,
+      "end_time": 1712,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Why are you republican?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "90639e62-8e39-47ec-901c-42184384fd3a"
+    },
+    {
+      "start_time": 1712,
+      "end_time": 1718,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You used to be democrats in this part of nebraska the Carter grain embargo was stupid, you know"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "16b5ac2d-2cc7-40cb-aecc-14b0b0b986c7"
+    },
+    {
+      "start_time": 1718,
+      "end_time": 1723,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You can literally still hear that I talked to dan clickman who was secretary of agriculture"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f6ebea76-7db6-46fb-994d-d86878fb2ff8"
+    },
+    {
+      "start_time": 1724,
+      "end_time": 1730,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "uh under uh, Clinton, Edgar Obama and he uh confirmed that um anyway"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2bcbf9f1-b436-4183-acc7-088e032866ba"
+    },
+    {
+      "start_time": 1731,
+      "end_time": 1731,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2b80f58f-1823-451d-927e-61b9aa967f24"
+    },
+    {
+      "start_time": 1732,
+      "end_time": 1735,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Counterproductive and the olympic boycott which was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c1282dc4-3e66-498b-9349-6c506ceb5308"
+    },
+    {
+      "start_time": 1736,
+      "end_time": 1738,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "very popular at the time"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "89c00700-4ea9-425f-8485-abef1635230e"
+    },
+    {
+      "start_time": 1738,
+      "end_time": 1740,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "also didn't do anything it just"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "96d66d84-f9f0-4a3f-b2bf-a31eb8154d91"
+    },
+    {
+      "start_time": 1741,
+      "end_time": 1744,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ticked people off and was unfair to American"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7eb9ad25-c780-4406-a81f-7a09801b9ad7"
+    },
+    {
+      "start_time": 1745,
+      "end_time": 1749,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Athletes, so I understood how they wanted to send a message"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "09cfa91b-6f25-464b-9565-c17fe1db9813"
+    },
+    {
+      "start_time": 1749,
+      "end_time": 1751,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "to Moscow, but"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "78cf9fa3-7c23-45c1-ba3a-a37a3f6c0285"
+    },
+    {
+      "start_time": 1751,
+      "end_time": 1753,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "they needed to think harder about"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "bc8aee35-f8f2-4f82-ad95-f18aed28232c"
+    },
+    {
+      "start_time": 1754,
+      "end_time": 1756,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Sending a different one. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "29a2dd3c-5199-4fa7-b76f-1c1fa9fcfb63"
+    },
+    {
+      "start_time": 1756,
+      "end_time": 1756,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": " Last question, Zachary?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d6e58cb6-bde5-4b55-b9f7-705b5003c407"
+    },
+    {
+      "start_time": 1757,
+      "end_time": 1766,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I just want to as we conclude take a step back Uh and to to talk a little bit more about Carter the man What do you think made him so appealing as a politician, uh in?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "b6a4c8ad-0017-454b-a1ae-02db754dd6c6"
+    },
+    {
+      "start_time": 1767,
+      "end_time": 1783,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "1976, uh, I think that there've been a lot of comparisons made these days between Carter or Carter's moment And uh the political moment we're in or at least the political moment we were in in 2020 What do you think made his leadership at that moment stand out?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "e7811c88-e0e9-4138-ad7b-8149556b0551"
+    },
+    {
+      "start_time": 1784,
+      "end_time": 1785,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was an outsider."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "d030bb94-8d30-4f31-97a9-1d734dc434e1"
+    },
+    {
+      "start_time": 1785,
+      "end_time": 1792,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was promising to clean up Washington, you know It had been since FDR that we had elected a governor."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c58bb17e-96a4-43d2-af44-72373a31b8a8"
+    },
+    {
+      "start_time": 1792,
+      "end_time": 1807,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, the people he was running against who were 40-50 points ahead of him in the polls at the beginning the senators all better known They stank of Washington, even though they weren't connected to Watergate."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "37a54107-50de-4537-bcac-f5dac0c5ba13"
+    },
+    {
+      "start_time": 1807,
+      "end_time": 1824,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So his timing was perfect after watergate to Promise that he wouldn't lie Uh promise a government as good as its people He ran a brilliant campaign in 76 and I don't think he would have been elected without Watergate."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f963e854-cb18-47f6-b9d2-e9fed186a3a3"
+    },
+    {
+      "start_time": 1824,
+      "end_time": 1826,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, and I think that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "dddac4ad-441a-4135-9099-2b537e1e6b89"
+    },
+    {
+      "start_time": 1827,
+      "end_time": 1827,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "the"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "dc954c86-c581-4f65-b2b8-c30c80aadd09"
+    },
+    {
+      "start_time": 1828,
+      "end_time": 1832,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Post Watergate press made him and then unmade him they made him"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "b940008b-f10a-4904-b29d-8426131999ba"
+    },
+    {
+      "start_time": 1832,
+      "end_time": 1836,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because they gave him almost a free ride in that campaign as Carter admitted to me"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7c97bba7-885d-40cc-afdb-9ac73fcfe1a1"
+    },
+    {
+      "start_time": 1837,
+      "end_time": 1841,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, and and they let him just coast on that watergate theme"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "36b65b02-faf8-474f-9e08-de4ef8615608"
+    },
+    {
+      "start_time": 1841,
+      "end_time": 1844,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, and then once he got into office"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7649ca28-4fed-4ac3-b7b9-f5ae566ebac7"
+    },
+    {
+      "start_time": 1844,
+      "end_time": 1849,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "they treated every flap as if it had a gate attached to it as a"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ffa6d61e-3973-4005-87fd-d8c53862e024"
+    },
+    {
+      "start_time": 1849,
+      "end_time": 1853,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know a suffix like lance gate, you know"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "01e0ad10-f5fa-43db-a439-4474cce755df"
+    },
+    {
+      "start_time": 1853,
+      "end_time": 1855,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, i mean everything was a gate."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3f92554c-8a37-4aba-82df-3c265afcec69"
+    },
+    {
+      "start_time": 1855,
+      "end_time": 1858,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "They they they assumed the press assumed that he was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "5babba44-a17f-4982-a165-ff2df65d1363"
+    },
+    {
+      "start_time": 1858,
+      "end_time": 1861,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was uh crooked which he was not"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "3ca4571b-d546-419b-9516-b5f5bd3961ea"
+    },
+    {
+      "start_time": 1862,
+      "end_time": 1866,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And so as Joey Powell said, you know, not only did we not get"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "43e65c43-796c-4e5a-8619-e7c9be5611d0"
+    },
+    {
+      "start_time": 1866,
+      "end_time": 1867,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "a uh"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "b9bb7111-4625-40d8-b29c-c403ee430944"
+    },
+    {
+      "start_time": 1867,
+      "end_time": 1871,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A honeymoon, we didn't get a one-night stand"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "9b87b6d2-f378-463f-b5ad-c07426165505"
+    },
+    {
+      "start_time": 1871,
+      "end_time": 1874,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That contributed to a lot of"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f629d69e-9b92-4b02-a278-22786ed04af6"
+    },
+    {
+      "start_time": 1875,
+      "end_time": 1877,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "people's, you know, um"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a5ca81ab-80f6-438e-941b-a7f2bf762cb2"
+    },
+    {
+      "start_time": 1877,
+      "end_time": 1880,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "uncomfortable feelings about him and then he"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c443d008-8e33-4137-8872-1338c7327120"
+    },
+    {
+      "start_time": 1880,
+      "end_time": 1885,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, he mismanaged his relationships inside the Democratic party most importantly with Kennedy"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1e2ef1cd-3ffd-42c0-a13d-b6e708dc1b07"
+    },
+    {
+      "start_time": 1886,
+      "end_time": 1891,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and um, he didn't curry favor enough with the washington establishment he"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "42324c09-974b-4072-9e5d-a60880a8d382"
+    },
+    {
+      "start_time": 1891,
+      "end_time": 1893,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He could have gotten even more done than he did."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "aa1f1d04-4db2-49e5-b784-7a1c6267be71"
+    },
+    {
+      "start_time": 1894,
+      "end_time": 1897,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um, he you know, he did get more legislation through than"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "39c54869-a592-4dc5-8add-85cc272aefba"
+    },
+    {
+      "start_time": 1897,
+      "end_time": 1900,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Any president since FDR except LBJ"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "0005c1be-6239-4142-8e8f-f553cf7be3a3"
+    },
+    {
+      "start_time": 1900,
+      "end_time": 1905,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And that record still stands and that includes people who served eight years"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "fa807eb5-044f-453a-a0f7-228991478bef"
+    },
+    {
+      "start_time": 1906,
+      "end_time": 1908,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "His his scoreboard is more full of achievements"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "dca6a14e-978d-48b0-a0da-7a3305b0d98e"
+    },
+    {
+      "start_time": 1909,
+      "end_time": 1915,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh, you can look it up and that's really counter to the conventional wisdom, but it's a fact"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "9b08a241-fb7a-445b-8ec3-069dac044292"
+    },
+    {
+      "start_time": 1915,
+      "end_time": 1917,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and you know the the"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ce0a2667-ec80-4aa2-a149-c87c3560ae9c"
+    },
+    {
+      "start_time": 1917,
+      "end_time": 1920,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "so the consequences of his"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "b0282b6b-9933-4937-88fd-e7dc6de0f458"
+    },
+    {
+      "start_time": 1920,
+      "end_time": 1922,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Failures were not as great"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6b6456ab-2dfc-491c-8b0e-a588bcf41e76"
+    },
+    {
+      "start_time": 1923,
+      "end_time": 1925,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "For his legislative program as people assume"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "78eea57d-0b8d-4feb-acc3-799e10174be6"
+    },
+    {
+      "start_time": 1926,
+      "end_time": 1930,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But they were really hard for him personally when he ran for re-election"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7c6ab778-7ebf-4627-9ef1-f675bf8414e8"
+    },
+    {
+      "start_time": 1931,
+      "end_time": 1932,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "it didn't help that he was"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ea5880e1-6b3c-4395-9ca2-036b1c0a1b66"
+    },
+    {
+      "start_time": 1933,
+      "end_time": 1938,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bad on tv, but he he still that to the very end even after he was crushed"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "0a7ae02f-f3ca-4278-bd1c-054ca07d959d"
+    },
+    {
+      "start_time": 1938,
+      "end_time": 1941,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The American people still admired him"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "72bf2ac5-6822-46b0-b80d-4095e09ccd4d"
+    },
+    {
+      "start_time": 1942,
+      "end_time": 1947,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Trusted him and saw him as a figure of integrity and that impression"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "4b8e8c4e-550c-405c-a977-12dab4c31390"
+    },
+    {
+      "start_time": 1948,
+      "end_time": 1951,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Has just been compounded and intensified"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6277b421-0082-4e6a-b74c-4eb5b475180d"
+    },
+    {
+      "start_time": 1951,
+      "end_time": 1954,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "with the passage of years and that's why he"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f2c2af65-dff5-49c9-9f32-63ea46748724"
+    },
+    {
+      "start_time": 1954,
+      "end_time": 1960,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Even if he's never, you know in the first rank of American presidents, you know, he keeps moving up"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "51f709eb-0836-48ce-8f58-ea0c9bf3befa"
+    },
+    {
+      "start_time": 1960,
+      "end_time": 1964,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And he will be remembered as a global icon"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "0425cc6f-6e1c-4588-99f4-a2f3677aa92b"
+    },
+    {
+      "start_time": 1964,
+      "end_time": 1966,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and somebody who brought"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "4c7c7360-38b4-440e-af88-6d56cb05812f"
+    },
+    {
+      "start_time": 1968,
+      "end_time": 1972,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "honesty, decency, and most important arguably peace"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "dd48c4b8-83fc-4d84-920c-b8f6e1c74222"
+    },
+    {
+      "start_time": 1974,
+      "end_time": 1981,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was the first president since Thomas Jefferson and the only president under whom not a single"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "c6dae2d0-c14f-42de-829e-917fa23eda71"
+    },
+    {
+      "start_time": 1981,
+      "end_time": 1986,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh soldier died in combat on on his watch."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "fb896d9a-e30f-42bd-a5b6-b5f8d71f7931"
+    },
+    {
+      "start_time": 1986,
+      "end_time": 1987,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1eee66b1-8f42-4618-bc6b-48528dedd447"
+    },
+    {
+      "start_time": 1987,
+      "end_time": 1990,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "so, um, you know the I mean"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "63e82b03-f67b-4f4d-87c2-38b403662650"
+    },
+    {
+      "start_time": 1992,
+      "end_time": 1994,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's i'm i'm"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2d05e3be-6ebf-4fd1-8385-610d80a68639"
+    },
+    {
+      "start_time": 1994,
+      "end_time": 1997,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Climbing a steep hill as you guys"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1e33c554-e042-430f-b6d6-c8a91c3af3f9"
+    },
+    {
+      "start_time": 1997,
+      "end_time": 1997,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "find"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "75f1aeb5-076e-4bb5-94c6-7d0b7e383943"
+    },
+    {
+      "start_time": 1998,
+      "end_time": 2002,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Trying to get people to reappraise him and I'm not asking them"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "1c7064d3-81a7-4050-838b-5609ae341074"
+    },
+    {
+      "start_time": 2002,
+      "end_time": 2003,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "5d1d6924-8aec-4cf7-ad1c-a980fadd0819"
+    },
+    {
+      "start_time": 2003,
+      "end_time": 2004,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "you know"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "7dc71434-0d2a-4aa9-84df-93f5ec4c7606"
+    },
+    {
+      "start_time": 2004,
+      "end_time": 2009,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Go on put him on mount rushmore, but I just think that people need to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "9e6adf07-cc34-440a-b0ee-0b24df1de88f"
+    },
+    {
+      "start_time": 2010,
+      "end_time": 2013,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Take another look at him and try to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "5d16650d-2214-4043-af43-86d4b9f91a67"
+    },
+    {
+      "start_time": 2014,
+      "end_time": 2019,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Get the uh, you know killer rabbit and collapsing in a road race"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "ee1e84e3-494e-4098-96e1-2e5cc90ba1bb"
+    },
+    {
+      "start_time": 2020,
+      "end_time": 2021,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and the thrashing by"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "6d7bd814-4693-4f83-80c6-95d07ddfeaf7"
+    },
+    {
+      "start_time": 2022,
+      "end_time": 2023,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ronald Reagan"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "541a5509-b979-4773-8337-5a658256bd71"
+    },
+    {
+      "start_time": 2024,
+      "end_time": 2026,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know out of their heads and assess"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "f64f1664-d8d8-4a34-b880-0ee1069bd42b"
+    },
+    {
+      "start_time": 2027,
+      "end_time": 2030,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "him, uh for his humanitarianism"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "97388ec9-0556-44bf-a4ff-fca552f77a15"
+    },
+    {
+      "start_time": 2030,
+      "end_time": 2031,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "and"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "630eea4c-c0ea-4f0d-852b-87f0938cc4a5"
+    },
+    {
+      "start_time": 2032,
+      "end_time": 2032,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "his"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "00da9e8d-a38a-4585-864f-98b4a242f576"
+    },
+    {
+      "start_time": 2033,
+      "end_time": 2033,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Um"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "a2b0f2d4-c5d8-4475-b2b7-8ad52ec2b66f"
+    },
+    {
+      "start_time": 2035,
+      "end_time": 2036,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Desire to"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "2614f216-748f-48d3-a976-d565acb83210"
+    },
+    {
+      "start_time": 2037,
+      "end_time": 2039,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "represent the best of America"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "9b433d27-99a0-43f1-8cf1-09822135972e"
+    },
+    {
+      "start_time": 2039,
+      "end_time": 2044,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Jonathan, that's very well said and I think you make a compelling case here as you do in your book also and I encourage"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "be6619ee-eef3-46a2-974c-ed9f8c233d2b"
+    },
+    {
+      "start_time": 2045,
+      "end_time": 2048,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh readers to read your book zachary to close us out"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a0833308-af4b-4100-a081-0871861991b2"
+    },
+    {
+      "start_time": 2048,
+      "end_time": 2053,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What are your thoughts as as a young person who I mean as as Jonathan said I didn't live through"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ebb4f047-faa3-486a-8046-0e353d2becc4"
+    },
+    {
+      "start_time": 2053,
+      "end_time": 2058,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh the Carter years or I did but I was too young to remember you were not alive at all"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "a173ae4d-f758-424b-9f1a-39455f3449c5"
+    },
+    {
+      "start_time": 2058,
+      "end_time": 2062,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Obviously during the Carter years, uh for your generation, what do you think Carter is going to be remembered for?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "238040a0-abb9-4c80-881b-846cfa403a45"
+    },
+    {
+      "start_time": 2063,
+      "end_time": 2065,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I I think that uh, he will be remembered"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "c6843b52-b0f7-480e-8f56-bd529b3a3373"
+    },
+    {
+      "start_time": 2066,
+      "end_time": 2072,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "uh, first of all and and first and foremost as a kind man and and a good man and a decent man and I think that"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "913c3833-64f0-45b9-8d87-fe071d2baf63"
+    },
+    {
+      "start_time": 2072,
+      "end_time": 2077,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "that that for those of us who have come of to our political awareness in"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "bd1f541c-60e1-402b-9bd0-9fdcb0888f7e"
+    },
+    {
+      "start_time": 2077,
+      "end_time": 2082,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In in this age in this day and age and and in a period of great political polarization"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "5c69e9fc-43b2-4211-8227-df34c378bb43"
+    },
+    {
+      "start_time": 2083,
+      "end_time": 2087,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh and and seeming moral corruption in our politics here in the united states"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "77028325-416f-486a-968d-af244ae69361"
+    },
+    {
+      "start_time": 2087,
+      "end_time": 2091,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think that that will be much more meaningful than than"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "769358c4-3f9c-4e91-9095-69eb7bfb1788"
+    },
+    {
+      "start_time": 2091,
+      "end_time": 2096,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Carter probably imagined it would be when when he left the presidency in 1981"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "dc8bf4af-4cc6-45f1-89f1-4996a3250cdc"
+    },
+    {
+      "start_time": 2096,
+      "end_time": 2098,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh, so I think that the legacy he leaves"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "95576e2e-4f0a-4ce4-8fa7-d5086abb901d"
+    },
+    {
+      "start_time": 2098,
+      "end_time": 2104,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "At the very least is is as a sort of model for the kind of people that we should elevate"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "1c5c835c-c842-4245-ad2b-b2914c87ba2a"
+    },
+    {
+      "start_time": 2104,
+      "end_time": 2107,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "To to to our to our highest offices"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "161b3619-87f9-491f-b7a2-600f2bcab91a"
+    },
+    {
+      "start_time": 2107,
+      "end_time": 2107,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f8f980eb-2413-4a96-bbde-adb45da442b5"
+    },
+    {
+      "start_time": 2107,
+      "end_time": 2110,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I I think Carter will be remembered and jonathan will help us remember him as"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "9e8f0470-c67d-4a7a-b251-3120089efb32"
+    },
+    {
+      "start_time": 2110,
+      "end_time": 2116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "As an example of how you can succeed in politics if if only for a short time perhaps"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b126bd15-326a-4f1b-b927-1e3be4bbea99"
+    },
+    {
+      "start_time": 2116,
+      "end_time": 2121,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But you can succeed in politics through integrity through seriousness through competence"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "fa07a452-d96d-4432-bf9a-d8062f760df0"
+    },
+    {
+      "start_time": 2121,
+      "end_time": 2127,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And through goodwill and that one does not have to always be the dirtiest version of ourselves"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8b46f810-cc3f-4e68-8d09-30004fcdb6ba"
+    },
+    {
+      "start_time": 2127,
+      "end_time": 2130,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "To be successful in politics, uh, Jonathan"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "40c9d42f-eed5-4e93-bdc5-0209826aaa8c"
+    },
+    {
+      "start_time": 2130,
+      "end_time": 2136,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you for for reminding us of perhaps what what lincoln would call the better angels of our nature and Carter"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8534f0ca-1aa4-4eac-bde4-f2418ffd104f"
+    },
+    {
+      "start_time": 2136,
+      "end_time": 2138,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "despite the mixed record, uh"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c1f25025-571e-4ad0-8585-b085a6ea420b"
+    },
+    {
+      "start_time": 2138,
+      "end_time": 2141,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Someone who represents in some ways the better angels of our nature."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5614f658-2da7-4f45-9650-bbdb596295bf"
+    },
+    {
+      "start_time": 2142,
+      "end_time": 2144,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you for for sharing your time with us Jonathan and your insights"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "69e2d38a-a71c-4b90-ba96-74e8c7ccc6cb"
+    },
+    {
+      "start_time": 2145,
+      "end_time": 2146,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thanks for having me on"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Jonathan Alter"
+        }
+      ],
+      "uuid": "45d2065b-97d1-4fdd-94a0-bbc5fbe03bfc"
+    },
+    {
+      "start_time": 2147,
+      "end_time": 2153,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary, thank you for your poem as always and thank you most of all to our loyal listeners for joining us for this week"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "2eb28287-57c7-4d34-8ba9-69e75e3e1e92"
+    },
+    {
+      "start_time": 2153,
+      "end_time": 2155,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "of This is Democracy"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "28576905-1ac2-4ac6-985f-1d73616f81a5"
+    },
+    {
+      "start_time": 2162,
+      "end_time": 2169,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This podcast is produced by the liberal arts its development studio and the college of liberal arts at the university of texas at austin"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "ef35f5e5-0b67-4805-b152-d68da546cefe"
+    },
+    {
+      "start_time": 2169,
+      "end_time": 2173,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The music in this episode was written and recorded by Harris Codini"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "5a31cea9-63b0-4880-abf6-2ab640c73fef"
+    },
+    {
+      "start_time": 2173,
+      "end_time": 2176,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Stay tuned for a new episode every week"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "54150a85-9d9b-4f6d-ad36-4a5bf5d781b1"
+    },
+    {
+      "start_time": 2176,
+      "end_time": 2183,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You can find this is democracy on apple podcasts spotify and stitcher see you next time"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "c18fbfaf-68f6-4d6d-9fa5-6e5971ac8c2c"
+    }
+  ],
+  "set": "Default",
+  "event_id": "0e6a9caa-cfa2-4d67-982c-1c8fe4bed10c",
+  "source_id": "c34a1f59-3018-47ec-9de9-ae211f476f61"
+}
