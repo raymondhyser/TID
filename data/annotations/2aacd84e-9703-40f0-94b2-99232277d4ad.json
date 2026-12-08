@@ -1301,16 +1301,16 @@
           "category": "The Gilded Age and Industrialization (1865-1898)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The New South"
-        },
-        {
           "tag": "Politics in the Gilded Age",
           "category": "The Gilded Age and Industrialization (1865-1898)"
         },
         {
           "tag": "Groups Influencing Policy Outcomes",
           "category": "Political Participation"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
         }
       ],
       "uuid": "9362f024-2642-49a4-aa9e-998abebf87b0"
