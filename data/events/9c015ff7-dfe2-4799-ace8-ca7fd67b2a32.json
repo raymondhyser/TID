@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "59549e89-406e-4141-8747-99eab97d7d69": {
+      "label": "Episode 166: NATO Alliance",
+      "is_offline": false,
+      "file_type": "Audio",
+      "file_url": "https://podcasts.la.utexas.edu/this-is-democracy/wp-content/uploads/sites/17/2021/10/2021-10-01_This-is-Democracy_Episode-166_mastered-audio.mp3",
+      "duration": 2975,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "Episode 166: NATO Alliance",
+  "av_file_order": [
+    "59549e89-406e-4141-8747-99eab97d7d69"
+  ],
+  "created_at": "2026-12-08T17:15:20.629Z",
+  "created_by": "raymondhyser",
+  "updated_at": "2026-12-08T17:15:20.629Z",
+  "updated_by": "raymondhyser"
+}
