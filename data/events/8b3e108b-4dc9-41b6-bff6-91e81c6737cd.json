@@ -1,0 +1,33 @@
+{
+  "audiovisual_files": {
+    "7bfbcc1d-6297-470e-ac14-c6e464e82071": {
+      "label": "Episode 251: Middle East in the 1970s and Today",
+      "is_offline": false,
+      "file_type": "Audio",
+      "file_url": "https://podcasts.la.utexas.edu/this-is-democracy/wp-content/uploads/sites/17/2023/11/2023-11-29_This-Is-Democracy_master.mp3",
+      "duration": 3741,
+      "caption_set": [],
+      "set_sort": []
+    }
+  },
+  "auto_generate_web_page": true,
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "citation": "",
+  "label": "Episode 251: Middle East in the 1970s and Today",
+  "av_file_order": [
+    "7bfbcc1d-6297-470e-ac14-c6e464e82071"
+  ],
+  "created_at": "2026-12-08T17:11:18.077Z",
+  "created_by": "raymondhyser",
+  "updated_at": "2026-12-08T17:11:18.077Z",
+  "updated_by": "raymondhyser"
+}
