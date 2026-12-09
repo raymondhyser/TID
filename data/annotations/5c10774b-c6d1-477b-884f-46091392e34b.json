@@ -1767,16 +1767,16 @@
           "category": "The Gilded Age and Industrialization (1865-1898)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The \"New South\""
-        },
-        {
           "tag": "Politics in the Gilded Age",
           "category": "The Gilded Age and Industrialization (1865-1898)"
         },
         {
           "tag": "Political Socialization",
           "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
         }
       ],
       "uuid": "930ecdc7-3dd0-4011-8645-02a44e355b59"
