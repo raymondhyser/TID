@@ -970,16 +970,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civic Participation"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Free Speech"
-        },
-        {
           "category": "Speaker",
           "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Changing Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "The Media",
+          "category": "Political Participation"
         }
       ],
       "uuid": "dbcdc1f4-267c-4d81-9432-e96926d0f1f6"
