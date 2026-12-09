@@ -3430,12 +3430,12 @@
           "category": "Modern America and the Conservative Resurgence (1980-Present)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Goverment"
-        },
-        {
           "tag": "Presidential Communication",
           "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "e44ae1bb-a959-492b-9cf6-08c5ed80d64a"
