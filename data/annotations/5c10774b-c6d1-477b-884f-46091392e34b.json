@@ -753,14 +753,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civil Liberties and Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
-        },
-        {
           "category": "Speaker",
           "tag": "Zachary Suri"
         },
@@ -773,16 +765,24 @@
           "tag": "Expansion, Reform and the Market Revolution (1800-1848)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
           "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)",
           "tag": "Sectional Conflict-Regional Differences"
         },
         {
           "tag": "Political Socialization",
           "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
         }
       ],
       "uuid": "d2816e63-aac2-4fad-9224-d860f44f9ed6"
