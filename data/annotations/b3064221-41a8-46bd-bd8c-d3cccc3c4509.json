@@ -1199,8 +1199,12 @@
           "tag": "Fredrik Logevall"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Presidency"
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Roles and Powers of the President",
+          "category": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "5e0298ec-1216-45dc-af0f-59941708e72e"
