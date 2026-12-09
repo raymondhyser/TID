@@ -1645,12 +1645,12 @@
           "category": "The Gilded Age and Industrialization (1865-1898)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The \"New South\""
-        },
-        {
           "tag": "Politics in the Gilded Age",
           "category": "The Gilded Age and Industrialization (1865-1898)"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
         }
       ],
       "uuid": "0b15b522-d86d-4c1a-aead-dec1185c2904"
