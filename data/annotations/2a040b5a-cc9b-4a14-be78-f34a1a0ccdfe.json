@@ -1244,16 +1244,20 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civic Participation"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Free Speech"
-        },
-        {
           "category": "Speaker",
           "tag": "Jeremi Suri"
+        },
+        {
+          "tag": "The Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Measuring Public Opinion",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "bf925394-aae9-486a-830f-63a360134947"
