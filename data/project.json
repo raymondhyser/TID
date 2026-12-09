@@ -827,10 +827,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Presidency"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Ratification of the U.S. Constitution"
         },
         {
@@ -1064,7 +1060,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T22:26:24.843Z",
+    "updated_at": "2026-12-09T22:26:52.402Z",
     "generate_pages_site": true
   },
   "annotations": {},
