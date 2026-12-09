@@ -675,20 +675,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
         {
           "category": "Interactions Among Branches of Government",
           "tag": "Structures and Powers and Functions of Congress"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "443b9d8c-cb07-49a8-8ca2-aea0ca7774ce"
