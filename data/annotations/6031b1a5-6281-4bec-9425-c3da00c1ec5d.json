@@ -2708,22 +2708,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -2742,6 +2726,18 @@
         {
           "tag": "Congressional Behavior",
           "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "050a6c2b-c1c0-4e80-9a57-6c07ad7b5f37"
