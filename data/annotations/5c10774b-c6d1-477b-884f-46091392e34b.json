@@ -1905,22 +1905,6 @@
           "tag": "Bryan Jones"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The Cold War and Civil Rights (1945-1980)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Civil Liberties and Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
           "tag": "Social Movements and Equal Protection",
           "category": "Civil Liberties and Civil Rights"
         },
@@ -1935,6 +1919,14 @@
         {
           "tag": "The African American Civil Rights Movement (1960s)",
           "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
         }
       ],
       "uuid": "ca3d7756-9f50-4529-8a39-a8ac4686258f"
