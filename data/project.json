@@ -938,10 +938,6 @@
           "tag": "Social and Cultural Development"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The Senate and the House of Representatives"
-        },
-        {
           "category": "Speaker",
           "tag": "Barbara Jordan"
         },
@@ -952,7 +948,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T23:14:48.334Z",
+    "updated_at": "2026-12-09T23:14:54.753Z",
     "generate_pages_site": true
   },
   "annotations": {},
