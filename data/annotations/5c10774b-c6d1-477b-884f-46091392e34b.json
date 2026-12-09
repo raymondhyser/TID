@@ -1856,18 +1856,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Civil Liberties and Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The Cold War and Civil Rights (1945-1980)"
-        },
-        {
           "category": "Speaker",
           "tag": "Bryan Jones"
         },
@@ -1886,6 +1874,14 @@
         {
           "tag": "The African American Civil Rights Movement (1960s)",
           "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
         }
       ],
       "uuid": "83fec1d2-ade0-48e4-a356-3e51708e7926"
