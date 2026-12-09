@@ -1061,12 +1061,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civic Participation"
-        },
-        {
           "category": "Speaker",
           "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Changing Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
         }
       ],
       "uuid": "19081334-ecb0-4bcd-a0a5-f5febffa3c53"
