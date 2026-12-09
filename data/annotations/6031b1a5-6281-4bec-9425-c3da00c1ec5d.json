@@ -1995,22 +1995,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "The Cold War and Civil Rights (1945-1980)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -2025,6 +2009,18 @@
         {
           "tag": "Ideology and Policymaking",
           "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
         }
       ],
       "uuid": "9c3e5717-79c6-46b8-a2fe-ac5c9451a749"
