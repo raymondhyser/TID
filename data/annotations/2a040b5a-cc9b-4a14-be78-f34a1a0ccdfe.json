@@ -1443,12 +1443,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "5cd81fbd-9bd5-459f-b03e-cb8ec6cef44f"
