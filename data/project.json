@@ -891,10 +891,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Politicial Socialization"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Gilded Age and Industrialization (1865-1898)"
         },
         {
@@ -1056,7 +1052,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T22:44:45.251Z",
+    "updated_at": "2026-12-09T22:45:22.693Z",
     "generate_pages_site": true
   },
   "annotations": {},
