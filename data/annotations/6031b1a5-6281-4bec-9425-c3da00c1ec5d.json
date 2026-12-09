@@ -522,20 +522,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "The American Revolution and Early Republic (1754-1800)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Origins of Democracy"
-        },
-        {
           "category": "Speaker",
           "tag": "Jeremi Suri"
         },
         {
           "tag": "Shaping a New Republic",
           "category": "The American Revolution and Early Republic (1754-1800)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The American Revolution and Early Republic (1754-1800)"
         }
       ],
       "uuid": "158ce089-b61b-43d4-acdd-c4dbed36b280"
