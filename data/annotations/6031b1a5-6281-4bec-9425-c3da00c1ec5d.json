@@ -3546,22 +3546,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -3580,6 +3564,18 @@
         {
           "tag": "Reagan and Conservatism",
           "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "9bc711e2-f8e7-47b2-b983-fc473f206f2c"
