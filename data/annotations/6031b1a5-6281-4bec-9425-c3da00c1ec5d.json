@@ -551,20 +551,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "The American Revolution and Early Republic (1754-1800)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Origins of Democracy"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
         {
           "tag": "Shaping a New Republic",
           "category": "The American Revolution and Early Republic (1754-1800)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The American Revolution and Early Republic (1754-1800)"
         }
       ],
       "uuid": "c9f3fa3f-f1c0-4777-ae53-083bd8e120d9"
