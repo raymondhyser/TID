@@ -663,10 +663,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Corruption"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Challenges of the 21st Centuty"
         },
         {
@@ -1188,7 +1184,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T19:59:54.663Z",
+    "updated_at": "2026-12-09T20:00:16.728Z",
     "generate_pages_site": true
   },
   "annotations": {},
