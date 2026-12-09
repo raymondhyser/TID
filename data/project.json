@@ -903,10 +903,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Regional Differences"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "The Cold War and Civil Rights (1945-1980"
         },
         {
@@ -1068,7 +1064,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T22:16:38.862Z",
+    "updated_at": "2026-12-09T22:16:52.663Z",
     "generate_pages_site": true
   },
   "annotations": {},
