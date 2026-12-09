@@ -683,18 +683,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The Gilded Age and Industrialization (1865-1898)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
           "category": "Speaker",
           "tag": "Bryan Jones"
         },
@@ -705,10 +693,6 @@
         {
           "tag": "Voting Rights and Models of Voting Behavior",
           "category": "Political Participation"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
         },
         {
           "tag": "Groups Influencing Policy Outcomes",
@@ -725,6 +709,14 @@
         {
           "category": "The Gilded Age and Industrialization (1865-1898)",
           "tag": "The New South"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Gilded Age and Industrialization (1865-1898)"
         }
       ],
       "uuid": "1e829cfd-0db6-4041-a153-2f8351c811cf"
