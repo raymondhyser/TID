@@ -3484,22 +3484,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Civic Participation"
-        },
-        {
           "category": "Speaker",
           "tag": "Zachary Suri"
         },
@@ -3514,6 +3498,14 @@
         {
           "tag": "Congressional Elections",
           "category": "Political Participation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "08898bc3-a038-4311-91d8-43d17462a9e5"
