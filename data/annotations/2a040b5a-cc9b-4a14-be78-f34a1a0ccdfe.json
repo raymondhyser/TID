@@ -999,12 +999,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civic Participation"
-        },
-        {
           "category": "Speaker",
           "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
         }
       ],
       "uuid": "0fb74c9d-6f21-48e7-9219-f0b880591744"
