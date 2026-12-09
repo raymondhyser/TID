@@ -1738,22 +1738,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Jeremi Suri"
         },
@@ -1772,6 +1756,18 @@
         {
           "tag": "Congressional Behavior",
           "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "50b0532d-1e65-47e5-9bef-8f30495c133b"
