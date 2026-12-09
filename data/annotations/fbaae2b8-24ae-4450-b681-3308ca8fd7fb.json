@@ -800,20 +800,28 @@
       ],
       "tags": [
         {
-          "tag": "Government Responses to Social Movements",
-          "category": "Civil Liberties and Civil Rights"
+          "category": "Speaker",
+          "tag": "Sarah Coleman"
         },
         {
-          "tag": "The African American Civil Rights Movement (1960s)",
-          "category": "The Cold War and Civil Rights (1945-1980)"
+          "category": "Progressivism, Imperialism, and Global Conflicts (1890-1945)",
+          "tag": "1920s-Cultural and Political Controversies"
         },
         {
           "tag": "The Great Society",
           "category": "The Cold War and Civil Rights (1945-1980)"
         },
         {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "Government Responses to Social Movements",
+          "category": "Civil Liberties and Civil Rights"
+        },
+        {
           "category": "_uncategorized_",
-          "tag": "Progressivism, Imperialism, and Global Conflicts (1890-1945)"
+          "tag": "The Cold War and Civil Rights (1945-1980)"
         },
         {
           "category": "_uncategorized_",
@@ -821,11 +829,7 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "The Cold War and Civil Rights (1945-1980)"
-        },
-        {
-          "category": "Speaker",
-          "tag": "Sarah Coleman"
+          "tag": "Progressivism, Imperialism, and Global Conflicts (1890-1945)"
         }
       ],
       "uuid": "a1404bc6-d605-4ce7-a703-13da0a4048ae"
