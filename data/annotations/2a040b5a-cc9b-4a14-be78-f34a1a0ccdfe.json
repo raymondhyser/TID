@@ -1318,12 +1318,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civic Participation"
-        },
-        {
           "category": "Speaker",
           "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "American Attitudes About Government and Politics",
+          "category": "American Political Ideologies and Beliefs"
         }
       ],
       "uuid": "d971da57-8010-4a13-a4cd-bb492a0867ff"
