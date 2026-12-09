@@ -625,10 +625,6 @@
           "tag": "The Cold War and Civil Rights (1945-1980)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgance (1980-Present)"
-        },
-        {
           "tag": "The Cold War from 1945-1980",
           "category": "The Cold War and Civil Rights (1945-1980)"
         },
@@ -639,6 +635,10 @@
         {
           "tag": "Challenges of the 21st Century",
           "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "1a35aec5-195f-4a9c-84b5-fddf04954e93"
