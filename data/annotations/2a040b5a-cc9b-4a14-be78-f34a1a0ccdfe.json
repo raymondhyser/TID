@@ -980,6 +980,10 @@
         {
           "tag": "The Media",
           "category": "Political Participation"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
         }
       ],
       "uuid": "dbcdc1f4-267c-4d81-9432-e96926d0f1f6"
