@@ -2114,12 +2114,12 @@
           "tag": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The \"New South\""
-        },
-        {
           "tag": "Reconstruction",
           "category": "Manifest Destiny, Civil War, and Reconstruction (1844-1877)"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
         }
       ],
       "uuid": "56e2503d-a452-4deb-abda-923c614a993e"
