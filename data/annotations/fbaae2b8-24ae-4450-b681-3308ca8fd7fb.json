@@ -923,8 +923,12 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Cultural and Political Controversies"
+          "category": "Speaker",
+          "tag": "Sarah Coleman"
+        },
+        {
+          "category": "Progressivism, Imperialism, and Global Conflicts (1890-1945)",
+          "tag": "1920s-Cultural and Political Controversies"
         },
         {
           "tag": "The Great Society",
@@ -937,10 +941,6 @@
         {
           "category": "_uncategorized_",
           "tag": "Progressivism, Imperialism, and Global Conflicts (1890-1945)"
-        },
-        {
-          "category": "Speaker",
-          "tag": "Sarah Coleman"
         }
       ],
       "uuid": "3b910eda-c643-4283-b9fc-35f6722f807e"
