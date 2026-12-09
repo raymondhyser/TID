@@ -2397,10 +2397,6 @@
           "tag": "Sectional Conflict-Regional Differences"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The \"New South\""
-        },
-        {
           "tag": "Politics in the Gilded Age",
           "category": "The Gilded Age and Industrialization (1865-1898)"
         },
@@ -2415,6 +2411,10 @@
         {
           "tag": "The African American Civil Rights Movement (1960s)",
           "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
         }
       ],
       "uuid": "fd5971ee-a852-4d49-adee-a4e61e8d5687"
