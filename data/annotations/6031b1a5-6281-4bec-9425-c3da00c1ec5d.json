@@ -2224,18 +2224,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Zachary Suri"
         },
@@ -2246,6 +2234,14 @@
         {
           "tag": "Challenges of the 21st Century",
           "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "1c53a540-d072-4f98-9850-eeb76b4bfc0c"
