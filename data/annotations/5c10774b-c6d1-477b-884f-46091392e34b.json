@@ -2531,12 +2531,12 @@
           "category": "American Political Ideologies and Beliefs"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "The \"New South\""
-        },
-        {
           "tag": "Voting Rights and Models of Voting Behavior",
           "category": "Political Participation"
+        },
+        {
+          "category": "The Gilded Age and Industrialization (1865-1898)",
+          "tag": "The New South"
         }
       ],
       "uuid": "f32ad118-67cf-4020-8bc7-688dd5a29243"
