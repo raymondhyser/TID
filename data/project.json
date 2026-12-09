@@ -1259,10 +1259,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "The \"New South\""
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "The Senate and the House of Representatives"
         },
         {
@@ -1344,7 +1340,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T04:18:08.163Z",
+    "updated_at": "2026-12-09T04:19:38.950Z",
     "generate_pages_site": true
   },
   "annotations": {},
