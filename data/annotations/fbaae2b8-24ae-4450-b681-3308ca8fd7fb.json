@@ -1785,40 +1785,36 @@
       ],
       "tags": [
         {
-          "tag": "A Changing Economy",
-          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+          "category": "Speaker",
+          "tag": "Sarah Coleman"
         },
         {
-          "tag": "Reagan and Conservatism",
-          "category": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "tag": "Interest Groups Influencing Policymaking",
-          "category": "Political Participation"
-        },
-        {
-          "tag": "Ideology and Economic Policy",
-          "category": "American Political Ideologies and Beliefs"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Cultural and Political Controversies"
+          "category": "Progressivism, Imperialism, and Global Conflicts (1890-1945)",
+          "tag": "1920s-Cultural and Political Controversies"
         },
         {
           "tag": "Society in Transition",
           "category": "The Cold War and Civil Rights (1945-1980)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Progressivism, Imperialism, and Global Conflicts (1890-1945)"
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "A Changing Economy",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Ideology and Economic Policy",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Interest Groups Influencing Policymaking",
+          "category": "Political Participation"
         },
         {
           "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
+          "tag": "The Cold War and Civil Rights (1945-1980)"
         },
         {
           "category": "_uncategorized_",
@@ -1826,11 +1822,11 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "The Cold War and Civil Rights (1945-1980)"
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         },
         {
-          "category": "Speaker",
-          "tag": "Sarah Coleman"
+          "category": "_uncategorized_",
+          "tag": "Progressivism, Imperialism, and Global Conflicts (1890-1945)"
         }
       ],
       "uuid": "7c417f11-8035-4aef-b9e0-626c002fe291"
