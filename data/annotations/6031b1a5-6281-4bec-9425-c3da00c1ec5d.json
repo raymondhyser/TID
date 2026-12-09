@@ -2507,18 +2507,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Jeremi Suri"
         },
@@ -2529,6 +2517,14 @@
         {
           "tag": "Challenges of the 21st Century",
           "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "71cf8fbe-26d3-4a9f-9a7e-812fecca4c6e"
