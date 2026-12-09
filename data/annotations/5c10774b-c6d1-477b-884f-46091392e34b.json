@@ -296,14 +296,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "The Cold War and Civil Rights (1945-1980)"
         },
         {
@@ -317,6 +309,10 @@
         {
           "tag": "Social Movements and Equal Protection",
           "category": "Civil Liberties and Civil Rights"
+        },
+        {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
         }
       ],
       "uuid": "9fa69fc1-77ae-4762-941a-68e226301528"
