@@ -1472,12 +1472,16 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Roles and Powers of the President",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "16dd6b2f-18a2-4c35-8247-11d9c6266e39"
