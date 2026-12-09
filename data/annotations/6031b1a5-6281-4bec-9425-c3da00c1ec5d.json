@@ -485,18 +485,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The American Revolution and Early Republic (1754-1800)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Origins of Democracy"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -507,6 +495,14 @@
         {
           "tag": "Shaping a New Republic",
           "category": "The American Revolution and Early Republic (1754-1800)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The American Revolution and Early Republic (1754-1800)"
         }
       ],
       "uuid": "9ac0909a-369a-4379-ad28-4c6090f45e8c"
