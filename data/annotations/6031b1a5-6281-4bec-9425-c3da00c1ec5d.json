@@ -1100,18 +1100,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "The Cold War and Civil Rights (1945-1980)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -1126,6 +1114,14 @@
         {
           "tag": "Congressional Behavior",
           "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "402a81e5-21c4-4e22-9eed-45a165949d7b"
