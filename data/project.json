@@ -943,10 +943,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "The New South"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Social and Cultural Development"
         },
         {
@@ -1000,7 +996,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T23:07:20.536Z",
+    "updated_at": "2026-12-09T23:07:45.556Z",
     "generate_pages_site": true
   },
   "annotations": {},
