@@ -1174,10 +1174,6 @@
           "tag": "Military"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Military"
-        },
-        {
           "category": "Speaker",
           "tag": "Richard Reddick"
         },
@@ -1312,7 +1308,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T04:21:02.767Z",
+    "updated_at": "2026-12-09T04:21:09.524Z",
     "generate_pages_site": true
   },
   "annotations": {},
