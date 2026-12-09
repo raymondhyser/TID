@@ -609,18 +609,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The American Revolution and Early Republic (1754-1800)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -631,6 +619,14 @@
         {
           "category": "Interactions Among Branches of Government",
           "tag": "Structures and Powers and Functions of Congress"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The American Revolution and Early Republic (1754-1800)"
         }
       ],
       "uuid": "cb9790b2-35a9-456e-80e5-322b821acdc8"
