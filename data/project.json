@@ -827,10 +827,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Vietnam War"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Presidency"
         },
         {
@@ -1120,7 +1116,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T22:14:57.933Z",
+    "updated_at": "2026-12-09T22:15:04.714Z",
     "generate_pages_site": true
   },
   "annotations": {},
