@@ -642,10 +642,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
           "category": "Speaker",
           "tag": "Bryan Jones"
         },
@@ -658,12 +654,12 @@
           "category": "Political Participation"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
           "tag": "Groups Influencing Policy Outcomes",
           "category": "Political Participation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
         }
       ],
       "uuid": "26d24a41-c485-4ac8-96a2-df1aadc0242f"
