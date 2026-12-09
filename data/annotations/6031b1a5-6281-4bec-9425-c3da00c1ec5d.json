@@ -1244,10 +1244,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -1258,6 +1254,10 @@
         {
           "tag": "Congressional Behavior",
           "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "1ee396a6-cee9-48df-b54b-ba1d9b162fa3"
