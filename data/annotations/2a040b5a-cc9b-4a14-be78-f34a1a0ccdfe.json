@@ -1,1 +1,2202 @@
-{"annotations":[{"start_time":0,"end_time":26,"annotation":[{"type":"paragraph","children":[{"text":"This is democracy, a podcast about the people of the United States, a podcast about citizenship, about engaging with politics and the world around you. A podcast about educating yourself on today's important issues and how to have a voice in what happens next."}]}],"tags":[{"tag":"Intro","category":"Framing Elements"}],"uuid":"d4f4d0ab-81ee-4972-bfd1-cff4f7d87bbb"},{"start_time":26,"end_time":51,"annotation":[{"type":"paragraph","children":[{"text":"Welcome to our new episode of This Is Democracy. Today we are talking with a great author, good friend, and really outstanding thinker about a topic that we all confront every day. What is good leadership? How do we understand what it means to be an effective leader, as well as a persuasive and ethical?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"8e76db56-be6a-48af-bced-700b16acfc03"},{"start_time":51,"end_time":92,"annotation":[{"type":"paragraph","children":[{"text":"In the world of social media, the world of flaming the world of difficult, difficult issues and difficult opposition to getting anything done. Our guest, Mark Updegrove, has written a number of books on presidential leadership. And his most recent book is really an excellent, elegant study of John F. Kennedy and uses John F. Kennedy in many ways as a window into the possibilities and the limits of leadership in our world. It's a book. I hope you all will pick up and read. It's an eminently readable and deeply researched book. It's called Incomparable Grace: JFK in the Presidency. Mark, thank you for joining us."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"96f632d3-f742-480c-8992-fdd5336b29bf"},{"start_time":92,"end_time":95,"annotation":[{"type":"paragraph","children":[{"text":"Always a pleasure, Jeremi. Good to hear your voice after so long."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"73399538-eb75-46df-aaaa-39e18146d570"},{"start_time":95,"end_time":111,"annotation":[{"type":"paragraph","children":[{"text":"It is nice to be able to have a conversation. Mark is a presidential historian. He's the author, as I said, of five books on the presidency; he's also interviewed, I believe, just about every living president, except for Donald Trump. Is that correct Mark?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"f1d3b4e6-14fe-45e7-b241-dbc5257bd05a"},{"start_time":111,"end_time":115,"annotation":[{"type":"paragraph","children":[{"text":"That's that's correct. Accept the guy down to Mar A Lago."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"948d6ca2-f79d-427b-b4c5-77a265430b02"},{"start_time":115,"end_time":116,"annotation":[{"type":"paragraph","children":[{"text":"Whoever that is."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"187a994d-b94f-4556-880d-ace2d80aa13e"},{"start_time":116,"end_time":117,"annotation":[{"type":"paragraph","children":[{"text":"Whoever that is."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"3e02c8f3-c2f4-40ab-a8e0-c0c4dcf33424"},{"start_time":117,"end_time":132,"annotation":[{"type":"paragraph","children":[{"text":"Mark serves now as the president and CEO of the Lyndon B. Johnson Foundation, I get to consider him a neighbor. We don't see each other often enough. And, before that, he was the director of the LBJ Presidential Library."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"766d4910-7a4a-4058-887c-a40476337ed0"},{"start_time":132,"end_time":149,"annotation":[{"type":"paragraph","children":[{"text":"Mark is also a presidential historian on ABC News. And, earlier in his career, among other things, he was a publisher of Newsweek. And if you read his newest book, you'll find out that he had a very close relationship with Hugh Sidey, who was the, I guess, the editor of Time Magazine. Is that correct, Mark?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"d779aa7b-7b64-4f39-ae7a-48e2b2ab1601"},{"start_time":149,"end_time":167,"annotation":[{"type":"paragraph","children":[{"text":"He was, you know, he was the Washington bureau chief. Jeremi, but it was such an out, it had such an outsized power. He might as well have been the editor of Time Magazine as John Kennedy, knew as so many other presidents that he just had an incredibly important vantage point on the presidency."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"f1705234-81bc-4c4b-bc7e-aab97d8247bb"},{"start_time":167,"end_time":176,"annotation":[{"type":"paragraph","children":[{"text":"As a consequence, those presidents really looked to his column in so many ways to see how they were doing."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"1b1b4a39-16b9-4491-94c3-d67ea9f5d8bb"},{"start_time":176,"end_time":194,"annotation":[{"type":"paragraph","children":[{"text":"Well, for those of you who buy and read Mark's book, there's some wonderful insights from Hughes Sidey, that Mark shares as well as insights from Scotty Reston, and many other journalists of the time. Before we get into our discussion with Mark, we have, of course, Zachary's scene sitting poem."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"faaa16c4-c7f8-4ea2-9130-159e12dbf952"},{"start_time":194,"end_time":197,"annotation":[{"type":"paragraph","children":[{"text":"What is today's title Zachary?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"d790585a-96e1-4e74-9a46-63cecccaa434"},{"start_time":197,"end_time":198,"annotation":[{"type":"paragraph","children":[{"text":"Never Again the Same."}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"}],"uuid":"aeed4059-28cb-4d62-96ce-8e37c7b42f2a"},{"start_time":198,"end_time":200,"annotation":[{"type":"paragraph","children":[{"text":"Let's hear it."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"b7c25300-594e-48a4-91a0-04affee97645"},{"start_time":200,"end_time":224,"annotation":[{"type":"paragraph","children":[{"text":"Never Again the Same. Let's hear it. Sometimes there are words when whispered they are meaningless, but they mean the world when you shout them in the shadow of a wall or on a football field under a hot sun which obscures the moon. Sometimes there are places when you see them on a map they seem hollow, a couple of old municipal buildings and a square in the town."}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"}],"uuid":"dec42d95-0843-4d11-9b29-cdb73dd40991"},{"start_time":224,"end_time":250,"annotation":[{"type":"paragraph","children":[{"text":"But you can see in the video recorded hazy from across the lawn how this was once for a few moments the center of the world. Sometimes there are moments when described to you they are meaningless, they seem so abstract, so absurd, unexplainable, a bullet flying unimagined. But you would have had to be there, had to have seen the way she held him as he was dying."}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"}],"uuid":"891d196d-0d16-4e9a-acd9-439fac0aa873"},{"start_time":250,"end_time":272,"annotation":[{"type":"paragraph","children":[{"text":"What would we give not to remember how it really was, to stay in that imagined moment when we all cried at the same time, to stay forever remembering the promise that was never fulfilled, the hope that was never realized, words and places and moments that never really were and would never again be the same."}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"}],"uuid":"12336a5e-7ee2-485b-98c2-26e2923be0f3"},{"start_time":272,"end_time":274,"annotation":[{"type":"paragraph","children":[{"text":"I love it. Zachary, what is your poem about?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"1bbde6b8-95a2-4042-ac74-743a5f881d20"},{"start_time":274,"end_time":294,"annotation":[{"type":"paragraph","children":[{"text":"My poem is about the huge mark that John F. Kennedy, his presidency, his assassination left on the American psyche, but also the ways in which he and his family have sort of become mythologized. And we remember them in hindsight perhaps differently than we experience them as a country."}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"}],"uuid":"ad7b578d-8e47-4726-8d40-533b65abdb88"},{"start_time":294,"end_time":308,"annotation":[{"type":"paragraph","children":[{"text":"I think that's such a wonderful opening mark to discussing your fantastic book. Why did you write this book on John Kennedy? So many other books have been written. What did you have to say that others haven't said?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"df2676a9-9115-49c5-9cd9-416921fa5868"},{"start_time":308,"end_time":334,"annotation":[{"type":"paragraph","children":[{"text":"Well, first of all, Zachary, what a magnificent poem. And we'll come back to this, I'm sure, Jeremi, but just that phrase, a bullet flying unimagined, is just an incredible way of depicting the unimaginable assassination of John F. Kennedy when it occurred in 1963. But to answer your very good question, Jeremi, yeah, there's an old adage, write the book you want to read."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"fe3a6e28-eb2a-4883-844e-51a731f446bf"},{"start_time":334,"end_time":356,"annotation":[{"type":"paragraph","children":[{"text":"And I had read a lot of books about John F. Kennedy, some voluminous and very comprehensive, but not the book about Kennedy that I really wanted to read. And he is such a fascinating and enigmatic subject and led us through such consequential, turbulent times, triumphant in many ways, tragic in others."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"4ded623b-2d08-4fe7-a0cf-1bb66f8e4dbd"},{"start_time":356,"end_time":383,"annotation":[{"type":"paragraph","children":[{"text":"And I wanted to give the reader a sense of that, sort of this cinematic glimpse of Kennedy and all that he's dealing with on any given day, internationally and domestically. I wanted the readers to feel those vicissitudes. And I hoped I achieved it with a brisk, but dramatic take on the two years and 10 months that John F. Kennedy spent in the White House."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"25716921-c661-47b3-8700-deceb3697f16"},{"start_time":383,"end_time":414,"annotation":[{"type":"paragraph","children":[{"text":"Well, you absolutely succeeded, at least for this reader, in both of the things you just mentioned. It's a brisk read, as you said, but it's also a moving, cinematic, but more than cinematic, rueful and thoughtful account of his life. You open with one of the low points of his presidency, which might surprise a lot of readers, the Vienna Summit of 1961, when in a certain way, the leader of the Soviet Union embarrasses this young president. Why did you start there?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"d01e73d8-d4ee-4a40-97f0-2e3c76e306fe"},{"start_time":414,"end_time":444,"annotation":[{"type":"paragraph","children":[{"text":"Because you mentioned Scotty Reston, who was the renowned columnist on the presidency for the New York Times. After this two-day summit that happened in early June of 1961, Kennedy, as you said, has just been ravaged by Nikita Khrushchev through these two grueling days, where Khrushchev is just constantly nipping at his heels and getting the better of Kennedy. Kennedy knows he's been bested."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"218e59a5-bda4-4fe6-bf0c-ffda89de1616"},{"start_time":444,"end_time":470,"annotation":[{"type":"paragraph","children":[{"text":"He talked about the great chess match of leadership, and he knew he was outmatched by Khrushchev during those two vital days, and knows that Khrushchev leaves that summit emboldened, thinking that Kennedy was, in Khrushchev's words, too intelligent and too weak. By too intelligent, he means he's book smart, but he's not street smart. I can exploit this guy, Khrushchev thinks, coming out of this."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"66b23535-d0ca-4a5e-93d0-0f79068a640a"},{"start_time":470,"end_time":508,"annotation":[{"type":"paragraph","children":[{"text":"Kennedy knows this. He goes back to the American embassy in Vienna and talks off the record to Scotty Reston, and he admits to Reston that he has been savaged by Khrushchev. He realizes until Khrushchev doesn't respect him that there could be a crisis that emerges out of Khrushchev's deep confidence that he can outmaneuver Kennedy. That becomes this crucible in Kennedy's leadership. He knows he needs to show Khrushchev that he is a strong leader, or Khrushchev will move to exploit him."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"72612779-f345-4556-be79-cbc9c381c6e8"},{"start_time":509,"end_time":542,"annotation":[{"type":"paragraph","children":[{"text":"In your vivid description of this, and it really is vivid, and you bring out Kennedy's words, you bring out his emotions, it does resonate with, I think, the central challenge of contemporary leadership, what President Biden must live with every day, which is the sense that you're in the most powerful office in the world, but you have almost unceasing opposition from external actors of Vladimir Putin or Nikita Khrushchev, internal actors, in Kennedy's case, the military that doesn't trust him."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"3e52e1c9-b17f-4180-a20f-db99180cbf3a"},{"start_time":542,"end_time":563,"annotation":[{"type":"paragraph","children":[{"text":"You're really detailed in your description, Mark, also in former President Eisenhower and others who really don't think this man is up to the job, this man who barely wins the presidency in the closest election, as you say, in the 20th century. How does Kennedy deal with that? How does he move forward in this almost unwinnable situation?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"0cca598a-7235-46b7-9705-0c8ac6069153"},{"start_time":563,"end_time":611,"annotation":[{"type":"paragraph","children":[{"text":"You know, you've written about this, Jeremi, you talked about the challenges of modern presidential leadership in the impossible presidency. It's a really difficult task. Kennedy, as you said, comes into the presidency with this very narrow victory, the narrowest of the 20th century, 118,000 votes to the difference between a President John F. Kennedy or a President Nixon in 1961, and yet he moves very quickly to get the American people rallying around him, partly through his iconic inauguration speech, which is so indelible, in which he says, ask not what your country can do for you, ask what you can do for your country, which instantly becomes this eternal expression of the American ideal, thinking about something greater than ourselves."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Society in Transition","category":"The Cold War and Civil Rights (1945-1980)"},{"tag":"American Attitudes About Government and Politics","category":"American Political Ideologies and Beliefs"},{"tag":"Electing a President","category":"Political Participation"}],"uuid":"5364775c-1147-4424-927a-3881a4729537"},{"start_time":611,"end_time":641,"annotation":[{"type":"paragraph","children":[{"text":"But while he had the country rallied around him, he quickly stumbled with the Bay of Pigs and the failed incursion of Cuba as we tried to oust Fidel Castro from leadership. And yet, and this really says something, Jeremi, and yet in that desperate hour in his presidency, so soon into a very auspicious run in the White House, he sees his approval rating at 83%. This is after the Bay of Pigs."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"4024eeb7-ad9d-4e6e-b454-d3aaa377ce73"},{"start_time":641,"end_time":656,"annotation":[{"type":"paragraph","children":[{"text":"Only 5% of the American public disapprove of his job performance. And it shows an America far more unified than today. I mean, how different is that than today when so many people are rooting against Joe Biden as our president?"}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"abe9ba23-ffc1-4b05-8abf-391d94769d55"},{"start_time":656,"end_time":699,"annotation":[{"type":"paragraph","children":[{"text":"But we also realize that it was so important to have a strong leader at a time when the Soviet Union was vying for hearts and minds across the world and trying to dominate much of the world landscape. That was the central crisis of the age. In that moment, Jeremi, and then at that desperate moment in his presidency, I think Kennedy shows to some degree his character. He's humble. He takes accountability. As he says in a press conference, success has many fathers, but failure is an orphan. But at the end of the day, the buck stops with me, as Truman might have said. He took responsibility and vowed to the American people to do better. And he does."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"e113c822-2ea9-4071-97f1-53fb3a5d49b3"},{"start_time":700,"end_time":712,"annotation":[{"type":"paragraph","children":[{"text":"He learns from that very important lessons that help him to circumvent the challenges in his most desperate hour in the presidency, which would come the year after with the Cuban Missile Crisis."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"79ded182-cdeb-488b-bf8e-1cf96c49097f"},{"start_time":712,"end_time":732,"annotation":[{"type":"paragraph","children":[{"text":"Why do you think Kennedy was able to become such a unifying figure? I mean, in the years following one of the closest elections in American history, probably nearly every American who was eligible to vote in 1960 remembers voting for John F. Kennedy. How is it possible that he could have become such a unifying figure? It seems almost unimaginable today."}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"},{"tag":"Electing a President","category":"Political Participation"}],"uuid":"b8752d68-e96e-410b-9d88-516ba4b8388a"},{"start_time":732,"end_time":754,"annotation":[{"type":"paragraph","children":[{"text":"Yeah, it does, Zachary. I've always appreciated, like your father, as an author, I appreciate the power of words. I do public speaking a lot, and we get how words are enormously powerful in conveying ideas and inspiring people and getting people to coalesce."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"6dbf8aa8-4de6-4499-b0b8-c4dbfc3d1f6d"},{"start_time":754,"end_time":777,"annotation":[{"type":"paragraph","children":[{"text":"There's a wonderful quote from Clement Attlee that I relate in the book, and Attlee was the successor to Winston Churchill, and he's talking about Churchill's rhetorical splendor during the Second World War when it was so vitally important. And he says, words at great moments can be deeds. And Kennedy shows us this."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"6ed1fc9f-7fc2-4d09-a456-e3a4a425939b"},{"start_time":777,"end_time":827,"annotation":[{"type":"paragraph","children":[{"text":"He doesn't accomplish a great deal in the presidency, particularly compared to his successor, Lyndon Johnson, who was a legislative genius and promulgated the Great Society, which fundamentally changed America. But those ideas that Kennedy put forth so artfully, so elegantly in the speeches he gave made us believe in ourselves as a nation, and I think made citizens of the world believe in the United States as a leader, as a beacon of freedom. He goes on this rhetorical hitting streak at a last year of his life that is tantamount to Ted Williams in 1941. It's remarkable, all these speeches back to back to back in different areas that fundamentally change who we are in many respects."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Great Society","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"02f44d54-555c-4914-9e08-8f4a7f15724b"},{"start_time":828,"end_time":844,"annotation":[{"type":"paragraph","children":[{"text":"I'm so glad you brought that up, Mark. It's one of the lasting lessons for me from your book, and the quote from Attlee, which is on page 226, I had not actually seen before, and I'm going to use it now and cite you also, obviously. How does one do that?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"4c36129c-eac9-4221-a33b-b91d61399bdc"},{"start_time":844,"end_time":872,"annotation":[{"type":"paragraph","children":[{"text":"I want to dig a little deeper, and you have so many nuggets in your book about this, because every president, of course, tries to be eloquent. Kennedy was in some sense trying to be Franklin Roosevelt, and every president since Kennedy tries to mimic Kennedy or mimic Reagan. Why is it that some presidents are able to do this and others aren't? And why was Kennedy able to do this, and even his successor, who interestingly comes on stage late in your book, Lyndon Johnson, why was he unable to do this?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"ba0cd435-026e-497a-affc-6509faeba79a"},{"start_time":872,"end_time":908,"annotation":[{"type":"paragraph","children":[{"text":"It's interesting, because at one point there's an interview that Kennedy does with Ben Bradley, who was then the cover of the presidency for Newsweek. They were good friends, and before a dinner party, Bradley starts interviewing John F. Kennedy, and you can hear this interview at the JFK Library, but Kennedy calls himself the antithesis of a politician, and by that he means he's not the kind of baby-kissing, back-slapping, name-knowing politician that his maternal grandfather, Honey Fitz, the very colorful mayor of Boston was."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"How and Why Political Parties Change and Adapt","category":"Political Participation"}],"uuid":"97910355-9951-4303-9892-575ca10a3303"},{"start_time":908,"end_time":944,"annotation":[{"type":"paragraph","children":[{"text":"And yet at the same time, Kennedy concedes that he fits the times, and I think what he was suggesting is that he understood that he could master the medium of television. Great politicians, whether for good or for ill, master the mediums of their age. Jefferson did it with partisan newspapers. Lincoln did it with the written word. He was a wonderful writer and had these memorable speeches, but very few people heard those speeches. You read those speeches in newspapers."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Changing Media","category":"Political Participation"},{"tag":"The Media","category":"Political Participation"},{"tag":"Electing a President","category":"Political Participation"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"dbcdc1f4-267c-4d81-9432-e96926d0f1f6"},{"start_time":944,"end_time":961,"annotation":[{"type":"paragraph","children":[{"text":"He understood the importance of the art of photography, which he used in his successful presidential campaign in 1860. Roosevelt, who you just mentioned, mastered radio, which was the medium of his time, talking to people directly. Kennedy did that with television."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Media","category":"Political Participation"},{"tag":"Electing a President","category":"Political Participation"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"0fb74c9d-6f21-48e7-9219-f0b880591744"},{"start_time":961,"end_time":998,"annotation":[{"type":"paragraph","children":[{"text":"The television age was coming into prominence when Kennedy came into office, but for television, it's likely that Kennedy wouldn't have been chosen as our 35th president. The debates, the first presidential debates in history, were held on television between Kennedy and Nixon, and many of us as presidential nerds can summon those images of a very pasty-faced, five o'clock shadowed Richard Nixon versus this glowing, handsome, leading man type in John F. Kennedy, and that image really mattered."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Changing Media","category":"Political Participation"},{"tag":"Electing a President","category":"Political Participation"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"fd7b68ce-348f-4041-b205-8a00ae7cc533"},{"start_time":998,"end_time":1021,"annotation":[{"type":"paragraph","children":[{"text":"So, good politicians understand the importance of the mediums of their time, and they understand the importance of image. Kennedy got both of those things very vividly. Just in terms of the speeches he gave, Jeremi, let me just give one example, if I may, of why Kennedy was so effective, and it comes in 1963."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Changing Media","category":"Political Participation"},{"tag":"Electing a President","category":"Political Participation"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"19081334-ecb0-4bcd-a0a5-f5febffa3c53"},{"start_time":1021,"end_time":1046,"annotation":[{"type":"paragraph","children":[{"text":"Kennedy had reacted largely to the crisis of civil rights. He wasn't proactive at all. He was trying, in fact, to tamp down the Civil Rights movement because it exposed not only the nation but to the world to the worst of American apartheid at a time when, as I mentioned, we were trying to compete for hearts and minds across the world with the Soviet Union. That made us look bad, like we weren't living up to our ideals as a nation."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The African American Civil Rights Movement (1960s)","category":"The Cold War and Civil Rights (1945-1980)"},{"tag":"The Civil Rights Movement Expands","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"486ae245-82a9-4fc1-b742-63fe101be4b3"},{"start_time":1046,"end_time":1049,"annotation":[{"type":"paragraph","children":[{"text":"You call it disengaged at one point"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"6e9da10c-5ada-470c-bf5c-94699ea0c8fd"},{"start_time":1049,"end_time":1092,"annotation":[{"type":"paragraph","children":[{"text":"Absolutely, Jeremi, and you and I have talked about this, how Kennedy was so reactive on this, but eventually, he sees the crisis brewing in Birmingham where Martin Luther King had brought his campaign, the most segregated city in America. He finally realizes he's got to go on TV to ensure that George Wallace, who is standing in the doorway of the University of Alabama trying to prevent its integration, does not get the headline that night, does not get the lead story on the 6 o'clock news. He is encouraged by his brother Bobby to go and speak to the issue of civil rights on television."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The African American Civil Rights Movement (1960s)","category":"The Cold War and Civil Rights (1945-1980)"},{"tag":"The Civil Rights Movement Expands","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"dc4351ef-a5cb-4810-a7b5-c32f4e257f02"},{"start_time":1092,"end_time":1136,"annotation":[{"type":"paragraph","children":[{"text":"Ted Sorensen, his speechwriter, tells Kennedy he doesn't have enough time, in eight hours, to write a presidential primetime speech, but Bobby encourages his brother to go on anyway and to speak from his heart. This very iconic speech about civil rights is largely extemporaneous from Kennedy, who had the courage to go on national television and speak his mind about the issue of civil rights, and in so, he calls it a moral issue, elevating the cause of civil rights to a moral issue for the first time in our history, and it is a turning point in the struggle for civil rights."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The African American Civil Rights Movement (1960s)","category":"The Cold War and Civil Rights (1945-1980)"},{"tag":"The Civil Rights Movement Expands","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"49c82be8-b767-4044-b874-3e216d3655cf"},{"start_time":1136,"end_time":1146,"annotation":[{"type":"paragraph","children":[{"text":"And as you show, civil rights leaders who had been, let's say, lukewarm on Kennedy, like Martin Luther King, Roy Wilkins, and others, they themselves see it as a turning point at that time."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"},{"tag":"The Civil Rights Movement Expands","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"cd3155f0-347e-4a19-a1f9-3d946c73197b"},{"start_time":1147,"end_time":1153,"annotation":[{"type":"paragraph","children":[{"text":"Uh, as Martin Luther King says, uh, of Kennedy after the speech that white boy just hit it out of the park."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"cec29c43-2eac-4db7-bcd5-34bb4602215d"},{"start_time":1155,"end_time":1199,"annotation":[{"type":"paragraph","children":[{"text":"I wanted to point out also, Mark, that one of the many things I learned from your book is how effective Kennedy's press conferences were as well, which I think is another version of what you're talking about now, his ability, yes, to use the words that Sorensen and other speechwriters, Richard Goodwin, had put together for him, but his ability to own the words and often to extemporize off the cuff and connect with an audience. You say, it's extraordinary, this is around page 60 in the book, that about 18 million people on average saw his press conferences, 90 percent of Americans, 90 percent of Americans watched at least one of his first three, according to a 1961 poll. That's extraordinary, that's the Twitter of its time, isn't it?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"},{"tag":"The Media","category":"Political Participation"},{"tag":"Measuring Public Opinion","category":"American Political Ideologies and Beliefs"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"bf925394-aae9-486a-830f-63a360134947"},{"start_time":1199,"end_time":1251,"annotation":[{"type":"paragraph","children":[{"text":"That's exactly right, and I think the American people were able to see Kennedy in his element, going toe-to-toe with some of these wonderful journalists. Kennedy had been a journalist himself at the close of the Second World War when he left the military, he went and worked for Hearst Newspapers in Europe covering the war, and he had great respect for journalists. That didn't mean he always agreed with what they wrote about him, and it certainly took exception to a lot of what they wrote, but he was so beguiling, and I think the American people could see his facility with language, with the English language, his extensive knowledge of the issues, and frankly, this was the must-see TV of its time in many ways."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"1843eb5e-72ca-43f4-8e1b-c8827d937082"},{"start_time":1251,"end_time":1278,"annotation":[{"type":"paragraph","children":[{"text":"We were just so beguiled, the press included, with this young, elegant, auspicious president. It's interesting, five days after his inauguration, I believe a third of all Americans tuned into that first press conference because we were so entranced by him, and among other things, Jeremi, he had to tell the American people to stop sending letters and telegrams because the West Wing was becoming overwhelmed."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"},{"tag":"American Attitudes About Government and Politics","category":"American Political Ideologies and Beliefs"}],"uuid":"d971da57-8010-4a13-a4cd-bb492a0867ff"},{"start_time":1278,"end_time":1311,"annotation":[{"type":"paragraph","children":[{"text":"I think one of the biggest concerns that a lot of young people like myself have is that maybe the skills today that are required to run for political office, to win the presidency, to campaign so effectively and win so many people over are not the same ones that are best adapted for governments. How did Kennedy's skills as a communicator translate or connect to his skills in government and as a legislator, not as a legislator, but as someone with a legislative agenda?"}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"}],"uuid":"f0f06fdd-f79a-4eb4-9cd6-7051f0c220c1"},{"start_time":1313,"end_time":1340,"annotation":[{"type":"paragraph","children":[{"text":"Well, I think he was able to convey those ideas very effectively and successfully to the American people and to a large extent the world. When Kennedy stands in front of the Berlin Wall and says, Ich bin ein Berliner, I am a Berliner because I'm a citizen of freedom, hence a citizen of Berlin, that makes a marked impression. But I think you're right, Zachary."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"ea4b7f47-24f2-4047-982a-f1ab91692b04"},{"start_time":1340,"end_time":1367,"annotation":[{"type":"paragraph","children":[{"text":"Those are two fundamentally different skills. On the one hand, you have somebody who needs to convey ideas to the American people, to the press, and on the other hand, somebody who has to work behind the scenes to get his agenda done. Your dad mentioned LBJ earlier and why LBJ was not able to effectively communicate as JFK did."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"d1574476-3dab-4306-8cc9-0b9e7ded8b49"},{"start_time":1367,"end_time":1391,"annotation":[{"type":"paragraph","children":[{"text":"I think, and I just want to add to that, Kennedy, we have this word as though it's a brand new concept in 21st century America, authentic. We had other words that were just like that, sincere or genuine, but Kennedy was authentic. He didn't pretend to be anything that he wasn't."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"category":"_uncategorized_","tag":"Democratic Development"}],"uuid":"e270c77e-7a88-4a24-8d14-fbd644367262"},{"start_time":1391,"end_time":1424,"annotation":[{"type":"paragraph","children":[{"text":"He knew he was a child of great wealth. In fact, he gave a press conference where it was expected that he would be running for president. He whipped out of his pocket an imaginary telegram from his father and it read, Dear Jack, don't buy any more votes than necessary. I'll be damned if I'm going to pay for a landslide. He didn't contrive a personality that he thought would fit the American people. He was very much himself."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Electing a President","category":"Political Participation"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"5cd81fbd-9bd5-459f-b03e-cb8ec6cef44f"},{"start_time":1425,"end_time":1460,"annotation":[{"type":"paragraph","children":[{"text":"Lyndon Johnson, on the other hand, while he was incredibly effective behind the scenes, perhaps no one was more effective than him in the 20th century, contrived this ostensibly presidential personality that simply was not authentic. It was disingenuous and it really in effect tamped down the Lyndon Johnson that was so powerful behind the scenes. I think that was part of Kennedy's appeal. He was really the genuine article. He was the real deal and part of that was his authenticism."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"Roles and Powers of the President","category":"Interactions Among Branches of Government"},{"tag":"Presidential Communication","category":"Interactions Among Branches of Government"}],"uuid":"16dd6b2f-18a2-4c35-8247-11d9c6266e39"},{"start_time":1460,"end_time":1468,"annotation":[{"type":"paragraph","children":[{"text":"Mark, that's so well said. I think your book lives up to its title. Your story is a story of policy, of course."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"ea4bb93c-4fb4-4a97-9bfb-3df2a9bcf029"},{"start_time":1468,"end_time":1480,"annotation":[{"type":"paragraph","children":[{"text":"It's a story of an individual. It's a biography. It's an analysis of the presidency, but it is really a story of how Kennedy uses his grace to lead."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"64fc355d-9a0e-4cda-a053-172a44f5a3cb"},{"start_time":1480,"end_time":1493,"annotation":[{"type":"paragraph","children":[{"text":"Of course, it's the oldest story in the world that the great leaders, whatever that means to be a great leader, that they have grace. Franklin Roosevelt had a certain grace about him. I think you capture that."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"496af4d4-4068-4a85-b513-2da04c1db987"},{"start_time":1493,"end_time":1512,"annotation":[{"type":"paragraph","children":[{"text":"You describe that as well as anyone I've read on this. I wonder, though, how then you think about that in light of many of the other things you include in the book as the honest historian you are that run against this. I mean, the test of any book is does it capture the complexity of a life and yours certainly does."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"318a5de8-4098-48e0-b74b-de24be6467a2"},{"start_time":1513,"end_time":1543,"annotation":[{"type":"paragraph","children":[{"text":"In particular, you very honestly and in great detail talk about Kennedy's affairs and it's hard to have a conversation about Kennedy today without talking about that, particularly the story of Mimi Beardsley, which we only learned about, I guess, a decade or two ago, this 19-year-old intern who I think it's fair to say is sexually exploited by the president. Yet there's the image, of course, of Camelot and Kennedy and Jackie and the children. You're also very clear that Kennedy was not the most engaged father."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"90fe549b-87a0-4491-be86-a441abd6f8ed"},{"start_time":1543,"end_time":1556,"annotation":[{"type":"paragraph","children":[{"text":"This is not a book on that. Kennedy is not a model of child rearing. I'm just curious how you think about this. All lives are contradictions in a way. How do you think about this in relationship to the grace that you also describe?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"c94dd7bf-2762-4deb-a1fd-26f883ef1eb7"},{"start_time":1556,"end_time":1583,"annotation":[{"type":"paragraph","children":[{"text":"Yeah, it's a fair question, Jeremi, and I had to wrestle with that too, as you do with any biography. Kennedy stands on feet of clay at times and shows flashes of greatness at others, and I think that his great moral failing is his womanizing. That said, I'm certainly not rationalizing womanizing, but I remember talking to Gerald Ford years ago and he was talking about Washington in that age."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"11c5719c-eee2-450e-814f-8198d9482c26"},{"start_time":1583,"end_time":1607,"annotation":[{"type":"paragraph","children":[{"text":"He said that it was quite common. In fact, it was the general rule that a lawmaker on Capitol Hill had affairs, illicit or otherwise. Some were very open. Gerald Ford certainly did not. I think he was faithful to his wife. They had a very close relationship, but most of his contemporaries, most of his peers did."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"bfd1bccc-67f9-4dec-b42b-48ba494d024f"},{"start_time":1607,"end_time":1631,"annotation":[{"type":"paragraph","children":[{"text":"Kennedy was certainly no exception. In the testosterone-filled Kennedy household, it was almost a way of keeping score, a way of competing with his father and his brothers, and to some degree, so you can chalk it up to being part of the zeitgeist. By the same token, there is that relationship with Mimi Beardsley that you referenced very astutely."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"612fcf79-2973-4816-ab66-bb180aaaf96d"},{"start_time":1631,"end_time":1680,"annotation":[{"type":"paragraph","children":[{"text":"You just can't get over that. He not only exploits her, he really objectifies her. He makes her almost this concubine, and in fact, at one point commands her to perform a sexual act on a friend in aid. That just can't be chalked up to the zeitgeist. That is just a deep, deep personal flaw, and it's really hard to get around. By the same token, you see Kennedy in leadership and in these pivotal moments in the presidency, and as you suggested, Jeremi, he does show a certain grace that helps us to circumvent the crises that he was laden with during the course of his presidency."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"d139a5ab-82f0-444e-87fd-cef23eabe32a"},{"start_time":1680,"end_time":1698,"annotation":[{"type":"paragraph","children":[{"text":"Right, and you certainly show that very well, in a really well-described few chapters, I think, on the Cuban Missile Crisis, and I want readers to read the book. I don't want us to share all that with them. I want them to buy the book to read that, because I think the Cuban Missile Crisis, as you say, is probably the most significant Cold War crisis."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"875a4eb5-fa7a-4d4e-83e9-ee92165baad9"},{"start_time":1698,"end_time":1720,"annotation":[{"type":"paragraph","children":[{"text":"I'd like us to close, Mark, on the natural place to close, the assassination, and not so much what happens. I think everyone knows the story, but more how we should think about it today. Is it really a turning point in our history, and how do you look upon it?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"50c0c370-38d6-4119-989b-f70589a38ecc"},{"start_time":1720,"end_time":1740,"annotation":[{"type":"paragraph","children":[{"text":"It's one of the things I think you do that's very new in this book. You're looking upon that assassination now, not just about 50 years hence, but also from the perspective of what's happened in the last decade or two, to the nature of American democracy. How do you look upon that moment right now?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"67fa7177-9e02-4efb-b098-dfa449436b75"},{"start_time":1741,"end_time":1768,"annotation":[{"type":"paragraph","children":[{"text":"It's a great tragedy. We have seen this president through almost three years of, again, this incredibly consequential time in our history, and he is showing tremendous promise. Kennedy is cut down, I'm going to use Zachary's words here, by a bullet flying unimagined when he is in his prime."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"11a13ae2-bb25-44c4-80b8-0db5a3aaf8c0"},{"start_time":1768,"end_time":1786,"annotation":[{"type":"paragraph","children":[{"text":"He's 46 years of age. He's gone through perhaps the most dangerous hour of humankind with the Cuban Missile Crisis, and stands on the world at that point unparalleled. There is nobody who has the stature of John Fitzgerald Kennedy when he is killed in Dallas on November 22nd, 1963."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"ecce3d7d-9993-4116-ba2f-eb25edda17ec"},{"start_time":1786,"end_time":1814,"annotation":[{"type":"paragraph","children":[{"text":"I think there are myths that spring up about Kennedy partly because he's martyred, Jeremi, that get in the way of remembering Kennedy, perhaps as we should. We imagine what Kennedy would've done had he faced Vietnam or civil rights or other things. And I think my guess is there would've been travails that affected Kennedy that would've diminished our view of him in time."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"25ad8df1-fe8e-408f-83c0-48a55cb1dcc6"},{"start_time":1815,"end_time":1828,"annotation":[{"type":"paragraph","children":[{"text":"There were these daunting crises that he would've faced. And we can think of Kennedy and what he would've done and imagine the very best of outcomes, but by no means would Kennedy have necessarily been able to deliver them."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"225372f7-0f9f-4b2d-b536-beab4e291606"},{"start_time":1830,"end_time":1839,"annotation":[{"type":"paragraph","children":[{"text":"I think in, and you were alluding to this earlier, in so many ways, Kennedy is also a symbol of what it is to be free."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"b5d0f961-0cd2-4447-8c58-e86accf33f62"},{"start_time":1840,"end_time":1862,"annotation":[{"type":"paragraph","children":[{"text":"Because of the, soaring rhetoric of his administration, including the iconic addresses he makes at the foot of the Berlin Wall and American University and, at his inauguration, we think of him in some ways as symbolizing what it is to be American and what American democracy means to the world."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"3e2689b0-010f-42d2-9ed7-e9cc60c87972"},{"start_time":1863,"end_time":1879,"annotation":[{"type":"paragraph","children":[{"text":"I think there's a lot to that. And, our final question, Mark, and it's the one we always ask, and I know it's one you think about deeply. What should we, what should young listeners in particular, take from Kennedy's life? What are the lessons for leadership today?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"4eb76fd6-74fb-4c64-886c-7103afbe11dd"},{"start_time":1880,"end_time":1898,"annotation":[{"type":"paragraph","children":[{"text":"You know, I think we look at the, what a perilous state democracy is in right now, I know that this is what this podcast is ultimately about, Jeremi, and we understand its fragility now more than any time in at least a generation."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"d6e42021-2bc9-4793-beb2-db5ea5dd9687"},{"start_time":1899,"end_time":1917,"annotation":[{"type":"paragraph","children":[{"text":"But there were existential crises that democracy was going through in Kennedy's era, as well as again, we were at the height at that time of the Cold War and we saw Soviet tyranny, and to a large extent Chinese tyranny, posing a threat on the world stage."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"},{"tag":"The Cold War from 1945-1980","category":"The Cold War and Civil Rights (1945-1980)"}],"uuid":"3d13451a-3a5f-4fe6-81c3-24a87ff0f0fd"},{"start_time":1919,"end_time":1939,"annotation":[{"type":"paragraph","children":[{"text":"I think that this is nothing new and we can get through it if we resolve to make this country as strong as possible. And the one thing I would urge young people in particular to do is get involved in the electoral process. Jeremi, I mean, you're married to an elected official, you know how important this is."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"8732ac3c-9d3a-4e56-9929-a9fd868d5eae"},{"start_time":1941,"end_time":1962,"annotation":[{"type":"paragraph","children":[{"text":"I would urge them to certainly to vote, but also to get to, to, volunteer at the polls, to volunteer on campaigns, to get educated on the issues. There are other things you, we can do to strengthen our democracy, but there's nothing more important than voting the right people into office."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"22befdf6-99f1-4811-8d38-801f8d873f27"},{"start_time":1963,"end_time":1980,"annotation":[{"type":"paragraph","children":[{"text":"Absolutely right, and it's one of the central messages of our podcast, the importance of participatory democracy and that means getting involved in all ways that one can, Zachary is Mark's description of Kennedy and this discussion does it open avenues for young people, you think?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"204f8232-a061-4db5-830b-92c7a5d51179"},{"start_time":1981,"end_time":2010,"annotation":[{"type":"paragraph","children":[{"text":"I think so. And I think what's powerful about his analysis is that. It's very much aware of Kennedy's flaws. And I think we have to remember when we look back on our history, that it is not the story of a few perfect moments we've never managed to achieve again, but of a number of flawed and yet, and yet very successful, hopeful moments in our history. And we have to be able to learn from both the enormous achievements of those moments, but also also the failings"}]}],"tags":[{"category":"Speaker","tag":"Zachary Suri"}],"uuid":"6e5572d2-d0cb-42a4-b9f4-115fe0f6574a"},{"start_time":2011,"end_time":2016,"annotation":[{"type":"paragraph","children":[{"text":"I think, Mark that Zachary has given the perfect answer for why people should read your book. What do you think?"}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"5a657b7b-2cf8-4b8e-90a5-83aaa9e80b35"},{"start_time":2017,"end_time":2023,"annotation":[{"type":"paragraph","children":[{"text":"Zachary I owe you big time, by the way, I think you should run for office, but that's a whole separate conversation."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"613192dd-18dd-42e1-9030-ec18711c17bc"},{"start_time":2024,"end_time":2044,"annotation":[{"type":"paragraph","children":[{"text":"We have that conversation quite often. And our listeners often tell me that too. Mark, thank you so much for joining us and for writing this book, I wanna remind our listeners, it's Incomparable Grace by Mark Updegrove, and it's a fantastic book. It's a thoughtful and deep read, but also a quick read."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"01b81100-784d-4a69-b52a-0269f00a7314"},{"start_time":2044,"end_time":2057,"annotation":[{"type":"paragraph","children":[{"text":"And I encourage you to, and a quick read in the best sense in that it's a book you don't put down and you begin it, in New York City and you land in Los Angeles and you've finished it, which is the mark of a good book in my mind. Mark. Congratulations."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"7fb4be4a-f47f-44be-a21d-3ffcc5150460"},{"start_time":2057,"end_time":2061,"annotation":[{"type":"paragraph","children":[{"text":"Jeremi Zachary. Thanks so much. It's been a delightful conversation."}]}],"tags":[{"category":"Speaker","tag":"Mark Updegrove"}],"uuid":"bba520ea-52f3-43cd-830e-ef49ce21be69"},{"start_time":2061,"end_time":2070,"annotation":[{"type":"paragraph","children":[{"text":"Thank you, Zachary for your poem, and thank you most of all, to our loyal listeners for joining us for this week's episode of This Is Democracy."}]}],"tags":[{"category":"Speaker","tag":"Jeremi Suri"}],"uuid":"b7a96556-1ec0-4245-969e-9d82b280b591"},{"start_time":2070,"end_time":2098,"annotation":[{"type":"paragraph","children":[{"text":"This podcast is produced by the Liberal Arts LAITS Development Studio and the College of Liberal Arts at the University of Texas at Austin. The music in this episode was written and recorded by Harris Codini. Stay tuned for a new episode every week. You can find This Is Democracy on Apple Podcasts, Spotify, and Stitcher. See you next time."}]}],"tags":[{"tag":"Outro","category":"Framing Elements"}],"uuid":"91f49b3b-ea6a-4097-a511-26106e68a665"}],"set":"Default","event_id":"4ced4022-cb61-48e4-9136-1cccbc151d9c","source_id":"6724ba25-f336-4ba9-a596-a20a3c189353"}
+{
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 26,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is democracy, a podcast about the people of the United States, a podcast about citizenship, about engaging with politics and the world around you. A podcast about educating yourself on today's important issues and how to have a voice in what happens next."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Intro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "d4f4d0ab-81ee-4972-bfd1-cff4f7d87bbb"
+    },
+    {
+      "start_time": 26,
+      "end_time": 51,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Welcome to our new episode of This Is Democracy. Today we are talking with a great author, good friend, and really outstanding thinker about a topic that we all confront every day. What is good leadership? How do we understand what it means to be an effective leader, as well as a persuasive and ethical?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "8e76db56-be6a-48af-bced-700b16acfc03"
+    },
+    {
+      "start_time": 51,
+      "end_time": 92,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In the world of social media, the world of flaming the world of difficult, difficult issues and difficult opposition to getting anything done. Our guest, Mark Updegrove, has written a number of books on presidential leadership. And his most recent book is really an excellent, elegant study of John F. Kennedy and uses John F. Kennedy in many ways as a window into the possibilities and the limits of leadership in our world. It's a book. I hope you all will pick up and read. It's an eminently readable and deeply researched book. It's called Incomparable Grace: JFK in the Presidency. Mark, thank you for joining us."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "96f632d3-f742-480c-8992-fdd5336b29bf"
+    },
+    {
+      "start_time": 92,
+      "end_time": 95,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Always a pleasure, Jeremi. Good to hear your voice after so long."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "73399538-eb75-46df-aaaa-39e18146d570"
+    },
+    {
+      "start_time": 95,
+      "end_time": 111,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It is nice to be able to have a conversation. Mark is a presidential historian. He's the author, as I said, of five books on the presidency; he's also interviewed, I believe, just about every living president, except for Donald Trump. Is that correct Mark?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "f1d3b4e6-14fe-45e7-b241-dbc5257bd05a"
+    },
+    {
+      "start_time": 111,
+      "end_time": 115,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's that's correct. Accept the guy down to Mar A Lago."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "948d6ca2-f79d-427b-b4c5-77a265430b02"
+    },
+    {
+      "start_time": 115,
+      "end_time": 116,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Whoever that is."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "187a994d-b94f-4556-880d-ace2d80aa13e"
+    },
+    {
+      "start_time": 116,
+      "end_time": 117,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Whoever that is."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "3e02c8f3-c2f4-40ab-a8e0-c0c4dcf33424"
+    },
+    {
+      "start_time": 117,
+      "end_time": 132,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mark serves now as the president and CEO of the Lyndon B. Johnson Foundation, I get to consider him a neighbor. We don't see each other often enough. And, before that, he was the director of the LBJ Presidential Library."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "766d4910-7a4a-4058-887c-a40476337ed0"
+    },
+    {
+      "start_time": 132,
+      "end_time": 149,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mark is also a presidential historian on ABC News. And, earlier in his career, among other things, he was a publisher of Newsweek. And if you read his newest book, you'll find out that he had a very close relationship with Hugh Sidey, who was the, I guess, the editor of Time Magazine. Is that correct, Mark?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d779aa7b-7b64-4f39-ae7a-48e2b2ab1601"
+    },
+    {
+      "start_time": 149,
+      "end_time": 167,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He was, you know, he was the Washington bureau chief. Jeremi, but it was such an out, it had such an outsized power. He might as well have been the editor of Time Magazine as John Kennedy, knew as so many other presidents that he just had an incredibly important vantage point on the presidency."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "f1705234-81bc-4c4b-bc7e-aab97d8247bb"
+    },
+    {
+      "start_time": 167,
+      "end_time": 176,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "As a consequence, those presidents really looked to his column in so many ways to see how they were doing."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "1b1b4a39-16b9-4491-94c3-d67ea9f5d8bb"
+    },
+    {
+      "start_time": 176,
+      "end_time": 194,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, for those of you who buy and read Mark's book, there's some wonderful insights from Hughes Sidey, that Mark shares as well as insights from Scotty Reston, and many other journalists of the time. Before we get into our discussion with Mark, we have, of course, Zachary's scene sitting poem."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "faaa16c4-c7f8-4ea2-9130-159e12dbf952"
+    },
+    {
+      "start_time": 194,
+      "end_time": 197,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What is today's title Zachary?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "d790585a-96e1-4e74-9a46-63cecccaa434"
+    },
+    {
+      "start_time": 197,
+      "end_time": 198,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Never Again the Same."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "aeed4059-28cb-4d62-96ce-8e37c7b42f2a"
+    },
+    {
+      "start_time": 198,
+      "end_time": 200,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Let's hear it."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b7c25300-594e-48a4-91a0-04affee97645"
+    },
+    {
+      "start_time": 200,
+      "end_time": 224,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Never Again the Same. Let's hear it. Sometimes there are words when whispered they are meaningless, but they mean the world when you shout them in the shadow of a wall or on a football field under a hot sun which obscures the moon. Sometimes there are places when you see them on a map they seem hollow, a couple of old municipal buildings and a square in the town."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "dec42d95-0843-4d11-9b29-cdb73dd40991"
+    },
+    {
+      "start_time": 224,
+      "end_time": 250,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But you can see in the video recorded hazy from across the lawn how this was once for a few moments the center of the world. Sometimes there are moments when described to you they are meaningless, they seem so abstract, so absurd, unexplainable, a bullet flying unimagined. But you would have had to be there, had to have seen the way she held him as he was dying."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "891d196d-0d16-4e9a-acd9-439fac0aa873"
+    },
+    {
+      "start_time": 250,
+      "end_time": 272,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "What would we give not to remember how it really was, to stay in that imagined moment when we all cried at the same time, to stay forever remembering the promise that was never fulfilled, the hope that was never realized, words and places and moments that never really were and would never again be the same."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "12336a5e-7ee2-485b-98c2-26e2923be0f3"
+    },
+    {
+      "start_time": 272,
+      "end_time": 274,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I love it. Zachary, what is your poem about?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "1bbde6b8-95a2-4042-ac74-743a5f881d20"
+    },
+    {
+      "start_time": 274,
+      "end_time": 294,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "My poem is about the huge mark that John F. Kennedy, his presidency, his assassination left on the American psyche, but also the ways in which he and his family have sort of become mythologized. And we remember them in hindsight perhaps differently than we experience them as a country."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "ad7b578d-8e47-4726-8d40-533b65abdb88"
+    },
+    {
+      "start_time": 294,
+      "end_time": 308,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think that's such a wonderful opening mark to discussing your fantastic book. Why did you write this book on John Kennedy? So many other books have been written. What did you have to say that others haven't said?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "df2676a9-9115-49c5-9cd9-416921fa5868"
+    },
+    {
+      "start_time": 308,
+      "end_time": 334,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, first of all, Zachary, what a magnificent poem. And we'll come back to this, I'm sure, Jeremi, but just that phrase, a bullet flying unimagined, is just an incredible way of depicting the unimaginable assassination of John F. Kennedy when it occurred in 1963. But to answer your very good question, Jeremi, yeah, there's an old adage, write the book you want to read."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "fe3a6e28-eb2a-4883-844e-51a731f446bf"
+    },
+    {
+      "start_time": 334,
+      "end_time": 356,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I had read a lot of books about John F. Kennedy, some voluminous and very comprehensive, but not the book about Kennedy that I really wanted to read. And he is such a fascinating and enigmatic subject and led us through such consequential, turbulent times, triumphant in many ways, tragic in others."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "4ded623b-2d08-4fe7-a0cf-1bb66f8e4dbd"
+    },
+    {
+      "start_time": 356,
+      "end_time": 383,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I wanted to give the reader a sense of that, sort of this cinematic glimpse of Kennedy and all that he's dealing with on any given day, internationally and domestically. I wanted the readers to feel those vicissitudes. And I hoped I achieved it with a brisk, but dramatic take on the two years and 10 months that John F. Kennedy spent in the White House."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "25716921-c661-47b3-8700-deceb3697f16"
+    },
+    {
+      "start_time": 383,
+      "end_time": 414,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, you absolutely succeeded, at least for this reader, in both of the things you just mentioned. It's a brisk read, as you said, but it's also a moving, cinematic, but more than cinematic, rueful and thoughtful account of his life. You open with one of the low points of his presidency, which might surprise a lot of readers, the Vienna Summit of 1961, when in a certain way, the leader of the Soviet Union embarrasses this young president. Why did you start there?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "d01e73d8-d4ee-4a40-97f0-2e3c76e306fe"
+    },
+    {
+      "start_time": 414,
+      "end_time": 444,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because you mentioned Scotty Reston, who was the renowned columnist on the presidency for the New York Times. After this two-day summit that happened in early June of 1961, Kennedy, as you said, has just been ravaged by Nikita Khrushchev through these two grueling days, where Khrushchev is just constantly nipping at his heels and getting the better of Kennedy. Kennedy knows he's been bested."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "218e59a5-bda4-4fe6-bf0c-ffda89de1616"
+    },
+    {
+      "start_time": 444,
+      "end_time": 470,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He talked about the great chess match of leadership, and he knew he was outmatched by Khrushchev during those two vital days, and knows that Khrushchev leaves that summit emboldened, thinking that Kennedy was, in Khrushchev's words, too intelligent and too weak. By too intelligent, he means he's book smart, but he's not street smart. I can exploit this guy, Khrushchev thinks, coming out of this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "66b23535-d0ca-4a5e-93d0-0f79068a640a"
+    },
+    {
+      "start_time": 470,
+      "end_time": 508,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Kennedy knows this. He goes back to the American embassy in Vienna and talks off the record to Scotty Reston, and he admits to Reston that he has been savaged by Khrushchev. He realizes until Khrushchev doesn't respect him that there could be a crisis that emerges out of Khrushchev's deep confidence that he can outmaneuver Kennedy. That becomes this crucible in Kennedy's leadership. He knows he needs to show Khrushchev that he is a strong leader, or Khrushchev will move to exploit him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "72612779-f345-4556-be79-cbc9c381c6e8"
+    },
+    {
+      "start_time": 509,
+      "end_time": 542,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In your vivid description of this, and it really is vivid, and you bring out Kennedy's words, you bring out his emotions, it does resonate with, I think, the central challenge of contemporary leadership, what President Biden must live with every day, which is the sense that you're in the most powerful office in the world, but you have almost unceasing opposition from external actors of Vladimir Putin or Nikita Khrushchev, internal actors, in Kennedy's case, the military that doesn't trust him."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "3e52e1c9-b17f-4180-a20f-db99180cbf3a"
+    },
+    {
+      "start_time": 542,
+      "end_time": 563,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You're really detailed in your description, Mark, also in former President Eisenhower and others who really don't think this man is up to the job, this man who barely wins the presidency in the closest election, as you say, in the 20th century. How does Kennedy deal with that? How does he move forward in this almost unwinnable situation?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "0cca598a-7235-46b7-9705-0c8ac6069153"
+    },
+    {
+      "start_time": 563,
+      "end_time": 611,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, you've written about this, Jeremi, you talked about the challenges of modern presidential leadership in the impossible presidency. It's a really difficult task. Kennedy, as you said, comes into the presidency with this very narrow victory, the narrowest of the 20th century, 118,000 votes to the difference between a President John F. Kennedy or a President Nixon in 1961, and yet he moves very quickly to get the American people rallying around him, partly through his iconic inauguration speech, which is so indelible, in which he says, ask not what your country can do for you, ask what you can do for your country, which instantly becomes this eternal expression of the American ideal, thinking about something greater than ourselves."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Society in Transition",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "American Attitudes About Government and Politics",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        }
+      ],
+      "uuid": "5364775c-1147-4424-927a-3881a4729537"
+    },
+    {
+      "start_time": 611,
+      "end_time": 641,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But while he had the country rallied around him, he quickly stumbled with the Bay of Pigs and the failed incursion of Cuba as we tried to oust Fidel Castro from leadership. And yet, and this really says something, Jeremi, and yet in that desperate hour in his presidency, so soon into a very auspicious run in the White House, he sees his approval rating at 83%. This is after the Bay of Pigs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "4024eeb7-ad9d-4e6e-b454-d3aaa377ce73"
+    },
+    {
+      "start_time": 641,
+      "end_time": 656,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Only 5% of the American public disapprove of his job performance. And it shows an America far more unified than today. I mean, how different is that than today when so many people are rooting against Joe Biden as our president?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "abe9ba23-ffc1-4b05-8abf-391d94769d55"
+    },
+    {
+      "start_time": 656,
+      "end_time": 699,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But we also realize that it was so important to have a strong leader at a time when the Soviet Union was vying for hearts and minds across the world and trying to dominate much of the world landscape. That was the central crisis of the age. In that moment, Jeremi, and then at that desperate moment in his presidency, I think Kennedy shows to some degree his character. He's humble. He takes accountability. As he says in a press conference, success has many fathers, but failure is an orphan. But at the end of the day, the buck stops with me, as Truman might have said. He took responsibility and vowed to the American people to do better. And he does."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "e113c822-2ea9-4071-97f1-53fb3a5d49b3"
+    },
+    {
+      "start_time": 700,
+      "end_time": 712,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He learns from that very important lessons that help him to circumvent the challenges in his most desperate hour in the presidency, which would come the year after with the Cuban Missile Crisis."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "79ded182-cdeb-488b-bf8e-1cf96c49097f"
+    },
+    {
+      "start_time": 712,
+      "end_time": 732,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Why do you think Kennedy was able to become such a unifying figure? I mean, in the years following one of the closest elections in American history, probably nearly every American who was eligible to vote in 1960 remembers voting for John F. Kennedy. How is it possible that he could have become such a unifying figure? It seems almost unimaginable today."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        }
+      ],
+      "uuid": "b8752d68-e96e-410b-9d88-516ba4b8388a"
+    },
+    {
+      "start_time": 732,
+      "end_time": 754,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, it does, Zachary. I've always appreciated, like your father, as an author, I appreciate the power of words. I do public speaking a lot, and we get how words are enormously powerful in conveying ideas and inspiring people and getting people to coalesce."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "6dbf8aa8-4de6-4499-b0b8-c4dbfc3d1f6d"
+    },
+    {
+      "start_time": 754,
+      "end_time": 777,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There's a wonderful quote from Clement Attlee that I relate in the book, and Attlee was the successor to Winston Churchill, and he's talking about Churchill's rhetorical splendor during the Second World War when it was so vitally important. And he says, words at great moments can be deeds. And Kennedy shows us this."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "6ed1fc9f-7fc2-4d09-a456-e3a4a425939b"
+    },
+    {
+      "start_time": 777,
+      "end_time": 827,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He doesn't accomplish a great deal in the presidency, particularly compared to his successor, Lyndon Johnson, who was a legislative genius and promulgated the Great Society, which fundamentally changed America. But those ideas that Kennedy put forth so artfully, so elegantly in the speeches he gave made us believe in ourselves as a nation, and I think made citizens of the world believe in the United States as a leader, as a beacon of freedom. He goes on this rhetorical hitting streak at a last year of his life that is tantamount to Ted Williams in 1941. It's remarkable, all these speeches back to back to back in different areas that fundamentally change who we are in many respects."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Great Society",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "02f44d54-555c-4914-9e08-8f4a7f15724b"
+    },
+    {
+      "start_time": 828,
+      "end_time": 844,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'm so glad you brought that up, Mark. It's one of the lasting lessons for me from your book, and the quote from Attlee, which is on page 226, I had not actually seen before, and I'm going to use it now and cite you also, obviously. How does one do that?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4c36129c-eac9-4221-a33b-b91d61399bdc"
+    },
+    {
+      "start_time": 844,
+      "end_time": 872,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I want to dig a little deeper, and you have so many nuggets in your book about this, because every president, of course, tries to be eloquent. Kennedy was in some sense trying to be Franklin Roosevelt, and every president since Kennedy tries to mimic Kennedy or mimic Reagan. Why is it that some presidents are able to do this and others aren't? And why was Kennedy able to do this, and even his successor, who interestingly comes on stage late in your book, Lyndon Johnson, why was he unable to do this?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ba0cd435-026e-497a-affc-6509faeba79a"
+    },
+    {
+      "start_time": 872,
+      "end_time": 908,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's interesting, because at one point there's an interview that Kennedy does with Ben Bradley, who was then the cover of the presidency for Newsweek. They were good friends, and before a dinner party, Bradley starts interviewing John F. Kennedy, and you can hear this interview at the JFK Library, but Kennedy calls himself the antithesis of a politician, and by that he means he's not the kind of baby-kissing, back-slapping, name-knowing politician that his maternal grandfather, Honey Fitz, the very colorful mayor of Boston was."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "How and Why Political Parties Change and Adapt",
+          "category": "Political Participation"
+        }
+      ],
+      "uuid": "97910355-9951-4303-9892-575ca10a3303"
+    },
+    {
+      "start_time": 908,
+      "end_time": 944,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And yet at the same time, Kennedy concedes that he fits the times, and I think what he was suggesting is that he understood that he could master the medium of television. Great politicians, whether for good or for ill, master the mediums of their age. Jefferson did it with partisan newspapers. Lincoln did it with the written word. He was a wonderful writer and had these memorable speeches, but very few people heard those speeches. You read those speeches in newspapers."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Changing Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "The Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "dbcdc1f4-267c-4d81-9432-e96926d0f1f6"
+    },
+    {
+      "start_time": 944,
+      "end_time": 961,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He understood the importance of the art of photography, which he used in his successful presidential campaign in 1860. Roosevelt, who you just mentioned, mastered radio, which was the medium of his time, talking to people directly. Kennedy did that with television."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "0fb74c9d-6f21-48e7-9219-f0b880591744"
+    },
+    {
+      "start_time": 961,
+      "end_time": 998,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The television age was coming into prominence when Kennedy came into office, but for television, it's likely that Kennedy wouldn't have been chosen as our 35th president. The debates, the first presidential debates in history, were held on television between Kennedy and Nixon, and many of us as presidential nerds can summon those images of a very pasty-faced, five o'clock shadowed Richard Nixon versus this glowing, handsome, leading man type in John F. Kennedy, and that image really mattered."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Changing Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "fd7b68ce-348f-4041-b205-8a00ae7cc533"
+    },
+    {
+      "start_time": 998,
+      "end_time": 1021,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "So, good politicians understand the importance of the mediums of their time, and they understand the importance of image. Kennedy got both of those things very vividly. Just in terms of the speeches he gave, Jeremi, let me just give one example, if I may, of why Kennedy was so effective, and it comes in 1963."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Changing Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "19081334-ecb0-4bcd-a0a5-f5febffa3c53"
+    },
+    {
+      "start_time": 1021,
+      "end_time": 1046,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Kennedy had reacted largely to the crisis of civil rights. He wasn't proactive at all. He was trying, in fact, to tamp down the Civil Rights movement because it exposed not only the nation but to the world to the worst of American apartheid at a time when, as I mentioned, we were trying to compete for hearts and minds across the world with the Soviet Union. That made us look bad, like we weren't living up to our ideals as a nation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Civil Rights Movement Expands",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "486ae245-82a9-4fc1-b742-63fe101be4b3"
+    },
+    {
+      "start_time": 1046,
+      "end_time": 1049,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You call it disengaged at one point"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "6e9da10c-5ada-470c-bf5c-94699ea0c8fd"
+    },
+    {
+      "start_time": 1049,
+      "end_time": 1092,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Absolutely, Jeremi, and you and I have talked about this, how Kennedy was so reactive on this, but eventually, he sees the crisis brewing in Birmingham where Martin Luther King had brought his campaign, the most segregated city in America. He finally realizes he's got to go on TV to ensure that George Wallace, who is standing in the doorway of the University of Alabama trying to prevent its integration, does not get the headline that night, does not get the lead story on the 6 o'clock news. He is encouraged by his brother Bobby to go and speak to the issue of civil rights on television."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Civil Rights Movement Expands",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "dc4351ef-a5cb-4810-a7b5-c32f4e257f02"
+    },
+    {
+      "start_time": 1092,
+      "end_time": 1136,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ted Sorensen, his speechwriter, tells Kennedy he doesn't have enough time, in eight hours, to write a presidential primetime speech, but Bobby encourages his brother to go on anyway and to speak from his heart. This very iconic speech about civil rights is largely extemporaneous from Kennedy, who had the courage to go on national television and speak his mind about the issue of civil rights, and in so, he calls it a moral issue, elevating the cause of civil rights to a moral issue for the first time in our history, and it is a turning point in the struggle for civil rights."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The African American Civil Rights Movement (1960s)",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        },
+        {
+          "tag": "The Civil Rights Movement Expands",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "49c82be8-b767-4044-b874-3e216d3655cf"
+    },
+    {
+      "start_time": 1136,
+      "end_time": 1146,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And as you show, civil rights leaders who had been, let's say, lukewarm on Kennedy, like Martin Luther King, Roy Wilkins, and others, they themselves see it as a turning point at that time."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "tag": "The Civil Rights Movement Expands",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "cd3155f0-347e-4a19-a1f9-3d946c73197b"
+    },
+    {
+      "start_time": 1147,
+      "end_time": 1153,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Uh, as Martin Luther King says, uh, of Kennedy after the speech that white boy just hit it out of the park."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "cec29c43-2eac-4db7-bcd5-34bb4602215d"
+    },
+    {
+      "start_time": 1155,
+      "end_time": 1199,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I wanted to point out also, Mark, that one of the many things I learned from your book is how effective Kennedy's press conferences were as well, which I think is another version of what you're talking about now, his ability, yes, to use the words that Sorensen and other speechwriters, Richard Goodwin, had put together for him, but his ability to own the words and often to extemporize off the cuff and connect with an audience. You say, it's extraordinary, this is around page 60 in the book, that about 18 million people on average saw his press conferences, 90 percent of Americans, 90 percent of Americans watched at least one of his first three, according to a 1961 poll. That's extraordinary, that's the Twitter of its time, isn't it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "tag": "The Media",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Measuring Public Opinion",
+          "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "bf925394-aae9-486a-830f-63a360134947"
+    },
+    {
+      "start_time": 1199,
+      "end_time": 1251,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "That's exactly right, and I think the American people were able to see Kennedy in his element, going toe-to-toe with some of these wonderful journalists. Kennedy had been a journalist himself at the close of the Second World War when he left the military, he went and worked for Hearst Newspapers in Europe covering the war, and he had great respect for journalists. That didn't mean he always agreed with what they wrote about him, and it certainly took exception to a lot of what they wrote, but he was so beguiling, and I think the American people could see his facility with language, with the English language, his extensive knowledge of the issues, and frankly, this was the must-see TV of its time in many ways."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "1843eb5e-72ca-43f4-8e1b-c8827d937082"
+    },
+    {
+      "start_time": 1251,
+      "end_time": 1278,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We were just so beguiled, the press included, with this young, elegant, auspicious president. It's interesting, five days after his inauguration, I believe a third of all Americans tuned into that first press conference because we were so entranced by him, and among other things, Jeremi, he had to tell the American people to stop sending letters and telegrams because the West Wing was becoming overwhelmed."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "American Attitudes About Government and Politics",
+          "category": "American Political Ideologies and Beliefs"
+        }
+      ],
+      "uuid": "d971da57-8010-4a13-a4cd-bb492a0867ff"
+    },
+    {
+      "start_time": 1278,
+      "end_time": 1311,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think one of the biggest concerns that a lot of young people like myself have is that maybe the skills today that are required to run for political office, to win the presidency, to campaign so effectively and win so many people over are not the same ones that are best adapted for governments. How did Kennedy's skills as a communicator translate or connect to his skills in government and as a legislator, not as a legislator, but as someone with a legislative agenda?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "f0f06fdd-f79a-4eb4-9cd6-7051f0c220c1"
+    },
+    {
+      "start_time": 1313,
+      "end_time": 1340,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Well, I think he was able to convey those ideas very effectively and successfully to the American people and to a large extent the world. When Kennedy stands in front of the Berlin Wall and says, Ich bin ein Berliner, I am a Berliner because I'm a citizen of freedom, hence a citizen of Berlin, that makes a marked impression. But I think you're right, Zachary."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "ea4b7f47-24f2-4047-982a-f1ab91692b04"
+    },
+    {
+      "start_time": 1340,
+      "end_time": 1367,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Those are two fundamentally different skills. On the one hand, you have somebody who needs to convey ideas to the American people, to the press, and on the other hand, somebody who has to work behind the scenes to get his agenda done. Your dad mentioned LBJ earlier and why LBJ was not able to effectively communicate as JFK did."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "d1574476-3dab-4306-8cc9-0b9e7ded8b49"
+    },
+    {
+      "start_time": 1367,
+      "end_time": 1391,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think, and I just want to add to that, Kennedy, we have this word as though it's a brand new concept in 21st century America, authentic. We had other words that were just like that, sincere or genuine, but Kennedy was authentic. He didn't pretend to be anything that he wasn't."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Democratic Development"
+        }
+      ],
+      "uuid": "e270c77e-7a88-4a24-8d14-fbd644367262"
+    },
+    {
+      "start_time": 1391,
+      "end_time": 1424,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He knew he was a child of great wealth. In fact, he gave a press conference where it was expected that he would be running for president. He whipped out of his pocket an imaginary telegram from his father and it read, Dear Jack, don't buy any more votes than necessary. I'll be damned if I'm going to pay for a landslide. He didn't contrive a personality that he thought would fit the American people. He was very much himself."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Electing a President",
+          "category": "Political Participation"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "5cd81fbd-9bd5-459f-b03e-cb8ec6cef44f"
+    },
+    {
+      "start_time": 1425,
+      "end_time": 1460,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Lyndon Johnson, on the other hand, while he was incredibly effective behind the scenes, perhaps no one was more effective than him in the 20th century, contrived this ostensibly presidential personality that simply was not authentic. It was disingenuous and it really in effect tamped down the Lyndon Johnson that was so powerful behind the scenes. I think that was part of Kennedy's appeal. He was really the genuine article. He was the real deal and part of that was his authenticism."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Roles and Powers of the President",
+          "category": "Interactions Among Branches of Government"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
+        }
+      ],
+      "uuid": "16dd6b2f-18a2-4c35-8247-11d9c6266e39"
+    },
+    {
+      "start_time": 1460,
+      "end_time": 1468,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mark, that's so well said. I think your book lives up to its title. Your story is a story of policy, of course."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "ea4bb93c-4fb4-4a97-9bfb-3df2a9bcf029"
+    },
+    {
+      "start_time": 1468,
+      "end_time": 1480,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a story of an individual. It's a biography. It's an analysis of the presidency, but it is really a story of how Kennedy uses his grace to lead."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "64fc355d-9a0e-4cda-a053-172a44f5a3cb"
+    },
+    {
+      "start_time": 1480,
+      "end_time": 1493,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Of course, it's the oldest story in the world that the great leaders, whatever that means to be a great leader, that they have grace. Franklin Roosevelt had a certain grace about him. I think you capture that."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "496af4d4-4068-4a85-b513-2da04c1db987"
+    },
+    {
+      "start_time": 1493,
+      "end_time": 1512,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You describe that as well as anyone I've read on this. I wonder, though, how then you think about that in light of many of the other things you include in the book as the honest historian you are that run against this. I mean, the test of any book is does it capture the complexity of a life and yours certainly does."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "318a5de8-4098-48e0-b74b-de24be6467a2"
+    },
+    {
+      "start_time": 1513,
+      "end_time": 1543,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "In particular, you very honestly and in great detail talk about Kennedy's affairs and it's hard to have a conversation about Kennedy today without talking about that, particularly the story of Mimi Beardsley, which we only learned about, I guess, a decade or two ago, this 19-year-old intern who I think it's fair to say is sexually exploited by the president. Yet there's the image, of course, of Camelot and Kennedy and Jackie and the children. You're also very clear that Kennedy was not the most engaged father."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "90fe549b-87a0-4491-be86-a441abd6f8ed"
+    },
+    {
+      "start_time": 1543,
+      "end_time": 1556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This is not a book on that. Kennedy is not a model of child rearing. I'm just curious how you think about this. All lives are contradictions in a way. How do you think about this in relationship to the grace that you also describe?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "c94dd7bf-2762-4deb-a1fd-26f883ef1eb7"
+    },
+    {
+      "start_time": 1556,
+      "end_time": 1583,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yeah, it's a fair question, Jeremi, and I had to wrestle with that too, as you do with any biography. Kennedy stands on feet of clay at times and shows flashes of greatness at others, and I think that his great moral failing is his womanizing. That said, I'm certainly not rationalizing womanizing, but I remember talking to Gerald Ford years ago and he was talking about Washington in that age."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "11c5719c-eee2-450e-814f-8198d9482c26"
+    },
+    {
+      "start_time": 1583,
+      "end_time": 1607,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He said that it was quite common. In fact, it was the general rule that a lawmaker on Capitol Hill had affairs, illicit or otherwise. Some were very open. Gerald Ford certainly did not. I think he was faithful to his wife. They had a very close relationship, but most of his contemporaries, most of his peers did."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "bfd1bccc-67f9-4dec-b42b-48ba494d024f"
+    },
+    {
+      "start_time": 1607,
+      "end_time": 1631,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Kennedy was certainly no exception. In the testosterone-filled Kennedy household, it was almost a way of keeping score, a way of competing with his father and his brothers, and to some degree, so you can chalk it up to being part of the zeitgeist. By the same token, there is that relationship with Mimi Beardsley that you referenced very astutely."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "612fcf79-2973-4816-ab66-bb180aaaf96d"
+    },
+    {
+      "start_time": 1631,
+      "end_time": 1680,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You just can't get over that. He not only exploits her, he really objectifies her. He makes her almost this concubine, and in fact, at one point commands her to perform a sexual act on a friend in aid. That just can't be chalked up to the zeitgeist. That is just a deep, deep personal flaw, and it's really hard to get around. By the same token, you see Kennedy in leadership and in these pivotal moments in the presidency, and as you suggested, Jeremi, he does show a certain grace that helps us to circumvent the crises that he was laden with during the course of his presidency."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "d139a5ab-82f0-444e-87fd-cef23eabe32a"
+    },
+    {
+      "start_time": 1680,
+      "end_time": 1698,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Right, and you certainly show that very well, in a really well-described few chapters, I think, on the Cuban Missile Crisis, and I want readers to read the book. I don't want us to share all that with them. I want them to buy the book to read that, because I think the Cuban Missile Crisis, as you say, is probably the most significant Cold War crisis."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "875a4eb5-fa7a-4d4e-83e9-ee92165baad9"
+    },
+    {
+      "start_time": 1698,
+      "end_time": 1720,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I'd like us to close, Mark, on the natural place to close, the assassination, and not so much what happens. I think everyone knows the story, but more how we should think about it today. Is it really a turning point in our history, and how do you look upon it?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "50c0c370-38d6-4119-989b-f70589a38ecc"
+    },
+    {
+      "start_time": 1720,
+      "end_time": 1740,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's one of the things I think you do that's very new in this book. You're looking upon that assassination now, not just about 50 years hence, but also from the perspective of what's happened in the last decade or two, to the nature of American democracy. How do you look upon that moment right now?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "67fa7177-9e02-4efb-b098-dfa449436b75"
+    },
+    {
+      "start_time": 1741,
+      "end_time": 1768,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "It's a great tragedy. We have seen this president through almost three years of, again, this incredibly consequential time in our history, and he is showing tremendous promise. Kennedy is cut down, I'm going to use Zachary's words here, by a bullet flying unimagined when he is in his prime."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "11a13ae2-bb25-44c4-80b8-0db5a3aaf8c0"
+    },
+    {
+      "start_time": 1768,
+      "end_time": 1786,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "He's 46 years of age. He's gone through perhaps the most dangerous hour of humankind with the Cuban Missile Crisis, and stands on the world at that point unparalleled. There is nobody who has the stature of John Fitzgerald Kennedy when he is killed in Dallas on November 22nd, 1963."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "ecce3d7d-9993-4116-ba2f-eb25edda17ec"
+    },
+    {
+      "start_time": 1786,
+      "end_time": 1814,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think there are myths that spring up about Kennedy partly because he's martyred, Jeremi, that get in the way of remembering Kennedy, perhaps as we should. We imagine what Kennedy would've done had he faced Vietnam or civil rights or other things. And I think my guess is there would've been travails that affected Kennedy that would've diminished our view of him in time."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "25ad8df1-fe8e-408f-83c0-48a55cb1dcc6"
+    },
+    {
+      "start_time": 1815,
+      "end_time": 1828,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "There were these daunting crises that he would've faced. And we can think of Kennedy and what he would've done and imagine the very best of outcomes, but by no means would Kennedy have necessarily been able to deliver them."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "225372f7-0f9f-4b2d-b536-beab4e291606"
+    },
+    {
+      "start_time": 1830,
+      "end_time": 1839,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think in, and you were alluding to this earlier, in so many ways, Kennedy is also a symbol of what it is to be free."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "b5d0f961-0cd2-4447-8c58-e86accf33f62"
+    },
+    {
+      "start_time": 1840,
+      "end_time": 1862,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Because of the, soaring rhetoric of his administration, including the iconic addresses he makes at the foot of the Berlin Wall and American University and, at his inauguration, we think of him in some ways as symbolizing what it is to be American and what American democracy means to the world."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "3e2689b0-010f-42d2-9ed7-e9cc60c87972"
+    },
+    {
+      "start_time": 1863,
+      "end_time": 1879,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think there's a lot to that. And, our final question, Mark, and it's the one we always ask, and I know it's one you think about deeply. What should we, what should young listeners in particular, take from Kennedy's life? What are the lessons for leadership today?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "4eb76fd6-74fb-4c64-886c-7103afbe11dd"
+    },
+    {
+      "start_time": 1880,
+      "end_time": 1898,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "You know, I think we look at the, what a perilous state democracy is in right now, I know that this is what this podcast is ultimately about, Jeremi, and we understand its fragility now more than any time in at least a generation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "d6e42021-2bc9-4793-beb2-db5ea5dd9687"
+    },
+    {
+      "start_time": 1899,
+      "end_time": 1917,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "But there were existential crises that democracy was going through in Kennedy's era, as well as again, we were at the height at that time of the Cold War and we saw Soviet tyranny, and to a large extent Chinese tyranny, posing a threat on the world stage."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "The Cold War from 1945-1980",
+          "category": "The Cold War and Civil Rights (1945-1980)"
+        }
+      ],
+      "uuid": "3d13451a-3a5f-4fe6-81c3-24a87ff0f0fd"
+    },
+    {
+      "start_time": 1919,
+      "end_time": 1939,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think that this is nothing new and we can get through it if we resolve to make this country as strong as possible. And the one thing I would urge young people in particular to do is get involved in the electoral process. Jeremi, I mean, you're married to an elected official, you know how important this is."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "8732ac3c-9d3a-4e56-9929-a9fd868d5eae"
+    },
+    {
+      "start_time": 1941,
+      "end_time": 1962,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I would urge them to certainly to vote, but also to get to, to, volunteer at the polls, to volunteer on campaigns, to get educated on the issues. There are other things you, we can do to strengthen our democracy, but there's nothing more important than voting the right people into office."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "22befdf6-99f1-4811-8d38-801f8d873f27"
+    },
+    {
+      "start_time": 1963,
+      "end_time": 1980,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Absolutely right, and it's one of the central messages of our podcast, the importance of participatory democracy and that means getting involved in all ways that one can, Zachary is Mark's description of Kennedy and this discussion does it open avenues for young people, you think?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "204f8232-a061-4db5-830b-92c7a5d51179"
+    },
+    {
+      "start_time": 1981,
+      "end_time": 2010,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think so. And I think what's powerful about his analysis is that. It's very much aware of Kennedy's flaws. And I think we have to remember when we look back on our history, that it is not the story of a few perfect moments we've never managed to achieve again, but of a number of flawed and yet, and yet very successful, hopeful moments in our history. And we have to be able to learn from both the enormous achievements of those moments, but also also the failings"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Zachary Suri"
+        }
+      ],
+      "uuid": "6e5572d2-d0cb-42a4-b9f4-115fe0f6574a"
+    },
+    {
+      "start_time": 2011,
+      "end_time": 2016,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I think, Mark that Zachary has given the perfect answer for why people should read your book. What do you think?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "5a657b7b-2cf8-4b8e-90a5-83aaa9e80b35"
+    },
+    {
+      "start_time": 2017,
+      "end_time": 2023,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Zachary I owe you big time, by the way, I think you should run for office, but that's a whole separate conversation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "613192dd-18dd-42e1-9030-ec18711c17bc"
+    },
+    {
+      "start_time": 2024,
+      "end_time": 2044,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "We have that conversation quite often. And our listeners often tell me that too. Mark, thank you so much for joining us and for writing this book, I wanna remind our listeners, it's Incomparable Grace by Mark Updegrove, and it's a fantastic book. It's a thoughtful and deep read, but also a quick read."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "01b81100-784d-4a69-b52a-0269f00a7314"
+    },
+    {
+      "start_time": 2044,
+      "end_time": 2057,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "And I encourage you to, and a quick read in the best sense in that it's a book you don't put down and you begin it, in New York City and you land in Los Angeles and you've finished it, which is the mark of a good book in my mind. Mark. Congratulations."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "7fb4be4a-f47f-44be-a21d-3ffcc5150460"
+    },
+    {
+      "start_time": 2057,
+      "end_time": 2061,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Jeremi Zachary. Thanks so much. It's been a delightful conversation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Mark Updegrove"
+        }
+      ],
+      "uuid": "bba520ea-52f3-43cd-830e-ef49ce21be69"
+    },
+    {
+      "start_time": 2061,
+      "end_time": 2070,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Thank you, Zachary for your poem, and thank you most of all, to our loyal listeners for joining us for this week's episode of This Is Democracy."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        }
+      ],
+      "uuid": "b7a96556-1ec0-4245-969e-9d82b280b591"
+    },
+    {
+      "start_time": 2070,
+      "end_time": 2098,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "This podcast is produced by the Liberal Arts LAITS Development Studio and the College of Liberal Arts at the University of Texas at Austin. The music in this episode was written and recorded by Harris Codini. Stay tuned for a new episode every week. You can find This Is Democracy on Apple Podcasts, Spotify, and Stitcher. See you next time."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "Outro",
+          "category": "Framing Elements"
+        }
+      ],
+      "uuid": "91f49b3b-ea6a-4097-a511-26106e68a665"
+    }
+  ],
+  "set": "Default",
+  "event_id": "4ced4022-cb61-48e4-9136-1cccbc151d9c",
+  "source_id": "6724ba25-f336-4ba9-a596-a20a3c189353"
+}
