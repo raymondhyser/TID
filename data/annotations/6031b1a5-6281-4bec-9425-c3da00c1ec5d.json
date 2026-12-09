@@ -1211,10 +1211,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
           "category": "Speaker",
           "tag": "Jeremi Suri"
         },
@@ -1225,6 +1221,10 @@
         {
           "tag": "Congressional Behavior",
           "category": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "6b46ab49-4e3d-4064-a695-7d3faa8aac02"
