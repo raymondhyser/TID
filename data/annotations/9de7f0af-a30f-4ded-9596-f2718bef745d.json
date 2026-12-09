@@ -2467,12 +2467,8 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Peniel JosephThe Cold War and Civil Rights (1945-1980)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Civil Liberties and Civil Rights"
+          "category": "Speaker",
+          "tag": "Peniel Joseph"
         },
         {
           "tag": "The African American Civil Rights Movement (1960s)",
@@ -2481,6 +2477,14 @@
         {
           "tag": "Social Movements and Equal Protection",
           "category": "Civil Liberties and Civil Rights"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Cold War and Civil Rights (1945-1980)"
         }
       ],
       "uuid": "374ac7fc-df03-4394-96ad-0b8f774b7d53"
