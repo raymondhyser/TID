@@ -923,10 +923,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Due Process and the Right to Privacy"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "Cultural and Political Controversies"
         },
         {
@@ -1040,7 +1036,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T22:46:25.177Z",
+    "updated_at": "2026-12-09T22:46:32.483Z",
     "generate_pages_site": true
   },
   "annotations": {},
