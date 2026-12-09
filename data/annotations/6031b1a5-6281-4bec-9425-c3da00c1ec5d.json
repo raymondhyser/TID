@@ -3162,8 +3162,12 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+          "category": "Speaker",
+          "tag": "Jeremi Suri"
+        },
+        {
+          "category": "Interactions Among Branches of Government",
+          "tag": "Structures and Powers and Functions of Congress"
         },
         {
           "category": "_uncategorized_",
@@ -3171,15 +3175,7 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
-          "category": "Speaker",
-          "tag": "Jeremi Suri"
-        },
-        {
-          "category": "Interactions Among Branches of Government",
-          "tag": "Structures and Powers and Functions of Congress"
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "dbd5b6c4-3c56-400f-8b32-81f331f8075b"
