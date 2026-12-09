@@ -1327,22 +1327,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civil Liberties and Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Gilded Age and Industrialization (1865-1898)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Political Participation"
-        },
-        {
           "category": "Speaker",
           "tag": "Bryan Jones"
         },
@@ -1365,6 +1349,18 @@
         {
           "category": "The Gilded Age and Industrialization (1865-1898)",
           "tag": "The New South"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Gilded Age and Industrialization (1865-1898)"
         }
       ],
       "uuid": "f59f3fd1-a91b-442a-9ef7-5681a45cb4fd"
