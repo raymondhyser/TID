@@ -715,10 +715,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Citizenship and Belonging"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "American Political\nIdeologies and Beliefs"
         },
         {
@@ -1144,7 +1140,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T22:00:37.664Z",
+    "updated_at": "2026-12-09T22:00:48.121Z",
     "generate_pages_site": true
   },
   "annotations": {},
