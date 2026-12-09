@@ -1167,10 +1167,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Social and Cultural Development"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "The Senate and the House of Representatives"
         },
         {
@@ -1204,7 +1200,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-09T15:23:45.612Z",
+    "updated_at": "2026-12-09T15:23:52.592Z",
     "generate_pages_site": true
   },
   "annotations": {},
