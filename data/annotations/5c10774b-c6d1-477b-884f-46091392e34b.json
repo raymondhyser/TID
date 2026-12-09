@@ -1433,18 +1433,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "American Political Ideologies and Beliefs"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Civil Liberties and Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The Gilded Age and Industrialization (1865-1898)"
-        },
-        {
           "category": "Speaker",
           "tag": "Jeremi Suri"
         },
@@ -1467,6 +1455,18 @@
         {
           "category": "The Gilded Age and Industrialization (1865-1898)",
           "tag": "The New South"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Gilded Age and Industrialization (1865-1898)"
         }
       ],
       "uuid": "75031589-3314-4c47-9e23-7098ef8e615d"
