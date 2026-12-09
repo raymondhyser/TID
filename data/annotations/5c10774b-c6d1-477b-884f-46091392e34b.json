@@ -1549,14 +1549,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civil Liberties and Civil Rights"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "The Gilded Age and Industrialization (1865-1898)"
-        },
-        {
           "category": "Speaker",
           "tag": "Bryan Jones"
         },
@@ -1579,6 +1571,14 @@
         {
           "category": "The Gilded Age and Industrialization (1865-1898)",
           "tag": "The New South"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Civil Liberties and Civil Rights"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "The Gilded Age and Industrialization (1865-1898)"
         }
       ],
       "uuid": "0b15b522-d86d-4c1a-aead-dec1185c2904"
