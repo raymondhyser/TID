@@ -704,18 +704,6 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Interactions Among Branches of Government"
-        },
-        {
-          "category": "_uncategorized_",
-          "tag": "Democratic Development"
-        },
-        {
           "category": "Speaker",
           "tag": "Sean Theriault"
         },
@@ -726,6 +714,14 @@
         {
           "tag": "Challenges of the 21st Century",
           "category": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interactions Among Branches of Government"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "0bb72a3d-2c22-4430-918d-3e4588f0ea6e"
