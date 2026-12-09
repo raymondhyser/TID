@@ -1293,12 +1293,12 @@
       ],
       "tags": [
         {
-          "category": "_uncategorized_",
-          "tag": "Civic Participation"
-        },
-        {
           "category": "Speaker",
           "tag": "Mark Updegrove"
+        },
+        {
+          "tag": "Presidential Communication",
+          "category": "Interactions Among Branches of Government"
         }
       ],
       "uuid": "1843eb5e-72ca-43f4-8e1b-c8827d937082"
