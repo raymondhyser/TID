@@ -1514,12 +1514,12 @@
           "category": "Political Participation"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Foundations of American Government"
-        },
-        {
           "tag": "Federalism in Action",
           "category": "Foundations of American Democracy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Foundations of American Democracy"
         }
       ],
       "uuid": "47c1da84-b92d-418b-ac0c-d4e4d4e3d8cb"
