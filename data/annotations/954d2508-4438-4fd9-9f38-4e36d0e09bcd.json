@@ -1980,7 +1980,11 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Modern America and the Conservative Resurgence (1980-Present)Reagan and Conservatism"
+          "tag": "Modern America and the Conservative Resurgence (1980-Present)"
+        },
+        {
+          "tag": "Reagan and Conservatism",
+          "category": "Modern America and the Conservative Resurgence (1980-Present)"
         }
       ],
       "uuid": "7b9099e1-cc1b-4049-8525-21306f0d2e7c"
