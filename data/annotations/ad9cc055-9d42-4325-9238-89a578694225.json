@@ -5163,12 +5163,12 @@
           "category": "Interactions Among Branches of Government"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "American Politicial Ideologies and Beliefs"
-        },
-        {
           "tag": "American Attitudes About Government and Politics",
           "category": "American Political Ideologies and Beliefs"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "American Political Ideologies and Beliefs"
         }
       ],
       "uuid": "e69c4460-2bb0-475a-bef9-4c3dd5e05b8b"
