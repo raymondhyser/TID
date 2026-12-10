@@ -999,10 +999,6 @@
         },
         {
           "category": "_uncategorized_",
-          "tag": "Home Front"
-        },
-        {
-          "category": "_uncategorized_",
           "tag": "American Politicial Ideologies and Beliefs"
         },
         {
@@ -1088,7 +1084,7 @@
       ]
     },
     "created_at": "2026-09-29T17:16:23.483Z",
-    "updated_at": "2026-12-10T18:10:21.504Z",
+    "updated_at": "2026-12-10T18:10:29.283Z",
     "generate_pages_site": true
   },
   "annotations": {},
