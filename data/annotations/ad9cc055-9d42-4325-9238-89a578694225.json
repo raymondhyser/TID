@@ -2111,10 +2111,6 @@
           "tag": "The Gilded Age and Industrialization (1865-1898)"
         },
         {
-          "category": "_uncategorized_",
-          "tag": "Expansion, Reform and the Market Revolution (1800-1848)"
-        },
-        {
           "tag": "An Age of Reform",
           "category": "Expansion, Reform, and the Market Revolution (1800-1848)"
         },
@@ -2129,6 +2125,10 @@
         {
           "tag": "Voting Rights and Models of Voting Behavior",
           "category": "Political Participation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Expansion, Reform, and the Market Revolution (1800-1848)"
         }
       ],
       "uuid": "c4bc3ece-2e42-41ec-91a4-4f6268acbd4b"
